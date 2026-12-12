@@ -9,6 +9,9 @@ from openai import OpenAI
 from PIL import Image, ImageDraw, ImageFont
 from news_filter import prefilter_candidates, select_best_news_with_llm, final_audit_content
 
+# 主站 8 国语言标准代码（含 ja，前端按主站实际代码映射）
+SUPPORTED_LANGS = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi", "th", "id"]
+
 # 温和分区 RSS（科学、经济、文化、IT、生活）
 RSS_FEEDS = [
     "https://www.nhk.or.jp/rss/news/cat3.xml",
@@ -55,41 +58,64 @@ def fetch_rss_entries() -> list[dict]:
 
 
 def rewrite_for_jlpt(topic: dict, date_str: str) -> dict:
-    system_prompt = """你是专业的 JLPT 日语教研老师。请根据提供的新闻线索，原创改写一篇适合 JLPT N3/N4 考生的每日日语新闻短文。
+    langs_str = ", ".join(SUPPORTED_LANGS)
+    system_prompt = f"""你是专业的 JLPT 日语教研老师。请根据提供的新闻线索，原创改写一篇适合 JLPT N3/N4 考生的每日日语新闻短文，并同时提供 8 国语言翻译（{langs_str}）。
 要求：
 1. 必须完全用自己的语言重新组织（严禁照抄原句），长度约 220~300 日文字符，分为 5~7 个自然句（每句以「。」结尾），适合朗读 1 分钟左右。
 2. 提供带 HTML <ruby> 标签的完整假名注音版本，格式如：<ruby>天気<rt>てんき</rt></ruby>。
-3. 提炼 6~8 个核心词汇（含读音、词性、中文释义、JLPT 等级）和 2 个核心语法点。
-4. 设计 1~2 道仿 JLPT 阅读理解四选一选择题（quiz），考察细节事实或推断，含题干、选项、正确选项索引与简要解析。
-5. 严格输出 JSON：
-{
-  "title": "简短清晰的中文/日文双语风格标题（不超过28字）",
+3. 提炼 6~8 个核心词汇（含读音、JLPT 等级与 8 国语言释义 meaning_i18n）和 2 个核心语法点（含 pattern、8 国语言说明 meaning_i18n、例句）。
+4. 设计 1~2 道仿 JLPT 阅读理解四选一选择题（quiz），含题干、选项、正确选项索引与 8 国语言解析 explanation_i18n。
+5. 标题 title_i18n、导读 summary_i18n、每句 translations 必须完整覆盖全部 8 国语言键值（{langs_str}，不可留空），其中 ja 可提供やさしい日本語説明，同时保留 title (zh-CN)、summary (zh-CN)、每句 cn 字段兼容老系统。
+6. 严格输出 JSON：
+{{
+  "title": "简短清晰的中文标题（不超过28字）",
   "title_ja": "纯日文标题",
+  "title_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}},
   "level": "N3",
   "category": "科技生活",
   "summary": "一句话中文导读",
+  "summary_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}},
   "sentences": [
-    {"ja": "日文原句。", "ruby": "带<ruby>注音</ruby>的日文句。", "cn": "自然流畅的中文翻译。"}
+    {{
+      "ja": "日文原句。",
+      "ruby": "带<ruby>注音</ruby>的日文句。",
+      "cn": "自然流畅的简体中文翻译。",
+      "translations": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}}
+    }}
   ],
   "vocab": [
-    {"word": "単語", "reading": "たんご", "meaning": "单词", "level": "N4"}
+    {{
+      "word": "単語",
+      "reading": "たんご",
+      "meaning": "单词",
+      "meaning_i18n": {{"zh-CN": "单词", "zh-TW": "單詞", "en": "word", "ja": "ことば", "ko": "단어", "vi": "từ vựng", "th": "คำศัพท์", "id": "kosakata"}},
+      "level": "N4"
+    }}
   ],
   "grammar": [
-    {"pattern": "〜ようになる", "meaning": "变得……", "example": "例句说明"}
+    {{
+      "pattern": "〜ようになる",
+      "meaning": "变得……",
+      "meaning_i18n": {{"zh-CN": "变得……", "zh-TW": "變得……", "en": "to come to do / become...", "ja": "〜という状態に変わる", "ko": "~하게 되다", "vi": "trở nên...", "th": "กลายเป็น...", "id": "mulai menjadi..."}},
+      "example": "例句说明"
+    }}
   ],
   "quiz": [
-    {
+    {{
       "question": "本文の内容と合っているものはどれですか。",
       "options": ["選択肢A", "選択肢B", "選択肢C", "選択肢D"],
       "answer_index": 0,
-      "explanation": "解析说明正误理由。"
-    }
+      "explanation": "中文解析说明正误理由。",
+      "explanation_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}}
+    }}
   ]
-}"""
+}}"""
     article = call_llm_json(system_prompt, json.dumps(topic, ensure_ascii=False))
     article["date"] = date_str
     article["jp_text"] = "".join(s["ja"] for s in article["sentences"])
-    article["cn_text"] = "".join(s["cn"] for s in article["sentences"])
+    article["cn_text"] = "".join(
+        s.get("cn", s.get("translations", {}).get("zh-CN", "")) for s in article["sentences"]
+    )
     return article
 
 

@@ -3,6 +3,16 @@
     "date": "2026-12-12",
     "title": "日本便利店自助结账与健康便当普及",
     "title_ja": "日本のコンビニで広がる便利な新しいサービス",
+    "title_i18n": {
+      "zh-CN": "日本便利店自助结账与健康便当普及",
+      "zh-TW": "日本便利商店自助結帳與健康便當普及",
+      "en": "Self-Checkout and Healthy Bentos Expand at Japanese Convenience Stores",
+      "ja": "日本のコンビニで広がるセルフレジと健康志向の弁当",
+      "ko": "일본 편의점 셀프 계산대와 건강 도시락 확산",
+      "vi": "Quầy tự thanh toán và cơm hộp lành mạnh phổ biến tại cửa hàng tiện lợi Nhật Bản",
+      "th": "เครื่องคิดเงินอัตโนมัติและข้าวกล่องเพื่อสุขภาพแพร่หลายในร้านสะดวกซื้อญี่ปุ่น",
+      "id": "Kasir Mandiri dan Bento Sehat Makin Populer di Minimarket Jepang"
+    },
     "level": "N3",
     "category": "日常生活",
     "has_bili": false,
