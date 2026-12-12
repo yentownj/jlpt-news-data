@@ -13,6 +13,66 @@ from news_filter import prefilter_candidates, select_best_news_with_llm, final_a
 # 主站 8 国语言标准代码（含 ja，前端按主站实际代码映射）
 SUPPORTED_LANGS = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi", "th", "id"]
 
+# 周一至周日固定分级课表 + 各等级专属参数（字数、句数、SSML 语速、徽章色、教研规范）
+LEVEL_PROFILES = {
+    "N5": {
+        "char_range": "140~190",
+        "sentence_range": "4~5",
+        "tts_rate": "-15%",
+        "badge_color": (26, 135, 84),
+        "guide": "仅使用 JLPT N5 基础词汇与简单句型（です・ます体、〜ました、〜ています、〜たい、〜から 等），句子简短直观，避免复杂汉字和长定语从句。",
+    },
+    "N4": {
+        "char_range": "190~240",
+        "sentence_range": "5~6",
+        "tts_rate": "-10%",
+        "badge_color": (13, 132, 150),
+        "guide": "使用 JLPT N4/N5 常用词汇与基础语法（〜ようになる、〜ことができる、〜てみる、〜ため 等），礼貌体（です・ます）为主，自然流畅。",
+    },
+    "N3": {
+        "char_range": "240~300",
+        "sentence_range": "5~7",
+        "tts_rate": "-5%",
+        "badge_color": (43, 73, 188),
+        "guide": "使用 JLPT N3 核心词汇与中级表达（〜によって、〜について、〜おかげで、〜だけでなく 等），兼顾日常易懂与新闻报道感。",
+    },
+    "N2": {
+        "char_range": "300~360",
+        "sentence_range": "6~7",
+        "tts_rate": "0%",
+        "badge_color": (109, 40, 217),
+        "guide": "使用 JLPT N2 核心词汇与正式新闻书面语（〜に伴い、〜をはじめ、〜をめぐって、〜一方で 等），句式有一定长度与逻辑层次。",
+    },
+    "N1": {
+        "char_range": "360~430",
+        "sentence_range": "6~8",
+        "tts_rate": "+5%",
+        "badge_color": (180, 42, 36),
+        "guide": "使用 JLPT N1 高级书面词汇、抽象表达与深度新闻句式（〜を踏まえ、〜つつある、〜に至るまで、〜を余儀なくされる 等），结构严谨、信息密度高。",
+    },
+}
+
+# weekday(): 0=周一 .. 5=周六；周日(6)按 ISO 周数奇偶在 N4 / N5 间交替
+WEEKLY_SCHEDULE = {
+    0: "N5",
+    1: "N4",
+    2: "N3",
+    3: "N2",
+    4: "N3",
+    5: "N1",
+}
+
+
+def pick_target_level(now_jst: datetime.datetime) -> str:
+    override = (os.environ.get("TARGET_LEVEL") or "").strip().upper()
+    if override in LEVEL_PROFILES:
+        return override
+    wd = now_jst.weekday()
+    if wd in WEEKLY_SCHEDULE:
+        return WEEKLY_SCHEDULE[wd]
+    iso_week = now_jst.isocalendar()[1]
+    return "N4" if iso_week % 2 == 1 else "N5"
+
 # 温和分区 RSS（科学、经济、文化、IT、生活）
 RSS_FEEDS = [
     "https://www.nhk.or.jp/rss/news/cat3.xml",
@@ -58,21 +118,23 @@ def fetch_rss_entries() -> list[dict]:
     return entries
 
 
-def rewrite_for_jlpt(topic: dict, date_str: str) -> dict:
+def rewrite_for_jlpt(topic: dict, date_str: str, target_level: str) -> dict:
     langs_str = ", ".join(SUPPORTED_LANGS)
-    system_prompt = f"""你是专业的 JLPT 日语教研老师。请根据提供的新闻线索，原创改写一篇适合 JLPT N3/N4 考生的每日日语新闻短文，并同时提供 8 国语言翻译（{langs_str}）。
+    prof = LEVEL_PROFILES.get(target_level, LEVEL_PROFILES["N3"])
+    system_prompt = f"""你是专业的 JLPT 日语教研老师。请根据提供的新闻线索，原创改写一篇严格匹配 **JLPT {target_level}** 难度的每日日语新闻短文，并同时提供 8 国语言翻译（{langs_str}）。
 要求：
-1. 必须完全用自己的语言重新组织（严禁照抄原句），长度约 220~300 日文字符，分为 5~7 个自然句（每句以「。」结尾），适合朗读 1 分钟左右。
-2. 提供带 HTML <ruby> 标签的完整假名注音版本，格式如：<ruby>天気<rt>てんき</rt></ruby>。
-3. 提炼 6~8 个核心词汇（含读音、JLPT 等级与 8 国语言释义 meaning_i18n）和 2 个核心语法点（含 pattern、8 国语言说明 meaning_i18n、例句）。
-4. 设计 1~2 道仿 JLPT 阅读理解四选一选择题（quiz），含题干、选项、正确选项索引与 8 国语言解析 explanation_i18n。
-5. 标题 title_i18n、导读 summary_i18n、每句 translations 必须完整覆盖全部 8 国语言键值（{langs_str}，不可留空），其中 ja 可提供やさしい日本語説明，同时保留 title (zh-CN)、summary (zh-CN)、每句 cn 字段兼容老系统。
-6. 严格输出 JSON：
+1. 必须完全用自己的语言重新组织（严禁照抄原句），长度约 {prof['char_range']} 日文字符，分为 {prof['sentence_range']} 个自然句（每句以「。」结尾）。
+2. 难度规范（JLPT {target_level}）：{prof['guide']}
+3. 提供带 HTML <ruby> 标签的完整假名注音版本，格式如：<ruby>天気<rt>てんき</rt></ruby>。
+4. 提炼 6~8 个核心词汇（含读音、JLPT 等级与 8 国语言释义 meaning_i18n，词汇难度以 {target_level} 为主）和 2 个 {target_level} 核心语法点（含 pattern、8 国语言说明 meaning_i18n、例句）。
+5. 设计 1~2 道仿 JLPT {target_level} 阅读理解四选一选择题（quiz），含题干、选项、正确选项索引与 8 国语言解析 explanation_i18n。
+6. 标题 title_i18n、导读 summary_i18n、每句 translations 必须完整覆盖全部 8 国语言键值（{langs_str}，不可留空），其中 ja 可提供やさしい日本語説明，同时保留 title (zh-CN)、summary (zh-CN)、每句 cn 字段兼容老系统。
+7. 严格输出 JSON（"level" 字段必须为 "{target_level}"）：
 {{
   "title": "简短清晰的中文标题（不超过28字）",
   "title_ja": "纯日文标题",
   "title_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}},
-  "level": "N3",
+  "level": "{target_level}",
   "category": "科技生活",
   "summary": "一句话中文导读",
   "summary_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}},
@@ -112,6 +174,7 @@ def rewrite_for_jlpt(topic: dict, date_str: str) -> dict:
   ]
 }}"""
     article = call_llm_json(system_prompt, json.dumps(topic, ensure_ascii=False))
+    article["level"] = target_level
     article["date"] = date_str
     article["jp_text"] = "".join(s["ja"] for s in article["sentences"])
     article["cn_text"] = "".join(
@@ -128,8 +191,9 @@ def format_srt_time(seconds: float) -> str:
     return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
 
 
-def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str):
+def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str, level: str = "N3"):
     """使用 Azure TTS 合成 64kbps 单声道日语播报并捕获精准句级时间轴"""
+    tts_rate = LEVEL_PROFILES.get(level, LEVEL_PROFILES["N3"])["tts_rate"]
     speech_config = speechsdk.SpeechConfig(
         subscription=os.environ["AZURE_SPEECH_KEY"],
         region=os.environ["AZURE_SPEECH_REGION"],
@@ -165,7 +229,7 @@ def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str
     )
     ssml = (
         '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ja-JP">'
-        '<voice name="ja-JP-NanamiNeural"><prosody rate="-5%">'
+        f'<voice name="ja-JP-NanamiNeural"><prosody rate="{tts_rate}">'
         f"{ssml_sentences}</prosody></voice></speak>"
     )
     result = synthesizer.speak_ssml_async(ssml).get()
@@ -292,9 +356,10 @@ def render_visuals(article: dict, bg_path: str, cover_path: str):
     draw = ImageDraw.Draw(img)
     x = 110
     badge = f"JLPT {article['level']} 毎日ニュース | {article['date']}"
+    badge_color = LEVEL_PROFILES.get(article.get("level"), LEVEL_PROFILES["N3"])["badge_color"]
     bf = ImageFont.truetype(font_path, 28)
     draw.rounded_rectangle([(x, 128), (x + draw.textlength(badge, font=bf) + 36, 182)],
-                           radius=12, fill=(43, 73, 188))
+                           radius=12, fill=badge_color)
     draw.text((x + 18, 138), badge, font=bf, fill=(255, 255, 255))
     y = draw_left(draw, wrap_by_width(draw, article["title_ja"], ImageFont.truetype(font_path, 56), 1040)[:3],
                   x, 224, ImageFont.truetype(font_path, 52), (41, 35, 35), 68)
@@ -314,9 +379,10 @@ def render_frames(article: dict, timings: list):
         draw = ImageDraw.Draw(img)
         x, width = 110, 1040  # 读音/日文拉满白框；中文/英文收窄避开主播
         badge = f"JLPT {article['level']} 毎日ニュース"
+        badge_color = LEVEL_PROFILES.get(article.get("level"), LEVEL_PROFILES["N3"])["badge_color"]
         bf = ImageFont.truetype(font_path, 26)
         draw.rounded_rectangle([(x, 120), (x + draw.textlength(badge, font=bf) + 32, 168)],
-                               radius=11, fill=(43, 73, 188))
+                               radius=11, fill=badge_color)
         draw.text((x + 16, 129), badge, font=bf, fill=(255, 255, 255))
         reading = ruby_to_reading(sentence.get("ruby", "")) or sentence["ja"]
         en_text = sentence.get("translations", {}).get("en", "")
@@ -348,17 +414,21 @@ def render_frames(article: dict, timings: list):
 
 def main():
     jst = datetime.timezone(datetime.timedelta(hours=9))
-    date_str = datetime.datetime.now(jst).strftime("%Y-%m-%d")
+    now_jst = datetime.datetime.now(jst)
+    date_str = now_jst.strftime("%Y-%m-%d")
+    target_level = pick_target_level(now_jst)
 
     if os.environ.get("REUSE_LATEST") == "true" and os.path.exists("data/latest.json"):
         with open("data/latest.json", encoding="utf-8") as f:
             article = json.load(f)
         if article.get("date") == date_str:
-            print(f"复用今日已发布新闻重新合成: {article['title']}")
+            print(f"复用今日已发布新闻重新合成 ({article.get('level', 'N3')}): {article['title']}")
             article["youtube_id"] = None
             article["bvid"] = None
             os.makedirs("build", exist_ok=True)
-            timings = synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+            timings = synthesize_audio_and_srt(
+                article["sentences"], "build/audio.mp3", "build/sub.srt", article.get("level", "N3")
+            )
             render_frames(article, timings)
             render_visuals(article, "build/bg.jpg", "build/cover.jpg")
             with open("data/latest.json", "w", encoding="utf-8") as f:
@@ -366,12 +436,13 @@ def main():
             print(f"重新生成完成，B站合规结果: {article['bili_safe']}")
             return
 
+    print(f"今日目标难度: JLPT {target_level} (语速 {LEVEL_PROFILES[target_level]['tts_rate']})")
     raw_entries = fetch_rss_entries()
     candidates = prefilter_candidates(raw_entries, max_candidates=8)
     chosen = select_best_news_with_llm(candidates, call_llm_json)
     print(f"选中选题: {chosen['title']}")
 
-    article = rewrite_for_jlpt(chosen, date_str)
+    article = rewrite_for_jlpt(chosen, date_str, target_level)
     article["bili_safe"] = final_audit_content(
         article["title"], article["jp_text"], article["cn_text"], call_llm_json
     )
@@ -381,7 +452,9 @@ def main():
     os.makedirs("build", exist_ok=True)
     os.makedirs("data/history", exist_ok=True)
 
-    timings = synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+    timings = synthesize_audio_and_srt(
+        article["sentences"], "build/audio.mp3", "build/sub.srt", target_level
+    )
     render_frames(article, timings)
     render_visuals(article, "build/bg.jpg", "build/cover.jpg")
 

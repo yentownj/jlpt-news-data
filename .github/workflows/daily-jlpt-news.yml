@@ -9,6 +9,17 @@ on:
         description: "复用今日已发布新闻内容重新合成并重新发布"
         type: boolean
         default: false
+      target_level:
+        description: "指定 JLPT 难度等级（默认 auto 按周一至周日课表自动轮换）"
+        type: choice
+        default: auto
+        options:
+          - auto
+          - N5
+          - N4
+          - N3
+          - N2
+          - N1
 
 permissions:
   contents: write
@@ -47,6 +58,7 @@ jobs:
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
           REUSE_LATEST: ${{ inputs.reuse_today }}
+          TARGET_LEVEL: ${{ inputs.target_level }}
         run: |
           python scripts/generate_news.py
           bash scripts/make_video.sh
@@ -73,6 +85,7 @@ jobs:
           printf '%s' "$BILI_COOKIES" > cookies.json
           TITLE=$(python -c "import json; d=json.load(open('data/latest.json')); print(f\"【JLPT每日日语新闻】{d['title']}（{d['level']}精听）\"[:80])")
           DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['date'])")
+          LEVEL=$(python -c "import json; print(json.load(open('data/latest.json')).get('level','N3'))")
           SUMMARY=$(python -c "import json; print(json.load(open('data/latest.json')).get('summary',''))")
           DESC="完整假名注音、单词解析与免费精读，链接见置顶评论。
 
@@ -83,7 +96,7 @@ jobs:
             --tid 208 \
             --title "$TITLE" \
             --desc "$DESC" \
-            --tag "日语学习,JLPT,日语听力,日语新闻" \
+            --tag "日语学习,JLPT,JLPT ${LEVEL},日语听力,日语新闻" \
             --cover build/cover.jpg 2>&1) || true
           echo "$UPLOAD_LOG"
 
@@ -122,6 +135,7 @@ jobs:
               "date": date,
               "title": latest["title"],
               "title_ja": latest["title_ja"],
+              "title_i18n": latest.get("title_i18n", {}),
               "level": latest["level"],
               "category": latest.get("category", ""),
               "has_bili": bool(latest.get("bvid")),
