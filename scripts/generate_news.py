@@ -185,6 +185,7 @@ def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str
             cn_line = sentences[idx - 1]["cn"] if idx <= len(sentences) else ""
             subtitle_body = f"{ja_line}\n{cn_line}" if cn_line else ja_line
             f.write(f"{idx}\n{format_srt_time(start_s)} --> {format_srt_time(end_s)}\n{subtitle_body}\n\n")
+    return timings
 
 
 def find_cjk_font() -> str:
@@ -201,47 +202,142 @@ def wrap_text(text: str, max_chars: int = 18) -> list[str]:
     return [text[i : i + max_chars] for i in range(0, len(text), max_chars)]
 
 
+def load_background(w=1280, h=720):
+    """网站同款配色背景：米白纸面 + 赭黄/玉绿/天蓝/粉色几何装饰 + 中央白卡。"""
+    img = Image.new("RGB", (w, h), (253, 250, 245))  # --canvas
+    draw = ImageDraw.Draw(img, "RGBA")
+    # 四角柔和色块（网站 visual-theme 色板）
+    draw.ellipse([(-220, -260), (420, 300)], fill=(255, 212, 127, 150))    # ochre
+    draw.ellipse([(980, -240), (1520, 260)], fill=(131, 176, 230, 130))    # sky
+    draw.ellipse([(-200, 470), (340, 900)], fill=(121, 198, 179, 120))     # jade
+    draw.ellipse([(1020, 500), (1500, 920)], fill=(255, 184, 187, 130))    # rose
+    draw.ellipse([(1080, 60), (1180, 160)], fill=(238, 88, 35, 200))       # orange 点缀
+    draw.ellipse([(90, 560), (150, 620)], fill=(43, 73, 188, 200))         # blue 点缀
+    # 中央白卡
+    draw.rounded_rectangle([(70, 92), (1210, 602)], radius=28, fill=(255, 255, 255, 242),
+                           outline=(226, 217, 206, 255), width=2)  # --hair
+    # 新闻主播人物（右下角，正在播报）
+    anchor_path = os.path.join(os.path.dirname(__file__), "..", "assets", "anchor.png")
+    if os.path.exists(anchor_path):
+        anchor = Image.open(anchor_path).convert("RGBA")
+        anchor.thumbnail((330, 400))
+        img.paste(anchor, (w - anchor.width - 18, h - anchor.height), anchor)
+    return img
+
+def ruby_to_reading(ruby_html: str) -> str:
+    """<ruby>役割<rt>やくわり</rt></ruby> -> 役割（やくわり），其余标签去掉。"""
+    text = re.sub(r"<ruby>(.*?)<rt>(.*?)</rt></ruby>", r"\1（\2）", ruby_html or "")
+    return re.sub(r"<[^>]+>", "", text)
+
+
+def wrap_by_width(draw, text, font, max_width):
+    if " " in text and all(ord(c) < 128 for c in text):
+        lines, cur = [], ""
+        for word in text.split():
+            trial = f"{cur} {word}".strip()
+            if draw.textlength(trial, font=font) > max_width and cur:
+                lines.append(cur)
+                cur = word
+            else:
+                cur = trial
+        if cur:
+            lines.append(cur)
+        return lines
+    lines, cur = [], ""
+    for ch in text:
+        if draw.textlength(cur + ch, font=font) > max_width and cur:
+            lines.append(cur)
+            cur = ch
+        else:
+            cur += ch
+    if cur:
+        lines.append(cur)
+    # 标点不单独成行
+    merged = []
+    for line in lines:
+        if merged and line and line[0] in "。、！？」）":
+            merged[-1] += line
+        else:
+            merged.append(line)
+    return merged
+
+
+def draw_centered(draw, lines, y, font, fill, line_h, stroke_fill=(255, 255, 255), stroke=2, center_x=500):
+    for line in lines:
+        w = draw.textlength(line, font=font)
+        draw.text((center_x - w / 2, y), line, font=font, fill=fill,
+                  stroke_width=stroke, stroke_fill=stroke_fill)
+        y += line_h
+    return y
+
+
+def draw_left(draw, lines, x, y, font, fill, line_h):
+    for line in lines:
+        draw.text((x, y), line, font=font, fill=fill)
+        y += line_h
+    return y
+
+
 def render_visuals(article: dict, bg_path: str, cover_path: str):
-    """用 Pillow 绘制 1280x720 极简学习风视频底图与平台封面图（0 版权风险）"""
+    """封面图：网站配色背景 + 主播 + 标题（无网址）。"""
     font_path = find_cjk_font()
-    w, h = 1280, 720
-    img = Image.new("RGB", (w, h), (18, 26, 46))
+    img = load_background()
     draw = ImageDraw.Draw(img)
-
-    # 柔和深蓝渐变背景
-    for y in range(h):
-        r = int(18 + (30 - 18) * (y / h))
-        g = int(28 + (48 - 28) * (y / h))
-        b = int(52 + (88 - 52) * (y / h))
-        draw.line([(0, y), (w, y)], fill=(r, g, b))
-
-    font_tag = ImageFont.truetype(font_path, 32)
-    font_title = ImageFont.truetype(font_path, 54)
-    font_sub = ImageFont.truetype(font_path, 30)
-
-    # 顶部品牌与日期徽章
-    badge_text = f"JLPT {article['level']} 毎日ニュース  |  {article['date']}  |  {article.get('category', '日常')}"
-    draw.rounded_rectangle([(80, 65), (920, 128)], radius=14, fill=(38, 99, 235))
-    draw.text((108, 76), badge_text, font=font_tag, fill=(255, 255, 255))
-
-    # 主标题居中上部（为底部双语字幕预留充足空间）
-    y_cursor = 185
-    for line in wrap_text(article["title_ja"], 18)[:3]:
-        draw.text((80, y_cursor), line, font=font_title, fill=(248, 250, 252))
-        y_cursor += 76
-
-    draw.text((80, y_cursor + 20), "完整假名注音与核心单词解析", font=font_sub, fill=(148, 163, 184))
-
-    # 视频底图（底部留空给 FFmpeg 字幕）
+    x = 110
+    badge = f"JLPT {article['level']} 毎日ニュース | {article['date']}"
+    bf = ImageFont.truetype(font_path, 28)
+    draw.rounded_rectangle([(x, 128), (x + draw.textlength(badge, font=bf) + 36, 182)],
+                           radius=12, fill=(43, 73, 188))
+    draw.text((x + 18, 138), badge, font=bf, fill=(255, 255, 255))
+    y = draw_left(draw, wrap_by_width(draw, article["title_ja"], ImageFont.truetype(font_path, 52), 790)[:3],
+                  x, 224, ImageFont.truetype(font_path, 52), (41, 35, 35), 68)
+    draw.line([(x, y + 14), (x + 120, y + 14)], fill=(238, 88, 35), width=5)
+    draw_left(draw, wrap_by_width(draw, article["title"], ImageFont.truetype(font_path, 36), 790)[:2],
+              x, y + 40, ImageFont.truetype(font_path, 36), (188, 57, 14), 48)
     img.save(bg_path, quality=92)
+    img.save(cover_path, quality=92)
 
-    # 封面图（额外加上醒目中文标题方便 B站/YouTube 点击）
-    cover = img.copy()
-    cdraw = ImageDraw.Draw(cover)
-    cdraw.rounded_rectangle([(80, 520), (1200, 645)], radius=18, fill=(15, 23, 42))
-    cdraw.text((112, 555), f"今日主题：{article['title'][:24]}", font=ImageFont.truetype(font_path, 40), fill=(250, 204, 21))
-    cover.save(cover_path, quality=92)
-
+def render_frames(article: dict, timings: list):
+    """逐句画面：上方假名读音行、中间日文原句、下方中文翻译，底部留波形区。"""
+    font_path = find_cjk_font()
+    os.makedirs("build/frames", exist_ok=True)
+    entries = []
+    for idx, sentence in enumerate(article["sentences"]):
+        img = load_background()
+        draw = ImageDraw.Draw(img)
+        x, width = 110, 790
+        badge = f"JLPT {article['level']} 毎日ニュース"
+        bf = ImageFont.truetype(font_path, 26)
+        draw.rounded_rectangle([(x, 120), (x + draw.textlength(badge, font=bf) + 32, 168)],
+                               radius=11, fill=(43, 73, 188))
+        draw.text((x + 16, 129), badge, font=bf, fill=(255, 255, 255))
+        reading = ruby_to_reading(sentence.get("ruby", "")) or sentence["ja"]
+        en_text = sentence.get("translations", {}).get("en", "")
+        # 自适应字号：从大到小试，直到整块文字装进白卡（底部留给波形）
+        for r_size, j_size, c_size, e_size in [(28, 46, 32, 26), (26, 43, 30, 25), (24, 40, 29, 24), (23, 37, 27, 23)]:
+            r_lines = wrap_by_width(draw, reading, ImageFont.truetype(font_path, r_size), width)
+            j_lines = wrap_by_width(draw, sentence["ja"], ImageFont.truetype(font_path, j_size), width)
+            c_lines = wrap_by_width(draw, sentence.get("cn", ""), ImageFont.truetype(font_path, c_size), width)
+            e_lines = wrap_by_width(draw, en_text, ImageFont.truetype(font_path, e_size), width) if en_text else []
+            total = (len(r_lines) * (r_size + 12) + 14 + len(j_lines) * (j_size + 14) + 34
+                     + len(c_lines) * (c_size + 12) + (10 + len(e_lines) * (e_size + 9) if e_lines else 0))
+            if 188 + total <= 592:
+                break
+        y = draw_left(draw, r_lines, x, 188, ImageFont.truetype(font_path, r_size), (43, 73, 188), r_size + 12)
+        y = draw_left(draw, j_lines, x, y + 14, ImageFont.truetype(font_path, j_size), (41, 35, 35), j_size + 14)
+        draw.line([(x, y + 10), (x + 120, y + 10)], fill=(238, 88, 35), width=5)
+        y = draw_left(draw, c_lines, x, y + 32, ImageFont.truetype(font_path, c_size), (188, 57, 14), c_size + 12)
+        if e_lines:
+            draw_left(draw, e_lines, x, y + 10, ImageFont.truetype(font_path, e_size), (89, 81, 78), e_size + 9)
+        frame_path = f"build/frames/frame_{idx:02d}.jpg"
+        img.save(frame_path, quality=90)
+        start_s, end_s = timings[idx][0], timings[idx][1]
+        next_start = timings[idx + 1][0] if idx + 1 < len(timings) else end_s + 0.4
+        entries.append((frame_path, max(0.5, next_start - start_s)))
+    with open("build/frames.txt", "w", encoding="utf-8") as f:
+        for frame_path, dur in entries:
+            f.write(f"file '{os.path.abspath(frame_path)}'\nduration {dur:.3f}\n")
+        f.write(f"file '{os.path.abspath(entries[-1][0])}'\n")
 
 def main():
     jst = datetime.timezone(datetime.timedelta(hours=9))
@@ -255,7 +351,8 @@ def main():
             article["youtube_id"] = None
             article["bvid"] = None
             os.makedirs("build", exist_ok=True)
-            synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+            timings = synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+            render_frames(article, timings)
             render_visuals(article, "build/bg.jpg", "build/cover.jpg")
             with open("data/latest.json", "w", encoding="utf-8") as f:
                 json.dump(article, f, ensure_ascii=False, indent=2)
@@ -277,7 +374,8 @@ def main():
     os.makedirs("build", exist_ok=True)
     os.makedirs("data/history", exist_ok=True)
 
-    synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+    timings = synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+    render_frames(article, timings)
     render_visuals(article, "build/bg.jpg", "build/cover.jpg")
 
     with open("data/latest.json", "w", encoding="utf-8") as f:
