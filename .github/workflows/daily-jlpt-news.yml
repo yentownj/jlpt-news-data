@@ -97,7 +97,8 @@ jobs:
           with open("data/latest.json", "w", encoding="utf-8") as f:
               json.dump(d, f, ensure_ascii=False, indent=2)
           PY
-            python scripts/bili_comment.py "$BVID" "$DATE" || echo "::warning::B站置顶评论发布失败，请手动在该视频下发置顶评论"
+            AID=$(echo "$UPLOAD_LOG" | grep -oE '"aid": Number\([0-9]+\)' | grep -oE '[0-9]+' | head -n 1 || true)
+            python scripts/bili_comment.py "$BVID" "$DATE" "$AID" || echo "::warning::B站置顶评论发布失败，请手动在该视频下发置顶评论"
           else
             echo "::warning::未获取到 B站 BV 号，可能 Cookie 过期，本次已自动降级仅发布网站与 YouTube"
           fi

@@ -261,7 +261,7 @@ def wrap_by_width(draw, text, font, max_width):
     merged = []
     for line in lines:
         # 行首标点只把标点本身并到上一行，不能整行合并
-        while merged and line and line[0] in "。、！？」）":
+        while merged and line and line[0] in "。、！？」）”’":
             merged[-1] += line[0]
             line = line[1:]
         if line:
@@ -296,10 +296,10 @@ def render_visuals(article: dict, bg_path: str, cover_path: str):
     draw.rounded_rectangle([(x, 128), (x + draw.textlength(badge, font=bf) + 36, 182)],
                            radius=12, fill=(43, 73, 188))
     draw.text((x + 18, 138), badge, font=bf, fill=(255, 255, 255))
-    y = draw_left(draw, wrap_by_width(draw, article["title_ja"], ImageFont.truetype(font_path, 52), 790)[:3],
+    y = draw_left(draw, wrap_by_width(draw, article["title_ja"], ImageFont.truetype(font_path, 56), 1040)[:3],
                   x, 224, ImageFont.truetype(font_path, 52), (41, 35, 35), 68)
     draw.line([(x, y + 14), (x + 120, y + 14)], fill=(238, 88, 35), width=5)
-    draw_left(draw, wrap_by_width(draw, article["title"], ImageFont.truetype(font_path, 36), 790)[:2],
+    draw_left(draw, wrap_by_width(draw, article["title"], ImageFont.truetype(font_path, 38), 860)[:2],
               x, y + 40, ImageFont.truetype(font_path, 36), (188, 57, 14), 48)
     img.save(bg_path, quality=92)
     img.save(cover_path, quality=92)
@@ -312,7 +312,7 @@ def render_frames(article: dict, timings: list):
     for idx, sentence in enumerate(article["sentences"]):
         img = load_background()
         draw = ImageDraw.Draw(img)
-        x, width = 110, 790
+        x, width = 110, 1040  # 读音/日文拉满白框；中文/英文收窄避开主播
         badge = f"JLPT {article['level']} 毎日ニュース"
         bf = ImageFont.truetype(font_path, 26)
         draw.rounded_rectangle([(x, 120), (x + draw.textlength(badge, font=bf) + 32, 168)],
@@ -321,11 +321,11 @@ def render_frames(article: dict, timings: list):
         reading = ruby_to_reading(sentence.get("ruby", "")) or sentence["ja"]
         en_text = sentence.get("translations", {}).get("en", "")
         # 自适应字号：从大到小试，直到整块文字装进白卡（底部留给波形）
-        for r_size, j_size, c_size, e_size in [(28, 46, 32, 26), (26, 43, 30, 25), (24, 40, 29, 24), (23, 37, 27, 23)]:
+        for r_size, j_size, c_size, e_size in [(32, 54, 36, 30), (30, 50, 34, 28), (28, 46, 32, 26), (26, 43, 30, 25), (24, 40, 29, 24)]:
             r_lines = wrap_by_width(draw, reading, ImageFont.truetype(font_path, r_size), width)
             j_lines = wrap_by_width(draw, sentence["ja"], ImageFont.truetype(font_path, j_size), width)
-            c_lines = wrap_by_width(draw, sentence.get("cn", ""), ImageFont.truetype(font_path, c_size), width)
-            e_lines = wrap_by_width(draw, en_text, ImageFont.truetype(font_path, e_size), width) if en_text else []
+            c_lines = wrap_by_width(draw, sentence.get("cn", ""), ImageFont.truetype(font_path, c_size), 860)
+            e_lines = wrap_by_width(draw, en_text, ImageFont.truetype(font_path, e_size), 860) if en_text else []
             total = (len(r_lines) * (r_size + 12) + 14 + len(j_lines) * (j_size + 14) + 34
                      + len(c_lines) * (c_size + 12) + (10 + len(e_lines) * (e_size + 9) if e_lines else 0))
             if 188 + total <= 592:

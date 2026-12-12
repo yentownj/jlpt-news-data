@@ -52,12 +52,16 @@ def request(url, cookies, form=None, referer="https://www.bilibili.com/"):
         body = urllib.parse.urlencode(form).encode()
         headers["Content-Type"] = "application/x-www-form-urlencoded"
     req = urllib.request.Request(url, data=body, headers=headers)
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        return json.load(resp)
+    try:
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            return json.load(resp)
+    except Exception as e:
+        return {"code": -1, "message": f"请求异常: {e}"}
 
 
 def main():
     bvid, date = sys.argv[1], sys.argv[2]
+    aid_arg = sys.argv[3] if len(sys.argv) > 3 else ""
     cookies = load_cookies()
     csrf = cookies.get("bili_jct", "")
     if not csrf or "SESSDATA" not in cookies:
@@ -65,8 +69,8 @@ def main():
 
     referer = f"https://www.bilibili.com/video/{bvid}"
     # 视频刚上传还在审核时 view 接口查不到，先重试等它可见
-    aid = None
-    for attempt in range(20):
+    aid = int(aid_arg) if aid_arg.isdigit() else None
+    for attempt in range(20 if not aid else 0):
         view = request(
             f"https://api.bilibili.com/x/web-interface/view?bvid={bvid}", cookies
         )
