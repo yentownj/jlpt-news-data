@@ -1,263 +1,278 @@
 {
-  "date": "2026-12-12",
-  "title": "日本便利店自助结账与健康便当普及",
-  "title_ja": "日本のコンビニで広がる便利な新しいサービス",
+  "title": "诺贝尔化学奖得主疎合宪三表示将继续致力于研究",
+  "title_ja": "ノーベル賞の疎合憲三さん「これからも研究を続けたい」",
   "title_i18n": {
-    "zh-CN": "日本便利店自助结账与健康便当普及",
-    "zh-TW": "日本便利商店自助結帳與健康便當普及",
-    "en": "Self-Checkout and Healthy Bentos Expand at Japanese Convenience Stores",
-    "ja": "日本のコンビニで広がるセルフレジと健康志向の弁当",
-    "ko": "일본 편의점 셀프 계산대와 건강 도시락 확산",
-    "vi": "Quầy tự thanh toán và cơm hộp lành mạnh phổ biến tại cửa hàng tiện lợi Nhật Bản",
-    "th": "เครื่องคิดเงินอัตโนมัติและข้าวกล่องเพื่อสุขภาพแพร่หลายในร้านสะดวกซื้อญี่ปุ่น",
-    "id": "Kasir Mandiri dan Bento Sehat Makin Populer di Minimarket Jepang"
+    "zh-CN": "诺贝尔化学奖得主疎合宪三表示将继续致力于研究",
+    "zh-TW": "諾貝爾化學獎得主疎合憲三表示將繼續致力於研究",
+    "en": "Nobel Chemistry Winner Kenso Soai Expresses Desire to Continue Research",
+    "ja": "ノーベル賞の疎合憲三さん「これからも研究を続けたい」",
+    "ko": "노벨 화학상 수상자 소아이 켄소 씨 '앞으로도 연구 계속하겠다'",
+    "vi": "Nhà khoa học đoạt giải Nobel Hóa học Kenso Soai bày tỏ nguyện vọng tiếp tục nghiên cứu",
+    "th": "เคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมี เผย 'อยากทำการวิจัยต่อไป'",
+    "id": "Pemenang Nobel Kimia Kenso Soai Menyatakan Ingin Terus Melakukan Penelitian"
   },
   "level": "N3",
-  "category": "日常生活",
-  "summary": "介绍日本便利店近年来推广的自助收银、无现金支付与注重营养均衡的新型便当服务。",
+  "category": "科技生活",
+  "summary": "获得诺贝尔化学奖的疎合宪三先生在记者会上展示金牌，并表达了培养年轻人才和继续开展研究的意愿。",
   "summary_i18n": {
-    "zh-CN": "介绍日本便利店近年来推广的自助收银、无现金支付与注重营养均衡的新型便当服务。",
-    "zh-TW": "介紹日本便利商店近年來推廣的自助收銀、無現金支付與注重營養均衡的新型便當服務。",
-    "en": "An overview of self-checkout registers, cashless payments, and nutrition-balanced bentos at Japanese convenience stores.",
-    "ja": "日本のコンビニで進むセルフレジやキャッシュレス決済、野菜を多く使った健康的な弁当などの新しい工夫を紹介します。",
-    "ko": "일본 편의점에서 확대되고 있는 셀프 계산대, 무현금 결제 및 영양 균형을 고려한 새로운 도시락 서비스를 소개합니다.",
-    "vi": "Giới thiệu dịch vụ tự thanh toán, thanh toán không tiền mặt và cơm hộp cân bằng dinh dưỡng tại cửa hàng tiện lợi Nhật Bản.",
-    "th": "แนะนำบริการคิดเงินด้วยตัวเอง การชำระเงินไร้เงินสด และข้าวกล่องเพื่อสุขภาพที่กำลังได้รับความนิยมในร้านสะดวกซื้อญี่ปุ่น",
-    "id": "Mengulas layanan kasir mandiri, pembayaran nontunai, dan bento bergizi seimbang di minimarket Jepang."
+    "zh-CN": "获得诺贝尔化学奖的疎合宪三先生在记者会上展示金牌，并表达了培养年轻人才和继续开展研究的意愿。",
+    "zh-TW": "獲得諾貝爾化學獎的疎合憲三先生在記者會上展示金牌，並表達了培養年輕人才和繼續開展研究的意願。",
+    "en": "Nobel Chemistry laureate Kenso Soai showcased his medal at a press conference and shared his hope to inspire young researchers and continue his studies.",
+    "ja": "ノーベル化学賞を受賞した疎合憲三さんが記者会見でメダルを披露し、若手の育成や今後の研究への意欲を語りました。",
+    "ko": "노벨 화학상을 수상한 소아이 켄소 씨가 기자회견에서 메달을 선보이며, 젊은 연구자 육성과 향후 연구에 대한 의지를 밝혔습니다.",
+    "vi": "Nhà khoa học đoạt giải Nobel Hóa học Kenso Soai đã khoe huy chương tại cuộc họp báo và chia sẻ mong muốn đào tạo thế hệ trẻ cũng như tiếp tục nghiên cứu.",
+    "th": "นายเคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมีได้โชว์เหรียญรางวัลในงานแถลงข่าว พร้อมเปิดเผยถึงความตั้งใจที่จะสร้างนักวิจัยรุ่นใหม่และทำการวิจัยต่อไป",
+    "id": "Pemenang Nobel Kimia Kenso Soai memamerkan medalinya di konferensi pers dan menyampaikan keinginannya untuk membimbing peneliti muda serta melanjutkan penelitian."
   },
   "sentences": [
     {
-      "ja": "最近、日本のコンビニでは、買い物をより便利にする新しいサービスが広がっています。",
-      "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のコンビニでは、<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をより<ruby>便利<rt>べんり</rt></ruby>にする<ruby>新<rt>あたら</rt></ruby>しいサービスが<ruby>広<rt>ひろ</rt></ruby>がっています。",
-      "cn": "最近，日本便利店中让购物更加便利的新服务正在不断普及。",
+      "ja": "ノーベル化学賞を受賞した疎合憲三さんが、授賞式の次の日に記者会見を行いました。",
+      "ruby": "<ruby>ノーベル<rt>のーべる</rt></ruby><ruby>化学賞<rt>かがくしょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>した<ruby>疎合<rt>そあい</rt></ruby><ruby>憲三<rt>けんそう</rt></ruby>さんが、<ruby>授賞式<rt>じゅしょうしき</rt></ruby>の<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
+      "cn": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。",
       "translations": {
-        "zh-CN": "最近，日本便利店中让购物更加便利的新服务正在不断普及。",
-        "zh-TW": "最近，日本便利商店中讓購物更加便利的新服務正在不斷普及。",
-        "en": "Recently, new services that make shopping more convenient have been spreading at convenience stores in Japan.",
-        "ja": "最近、日本のコンビニで買い物を楽にする新しい工夫が増えています。",
-        "ko": "최근 일본 편의점에서는 쇼핑을 더욱 편리하게 해주는 새로운 서비스가 확산되고 있습니다.",
-        "vi": "Gần đây, các dịch vụ mới giúp việc mua sắm tiện lợi hơn đang lan rộng tại các cửa hàng tiện lợi ở Nhật Bản.",
-        "th": "เมื่อไม่นานมานี้ บริการใหม่ๆ ที่ช่วยให้การซื้อของสะดวกยิ่งขึ้นกำลังแพร่หลายในร้านสะดวกซื้อของญี่ปุ่น",
-        "id": "Akhir-akhir ini, layanan baru yang membuat belanja lebih praktis makin meluas di minimarket Jepang."
+        "zh-CN": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。",
+        "zh-TW": "獲得諾貝爾化學獎的疎合憲三先生，在頒獎典禮的次日舉行了新聞發布會。",
+        "en": "Kenso Soai, winner of the Nobel Prize in Chemistry, held a press conference the day after the award ceremony.",
+        "ja": "ノーベル化学賞をとった疎合憲三さんが、授賞式の次の日に記者会見を開きました。",
+        "ko": "노벨 화학상을 수상한 소아이 켄소 씨가 시상식 다음 날 기자회견을 열었습니다.",
+        "vi": "Ông Kenso Soai, người đoạt giải Nobel Hóa học, đã tổ chức một cuộc họp báo vào ngày hôm sau lễ trao giải.",
+        "th": "นายเคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมี ได้จัดงานแถลงข่าวในวันถัดจากพิธีมอบรางวัล",
+        "id": "Kenso Soai, pemenang Hadiah Nobel Kimia, mengadakan konferensi pers sehari setelah upacara penganugerahan."
       }
     },
     {
-      "ja": "特に、利用者が自分で商品のバーコードを読み取るセルフレジが増えています。",
-      "ruby": "<ruby>特<rt>とく</rt></ruby>に、<ruby>利用者<rt>りようしゃ</rt></ruby>が<ruby>自分<rt>じぶん</rt></ruby>で<ruby>商品<rt>しょうひん</rt></ruby>のバーコードを<ruby>読<rt>よ</rt></ruby>み<ruby>取<rt>と</rt></ruby>るセルフレジが<ruby>増<rt>ふ</rt></ruby>えています。",
-      "cn": "特别是让顾客自己扫描商品条形码的自助收银机正在增多。",
+      "ja": "疎合さんは、受け取ったばかりの金色のメダルを笑顔で報道陣に見せました。",
+      "ruby": "<ruby>疎合<rt>そあい</rt></ruby>さんは、<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ったばかりの<ruby>金色<rt>きんいろ</rt></ruby>のメダルを<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>報道陣<rt>ほうどうじん</rt></ruby>に<ruby>見<rt>み</rt></ruby>せました。",
+      "cn": "疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。",
       "translations": {
-        "zh-CN": "特别是让顾客自己扫描商品条形码的自助收银机正在增多。",
-        "zh-TW": "特別是讓顧客自己掃描商品條碼的自助收銀機正在增多。",
-        "en": "In particular, self-checkout registers where customers scan product barcodes themselves are increasing.",
-        "ja": "特にお客さんが自分でバーコードをスキャンするレジが増えています。",
-        "ko": "특히 이용자가 직접 상품의 바코드를 스캔하는 셀프 계산대가 늘어나고 있습니다.",
-        "vi": "Đặc biệt, quầy tự thanh toán nơi khách hàng tự quét mã vạch sản phẩm đang ngày càng tăng.",
-        "th": "โดยเฉพาะเครื่องคิดเงินอัตโนมัติที่ลูกค้าสแกนบาร์โค้ดสินค้าด้วยตัวเองกำลังเพิ่มมากขึ้น",
-        "id": "Khususnya, mesin kasir mandiri tempat pelanggan memindai sendiri kode batang produk semakin bertambah."
+        "zh-CN": "疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。",
+        "zh-TW": "疎合先生笑著向媒體展示了他在剛剛領到的金色獎牌。",
+        "en": "Mr. Soai showed the gold medal he had just received to the press with a smile.",
+        "ja": "疎合さんは、もらったばかりの金のメダルをにこにこしながら記者たちに見せました。",
+        "ko": "소아이 씨는 방금 받은 금메달을 미소 지으며 취재진에게 보여주었습니다.",
+        "vi": "Ông Soai đã mỉm cười khoe chiếc huy chương vàng vừa nhận được với giới truyền thông.",
+        "th": "นายโซไอได้ยิ้มและแสดงเหรียญทองที่เพิ่งได้รับให้กองทัพผู้สื่อข่าวได้ชม",
+        "id": "Soai memperlihatkan medali emas yang baru saja diterimanya kepada pers sambil tersenyum."
       }
     },
     {
-      "ja": "朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています。",
-      "ruby": "<ruby>朝<rt>あさ</rt></ruby>の<ruby>忙<rt>いそが</rt></ruby>しい<ruby>時間<rt>じかん</rt></ruby>でも、<ruby>待<rt>ま</rt></ruby>ち<ruby>時間<rt>じかん</rt></ruby>が<ruby>短<rt>みじか</rt></ruby>くなるため、<ruby>多<rt>おお</rt></ruby>くの<ruby>会社員<rt>かいしゃいん</rt></ruby>や<ruby>学生<rt>がくせい</rt></ruby>に<ruby>喜<rt>よろこ</rt></ruby>ばれています。",
-      "cn": "即使在忙碌的早晨，因为等待时间变短了，也受到许多上班族和学生的欢迎。",
+      "ja": "彼は「素晴らしい賞をもらうことができて、とても光栄です」と喜びを語りました。",
+      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は「<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>賞<rt>しょう</rt></ruby>をもらうことができて、とても<ruby>光栄<rt>こうえい</rt></ruby>です」と<ruby>喜<rt>よろこ</rt></ruby>びを<ruby>語<rt>かた</rt></ruby>りました。",
+      "cn": "他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”",
       "translations": {
-        "zh-CN": "即使在忙碌的早晨，因为等待时间变短了，也受到许多上班族和学生的欢迎。",
-        "zh-TW": "即使在忙碌的早晨，因為等待時間變短了，也受到許多上班族和學生的歡迎。",
-        "en": "Even during busy morning hours, shorter wait times are appreciated by many office workers and students.",
-        "ja": "忙しい朝でも並ぶ時間が短くなるので、会社員や学生に人気があります。",
-        "ko": "바쁜 아침 시간에도 대기 시간이 줄어들기 때문에 많은 직장인과 학생들에게 좋은 반응을 얻고 있습니다.",
-        "vi": "Ngay cả vào buổi sáng bận rộn, thời gian chờ đợi được rút ngắn nên rất được nhân viên văn phòng và học sinh ưa chuộng.",
-        "th": "แม้ในช่วงเช้าที่เร่งรีบ เวลาในการรอคิวก็สั้นลง จึงเป็นที่ชื่นชอบของพนักงานบริษัทและนักเรียนนักศึกษาจำนวนมาก",
-        "id": "Bahkan pada pagi hari yang sibuk, waktu tunggu menjadi lebih singkat sehingga disukai banyak pekerja kantoran dan pelajar."
+        "zh-CN": "他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”",
+        "zh-TW": "他表達了自己的喜悅，說道：「能夠獲得這麼棒的獎項，感到非常榮幸。」",
+        "en": "He expressed his joy, saying, 'I am very honored to receive such a wonderful award.'",
+        "ja": "彼は「こんなに素晴らしい賞をもらえて、とても嬉しいです」と喜びを話しました。",
+        "ko": "그는 \"이렇게 멋진 상을 받게 되어 매우 영광입니다\"라며 기쁨을 전했습니다.",
+        "vi": "Ông bày tỏ niềm vui: 'Tôi rất vinh dự khi nhận được giải thưởng tuyệt vời này.'",
+        "th": "เขากล่าวถึงความดีใจว่า 'รู้สึกเป็นเกียรติอย่างยิ่งที่ได้รับรางวัลอันยอดเยี่ยมนี้'",
+        "id": "Dia mengungkapkan kegembiraannya, 'Saya sangat terhormat bisa menerima penghargaan yang luar biasa ini.'"
       }
     },
     {
-      "ja": "また、健康を意識する人が増えたことで、野菜を多く使った弁当も人気を集めています。",
-      "ruby": "<ruby>また<rt>また</rt></ruby>、<ruby>健康<rt>けんこう</rt></ruby>を<ruby>意識<rt>いしき</rt></ruby>する<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えたことで、<ruby>野菜<rt>やさい</rt></ruby>を<ruby>多<rt>おお</rt></ruby>く<ruby>使<rt>つか</rt></ruby>った<ruby>弁当<rt>べんとう</rt></ruby>も<ruby>人気<rt>にんき</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
-      "cn": "此外，随着注重健康的人越来越多，大量使用蔬菜的便当也很受欢迎。",
+      "ja": "また、「今回の受賞をきっかけに、若手の研究者が増えてほしい」と期待を伝えました。",
+      "ruby": "また、「<ruby>今回<rt>こんかい</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>をきっかけに、<ruby>若手<rt>わかて</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えてほしい」と<ruby>期待<rt>きたい</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えました。",
+      "cn": "他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”",
       "translations": {
-        "zh-CN": "此外，随着注重健康的人越来越多，大量使用蔬菜的便当也很受欢迎。",
-        "zh-TW": "此外，隨著注重健康的人越來越多，大量使用蔬菜的便當也很受歡迎。",
-        "en": "Also, as more people become health-conscious, bentos made with plenty of vegetables are gaining popularity.",
-        "ja": "また、体にいい食事を気にする人が増え、野菜たっぷりの弁当もよく売れています。",
-        "ko": "또한 건강을 신경 쓰는 사람이 늘어나면서 채소를 많이 사용한 도시락도 인기를 끌고 있습니다.",
-        "vi": "Ngoài ra, khi ngày càng nhiều người quan tâm đến sức khỏe, các hộp cơm dùng nhiều rau củ cũng rất được ưa chuộng.",
-        "th": "นอกจากนี้ เนื่องจากผู้ที่ใส่ใจสุขภาพมีจำนวนเพิ่มขึ้น ข้าวกล่องที่ใช้ผักปริมาณมากจึงได้รับความนิยมเช่นกัน",
-        "id": "Selain itu, seiring meningkatnya jumlah orang yang sadar kesehatan, bento yang banyak menggunakan sayuran juga semakin digemari."
+        "zh-CN": "他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”",
+        "zh-TW": "他還寄予期望說：「希望以此獲獎為契機，能有更多的年輕研究人員出現。」",
+        "en": "He also expressed his hope, saying, 'I hope this award will encourage more young researchers to emerge.'",
+        "ja": "また、「この受賞をきっかけにして、若い研究者が増えてほしい」と期待を話しました。",
+        "ko": "또한 \"이번 수상을 계기로 젊은 연구자가 늘어나기를 바란다\"고 기대감을 드러냈습니다.",
+        "vi": "Ông cũng chia sẻ kỳ vọng: 'Tôi hy vọng giải thưởng này sẽ là động lực để có thêm nhiều nhà nghiên cứu trẻ.'",
+        "th": "นอกจากนี้ เขายังหวังว่า 'อยากให้การได้รับรางวัลครั้งนี้เป็นโอกาสให้มีนักวิจัยรุ่นใหม่เพิ่มขึ้น'",
+        "id": "Dia juga menyampaikan harapannya, 'Saya berharap penghargaan ini menjadi pemicu bertambahnya peneliti muda.'"
       }
     },
     {
-      "ja": "これからも、私たちの生活に合わせてコンビニはさらに進化していくでしょう。",
-      "ruby": "これからも、<ruby>私<rt>わたし</rt></ruby>たちの<ruby>生活<rt>せいかつ</rt></ruby>に<ruby>合<rt>あ</rt></ruby>わせてコンビニはさらに<ruby>進化<rt>しんか</rt></ruby>していくでしょう。",
-      "cn": "今后，便利店也将配合我们的生活不断进步吧。",
+      "ja": "疎合さんはこれからも大学で新しい発見のために研究を続けたいと考えています。",
+      "ruby": "<ruby>疎合<rt>そあい</rt></ruby>さんはこれからも<ruby>大学<rt>だいがく</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>発見<rt>はっけん</rt></ruby>のために<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+      "cn": "疎合先生打算今后继续在大学里为了新的发现而坚持研究。",
       "translations": {
-        "zh-CN": "今后，便利店也将配合我们的生活不断进步吧。",
-        "zh-TW": "今後，便利商店也將配合我們的生活不斷進步吧。",
-        "en": "Going forward, convenience stores will likely continue to evolve in step with our daily lives.",
-        "ja": "これからも、私たちの毎日の生活に合わせてコンビニはさらに変わっていくでしょう。",
-        "ko": "앞으로도 우리의 생활 방식에 맞춰 편의점은 더욱 발전해 나갈 것입니다.",
-        "vi": "Trong tương lai, các cửa hàng tiện lợi sẽ tiếp tục phát triển để phù hợp với cuộc sống của chúng ta.",
-        "th": "ต่อจากนี้ไป ร้านสะดวกซื้อก็จะพัฒนาให้เข้ากับวิถีชีวิตของพวกเรามากยิ่งขึ้นต่อไป",
-        "id": "Ke depannya, minimarket pun akan terus berkembang menyesuaikan kebutuhan hidup kita."
+        "zh-CN": "疎合先生打算今后继续在大学里为了新的发现而坚持研究。",
+        "zh-TW": "疎合先生打算今後繼續在大學裡為了新的發現而堅持研究。",
+        "en": "Mr. Soai intends to continue his research at the university for new discoveries in the future.",
+        "ja": "疎合さんはこれからも大学で新しい発見をするために研究を続けたいと思っています。",
+        "ko": "소아이 씨는 앞으로도 대학에서 새로운 발견을 위해 연구를 계속하고자 합니다.",
+        "vi": "Ông Soai dự định sẽ tiếp tục nghiên cứu tại trường đại học vì những phát hiện mới trong tương lai.",
+        "th": "นายโซไอตั้งใจว่าจะยังคงทำการวิจัยต่อไปที่มหาวิทยาลัยเพื่อการค้นพบใหม่ๆ",
+        "id": "Soai berencana untuk terus melakukan penelitian di universitas demi penemuan-penemuan baru di masa depan."
+      }
+    },
+    {
+      "ja": "年齢に関係なく挑戦を続ける彼の姿勢に、多くの人が感動しています。",
+      "ruby": "<ruby>年齢<rt>ねんれい</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>なく<ruby>挑戦<rt>ちょうせん</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける<ruby>彼<rt>かれ</rt></ruby>の<ruby>姿勢<rt>しせい</rt></ruby>に、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>感動<rt>かんどう</rt></ruby>しています。",
+      "cn": "不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
+      "translations": {
+        "zh-CN": "不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
+        "zh-TW": "不受年齡限制、堅持不懈追求挑戰的態度，深深打動了許多人。",
+        "en": "Many people are moved by his attitude of continuing to take on challenges regardless of age.",
+        "ja": "年に関係なく挑戦を続ける彼の姿に、たくさんの人が心を動かされています。",
+        "ko": "나이와 상관없이 도전을 이어가는 그의 모습에 많은 사람들이 감동하고 있습니다.",
+        "vi": "Thái độ tiếp tục thử thách bản thân không quan trọng tuổi tác của ông đã làm nhiều người xúc động.",
+        "th": "ทัศนคติของเขาที่ยังคงท้าทายตัวเองโดยไม่เกี่ยงเรื่องอายุทำให้ผู้คนมากมายประทับใจ",
+        "id": "Banyak orang tersentuh oleh sikapnya yang terus menerima tantangan tanpa memandang usia."
       }
     }
   ],
   "vocab": [
     {
-      "word": "利用者",
-      "reading": "りようしゃ",
-      "meaning": "使用者、顾客（名词）",
+      "word": "受賞",
+      "reading": "じゅしょう",
+      "meaning": "获奖，得奖",
       "meaning_i18n": {
-        "zh-CN": "使用者、顾客（名词）",
-        "zh-TW": "使用者、顧客（名詞）",
-        "en": "user; customer (noun)",
-        "ja": "サービスや店を使う人（名詞）",
-        "ko": "이용자, 사용자 (명사)",
-        "vi": "người sử dụng, khách hàng (danh từ)",
-        "th": "ผู้ใช้บริการ, ลูกค้า (คำนาม)",
-        "id": "pengguna, pelanggan (nomina)"
+        "zh-CN": "获奖，得奖",
+        "zh-TW": "獲獎，得獎",
+        "en": "winning an award",
+        "ja": "賞をもらうこと",
+        "ko": "수상",
+        "vi": "nhận giải thưởng",
+        "th": "การได้รับรางวัล",
+        "id": "menerima penghargaan"
       },
       "level": "N3"
     },
     {
-      "word": "読み取る",
-      "reading": "よみとる",
-      "meaning": "读取、扫描（动词）",
+      "word": "記者会見",
+      "reading": "きしゃかいけん",
+      "meaning": "新闻发布会，记者招待会",
       "meaning_i18n": {
-        "zh-CN": "读取、扫描（动词）",
-        "zh-TW": "讀取、掃描（動詞）",
-        "en": "to read; to scan (verb)",
-        "ja": "データや意味などを読み込んで知る（動詞）",
-        "ko": "읽어 들이다, 스캔하다 (동사)",
-        "vi": "đọc, quét dữ liệu (động từ)",
-        "th": "อ่านค่า, สแกน (คำกริยา)",
-        "id": "membaca, memindai (verba)"
+        "zh-CN": "新闻发布会，记者招待会",
+        "zh-TW": "新聞發布會，記者招待會",
+        "en": "press conference",
+        "ja": "記者を集めて質問に答えること",
+        "ko": "기자회견",
+        "vi": "cuộc họp báo",
+        "th": "การแถลงข่าว",
+        "id": "konferensi pers"
       },
       "level": "N3"
     },
     {
-      "word": "セルフレジ",
-      "reading": "せるふれじ",
-      "meaning": "自助收银台（名词）",
+      "word": "報道陣",
+      "reading": "ほうどうじん",
+      "meaning": "媒体报道人员，新闻界人士",
       "meaning_i18n": {
-        "zh-CN": "自助收银台（名词）",
-        "zh-TW": "自助收銀台（名詞）",
-        "en": "self-checkout register (noun)",
-        "ja": "客が自分で精算するレジ（名詞）",
-        "ko": "셀프 계산대 (명사)",
-        "vi": "quầy tự thanh toán (danh từ)",
-        "th": "เครื่องคิดเงินด้วยตัวเอง (คำนาม)",
-        "id": "kasir mandiri (nomina)"
+        "zh-CN": "媒体报道人员，新闻界人士",
+        "zh-TW": "媒體報導人員，新聞界人士",
+        "en": "press corps / members of the media",
+        "ja": "取材をする記者たちのグループ",
+        "ko": "취재진",
+        "vi": "giới truyền thông / các nhà báo",
+        "th": "กองทัพผู้สื่อข่าว",
+        "id": "pers / jurnalis"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "光栄",
+      "reading": "こうえい",
+      "meaning": "光荣，荣幸",
+      "meaning_i18n": {
+        "zh-CN": "光荣，荣幸",
+        "zh-TW": "光榮，榮幸",
+        "en": "honored / privilege",
+        "ja": "名誉に思うこと",
+        "ko": "영광",
+        "vi": "vinh dự",
+        "th": "เป็นเกียรติ",
+        "id": "kehormatan / bangga"
       },
       "level": "N3"
     },
     {
-      "word": "待ち時間",
-      "reading": "まちじかん",
-      "meaning": "等待时间（名词）",
+      "word": "若手",
+      "reading": "わかて",
+      "meaning": "年轻一辈，年轻的干将",
       "meaning_i18n": {
-        "zh-CN": "等待时间（名词）",
-        "zh-TW": "等待時間（名詞）",
-        "en": "waiting time (noun)",
-        "ja": "順番が来るまで待つ時間（名詞）",
-        "ko": "대기 시간 (명사)",
-        "vi": "thời gian chờ đợi (danh từ)",
-        "th": "เวลารอคอย (คำนาม)",
-        "id": "waktu tunggu (nomina)"
+        "zh-CN": "年轻一辈，年轻的干将",
+        "zh-TW": "年輕一輩，年輕的幹將",
+        "en": "young person / young professional",
+        "ja": "年齢が若い人",
+        "ko": "젊은이 / 신진",
+        "vi": "người trẻ tuổi / thế hệ trẻ",
+        "th": "คนรุ่นใหม่",
+        "id": "orang muda / peneliti muda"
       },
-      "level": "N4"
+      "level": "N2"
     },
     {
-      "word": "意識する",
-      "reading": "いしきする",
-      "meaning": "意识到、注重（动词）",
+      "word": "挑戦",
+      "reading": "ちょうせん",
+      "meaning": "挑战",
       "meaning_i18n": {
-        "zh-CN": "意识到、注重（动词）",
-        "zh-TW": "意識到、注重（動詞）",
-        "en": "to be conscious of; to pay attention to (verb)",
-        "ja": "気に留めて考える（動詞）",
-        "ko": "의식하다, 신경 쓰다 (동사)",
-        "vi": "ý thức, chú trọng (động từ)",
-        "th": "ตระหนัก, ใส่ใจ (คำกริยา)",
-        "id": "menyadari, memperhatikan (verba)"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "進化する",
-      "reading": "しんかする",
-      "meaning": "进化、发展（动词）",
-      "meaning_i18n": {
-        "zh-CN": "进化、发展（动词）",
-        "zh-TW": "進化、發展（動詞）",
-        "en": "to evolve; to advance (verb)",
-        "ja": "よりよく変化し発展する（動詞）",
-        "ko": "진화하다, 발전하다 (동사)",
-        "vi": "tiến hóa, phát triển (động từ)",
-        "th": "วิวัฒนาการ, พัฒนา (คำกริยา)",
-        "id": "berevolusi, berkembang (verba)"
+        "zh-CN": "挑战",
+        "zh-TW": "挑戰",
+        "en": "challenge",
+        "ja": "難しいことに取り組むこと",
+        "ko": "도전",
+        "vi": "thử thách",
+        "th": "การท้าทาย",
+        "id": "tantangan"
       },
       "level": "N3"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜ていく",
-      "meaning": "表示变化或动作从现在向未来持续发展下去",
+      "pattern": "V-た＋ばかり",
+      "meaning": "刚做完某动作，刚完成某事",
       "meaning_i18n": {
-        "zh-CN": "表示变化或动作从现在向未来持续发展下去",
-        "zh-TW": "表示變化或動作從現在向未來持續發展下去",
-        "en": "Indicates a change or action continuing into the future",
-        "ja": "これから先も変化や動きが続いていくことを表す",
-        "ko": "현재에서 미래로 변화나 동작이 계속 진행됨을 나타냄",
-        "vi": "Diễn tả sự thay đổi hoặc hành động tiếp diễn về tương lai",
-        "th": "แสดงการเปลี่ยนแปลงหรือการกระทำที่ดำเนินต่อไปในอนาคต",
-        "id": "Menyatakan perubahan atau tindakan yang terus berlanjut ke masa depan"
+        "zh-CN": "刚做完某动作，刚完成某事",
+        "zh-TW": "剛做完某動作，剛完成某事",
+        "en": "have just done something",
+        "ja": "〜した直後であること",
+        "ko": "막 ~한 참이다",
+        "vi": "vừa mới làm gì",
+        "th": "เพิ่งจะ...เสร็จ",
+        "id": "baru saja melakukan sesuatu"
       },
-      "example": "コンビニはさらに進化していくでしょう。"
+      "example": "受け取ったばかりのメダルを見せました。"
     },
     {
-      "pattern": "〜に合わせて",
-      "meaning": "配合……、适应……",
+      "pattern": "V-て＋ほしい",
+      "meaning": "希望（他人）做某事",
       "meaning_i18n": {
-        "zh-CN": "配合……、适应……",
-        "zh-TW": "配合……、適應……",
-        "en": "in accordance with; adapting to...",
-        "ja": "相手や状況に合うようにすることを表す",
-        "ko": "~에 맞추어, ~에 따라",
-        "vi": "phù hợp với..., theo...",
-        "th": "ให้เข้ากับ..., สอดคล้องกับ...",
-        "id": "menyesuaikan dengan..., sejalan dengan..."
+        "zh-CN": "希望（他人）做某事",
+        "zh-TW": "希望（他人）做某事",
+        "en": "want someone to do something",
+        "ja": "他の人に〜してほしいと願うこと",
+        "ko": "~해 주었으면 좋겠다",
+        "vi": "muốn ai đó làm gì",
+        "th": "อยากให้ (ผู้อื่น) ทำ...",
+        "id": "ingin seseorang melakukan sesuatu"
       },
-      "example": "生活に合わせて新しいサービスが生まれます。"
+      "example": "若手の研究者が増えてほしいです。"
     }
   ],
   "quiz": [
     {
-      "question": "本文によると、セルフレジが喜ばれている理由は何ですか。",
+      "question": "疎合憲三さんの発言や考えについて、本文の内容と合っているものはどれですか。",
       "options": [
-        "商品の値段が安くなるから",
-        "忙しい時間でも待ち時間が短くなるから",
-        "野菜の弁当が無料でもらえるから",
-        "店員とゆっくり話せるから"
+        "今回の受賞をきっかけに、若い研究者が増えることを願っている。",
+        "賞をもらったので、これからは研究をやめて休もうと考えている。",
+        "授賞式で受け取ったメダルを見せるのを嫌がった。",
+        "年齢のせいで新しいことに挑戦するのが難しくなったと言っている。"
       ],
-      "answer_index": 1,
-      "explanation": "原文第三句明确提到「朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています」。",
+      "answer_index": 0,
+      "explanation": "第四句明确提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此获奖为契机，年轻研究员能够增加），因此选项1正确。选项2与第五句的“想继续研究”矛盾；选项3与第二句“笑着展示奖牌”矛盾；选项4与第六句“不顾年龄继续挑战”矛盾。",
       "explanation_i18n": {
-        "zh-CN": "原文第三句明确提到「朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています」。",
-        "zh-TW": "原文第三句明確提到「朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています」。",
-        "en": "The third sentence states that even during busy mornings, shorter wait times make it popular among office workers and students.",
-        "ja": "3文目に「朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています」と書いてあります。",
-        "ko": "세 번째 문장에 바쁜 아침 시간에도 대기 시간이 짧아지기 때문에 많은 직장인과 학생들에게 환영받는다고 나와 있습니다.",
-        "vi": "Câu thứ ba nêu rõ rằng ngay cả vào buổi sáng bận rộn, thời gian chờ ngắn hơn nên được nhiều nhân viên và học sinh yêu thích.",
-        "th": "ประโยคที่ 3 ระบุชัดเจนว่าแม้ในช่วงเช้าที่เร่งรีบ เวลาในการรอคิวสั้นลงจึงเป็นที่ชื่นชอบของพนักงานบริษัทและนักเรียน",
-        "id": "Kalimat ketiga menjelaskan bahwa bahkan di pagi yang sibuk, waktu tunggu menjadi lebih singkat sehingga disukai pekerja dan pelajar."
+        "zh-CN": "第四句明确提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此获奖为契机，年轻研究员能够增加），因此选项1正确。选项2与第五句的“想继续研究”矛盾；选项3与第二句“笑着展示奖牌”矛盾；选项4与第六句“不顾年龄继续挑战”矛盾。",
+        "zh-TW": "第四句明確提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此獲獎為契機，年輕研究員能夠增加），因此選項1正確。選項2與第五句的「想繼續研究」矛盾；選項3與第二句「笑著展示獎牌」矛盾；選項4與第六句「不顧年齡繼續挑戰」矛盾。",
+        "en": "Option 1 is correct because sentence 4 explicitly states he hopes the award will lead to an increase in young researchers. Option 2 contradicts sentence 5; option 3 contradicts sentence 2; option 4 contradicts sentence 6.",
+        "ja": "4文目に「若手の研究者が増えてほしい」とあるので、選択肢1が正解です。2は5文目の「研究を続けたい」、3は2文目の「笑顔で見せた」、4は6文目の「挑戦を続ける」と矛盾します。",
+        "ko": "네 번째 문장에서 '젊은 연구자가 늘어나기를 바란다'고 하였으므로 1번이 정답입니다. 2번은 연구를 계속하겠다는 5번째 문장, 3번은 미소 지으며 보여주었다는 2번째 문장, 4번은 도전을 계속한다는 6번째 문장과 반대됩니다.",
+        "vi": "Lựa chọn 1 đúng vì câu 4 ghi rõ ông hy vọng giải thưởng sẽ giúp tăng số lượng nhà nghiên cứu trẻ. Lựa chọn 2 mâu thuẫn với câu 5; lựa chọn 3 mâu thuẫn với câu 2; lựa chọn 4 mâu thuẫn với câu 6.",
+        "th": "ตัวเลือก 1 ถูกต้องเพราะประโยคที่ 4 ระบุชัดเจนว่าอยากให้มีนักวิจัยรุ่นใหม่เพิ่มขึ้น ตัวเลือก 2 ขัดแย้งกับประโยคที่ 5 ตัวเลือก 3 ขัดแย้งกับประโยคที่ 2 และตัวเลือก 4 ขัดแย้งกับประโยคที่ 6",
+        "id": "Opsi 1 benar karena kalimat ke-4 menyatakan ia berharap penghargaan ini menambah jumlah peneliti muda. Opsi 2 bertentangan dengan kalimat ke-5; opsi 3 bertentangan dengan kalimat ke-2; opsi 4 bertentangan dengan kalimat ke-6."
       }
     }
   ],
-  "jp_text": "最近、日本のコンビニでは、買い物をより便利にする新しいサービスが広がっています。特に、利用者が自分で商品のバーコードを読み取るセルフレジが増えています。朝の忙しい時間でも、待ち時間が短くなるため、多くの会社員や学生に喜ばれています。また、健康を意識する人が増えたことで、野菜を多く使った弁当も人気を集めています。これからも、私たちの生活に合わせてコンビニはさらに進化していくでしょう。",
-  "cn_text": "最近，日本便利店中让购物更加便利的新服务正在不断普及。特别是让顾客自己扫描商品条形码的自助收银机正在增多。即使在忙碌的早晨，因为等待时间变短了，也受到许多上班族和学生的欢迎。此外，随着注重健康的人越来越多，大量使用蔬菜的便当也很受欢迎。今后，便利店也将配合我们的生活不断进步吧。",
+  "date": "2026-12-12",
+  "jp_text": "ノーベル化学賞を受賞した疎合憲三さんが、授賞式の次の日に記者会見を行いました。疎合さんは、受け取ったばかりの金色のメダルを笑顔で報道陣に見せました。彼は「素晴らしい賞をもらうことができて、とても光栄です」と喜びを語りました。また、「今回の受賞をきっかけに、若手の研究者が増えてほしい」と期待を伝えました。疎合さんはこれからも大学で新しい発見のために研究を続けたいと考えています。年齢に関係なく挑戦を続ける彼の姿勢に、多くの人が感動しています。",
+  "cn_text": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”疎合先生打算今后继续在大学里为了新的发现而坚持研究。不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
   "bili_safe": true,
-  "youtube_id": null,
-  "bvid": null
+  "youtube_id": "VrKL66dZEe8",
+  "bvid": "BV177yAzeE4c"
 }
