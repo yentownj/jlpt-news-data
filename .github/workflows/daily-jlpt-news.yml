@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "30 22 * * *" # UTC 22:30 = 北京时间次日 06:30 / 东京时间 07:30
   workflow_dispatch:
+    inputs:
+      reuse_today:
+        description: "复用今日已发布新闻内容重新合成并重新发布"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -43,6 +48,7 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
           AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
           AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+          REUSE_LATEST: ${{ inputs.reuse_today }}
         run: |
           python scripts/generate_news.py
           bash scripts/make_video.sh
@@ -69,7 +75,7 @@ jobs:
           printf '%s' "$BILI_COOKIES" > cookies.json
           TITLE=$(python -c "import json; d=json.load(open('data/latest.json')); print(f\"【JLPT每日日语新闻】{d['title']}（{d['level']}精听）\"[:80])")
           DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['date'])")
-          DESC="完整假名注音、单词解析与免费精读请访问：https://jlpt.toolyoyo.com/news/${DATE}"
+          DESC="完整假名注音、单词解析与免费精读，链接见置顶评论。"
 
           UPLOAD_LOG=$(biliup -u cookies.json upload build/output.mp4 \
             --copyright 1 \
@@ -90,6 +96,7 @@ jobs:
           with open("data/latest.json", "w", encoding="utf-8") as f:
               json.dump(d, f, ensure_ascii=False, indent=2)
           PY
+            python scripts/bili_comment.py "$BVID" "$DATE" || echo "::warning::B站置顶评论发布失败，请手动在该视频下发置顶评论"
           else
             echo "::warning::未获取到 B站 BV 号，可能 Cookie 过期，本次已自动降级仅发布网站与 YouTube"
           fi

@@ -3,6 +3,7 @@ import glob
 import json
 import os
 import re
+from xml.sax.saxutils import escape as xml_escape
 import feedparser
 import azure.cognitiveservices.speech as speechsdk
 from openai import OpenAI
@@ -153,13 +154,23 @@ def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str
 
     synthesizer.synthesis_word_boundary.connect(on_boundary)
 
-    full_text = "\n".join(s["ja"] for s in sentences)
-    result = synthesizer.speak_text_async(full_text).get()
+    # SSML 合成：逐句 <s> + 固定句间停顿 + 略放慢语速，避免纯文本逐句起调造成的语气中断
+    ssml_sentences = "".join(
+        f"<s>{xml_escape(s['ja'])}</s>" + ('<break time="350ms"/>' if i < len(sentences) - 1 else "")
+        for i, s in enumerate(sentences)
+    )
+    ssml = (
+        '<speak version="1.0" xmlns="http://www.w3.org/2001/10/synthesis" xml:lang="ja-JP">'
+        '<voice name="ja-JP-NanamiNeural"><prosody rate="-5%">'
+        f"{ssml_sentences}</prosody></voice></speak>"
+    )
+    result = synthesizer.speak_ssml_async(ssml).get()
     if result.reason != speechsdk.ResultReason.SynthesizingAudioCompleted:
         raise RuntimeError(f"Azure TTS 合成失败: {result.reason}")
 
     # 兜底：若句级事件未触发则按字符比例估算字幕时间轴
-    if not timings:
+    if len(timings) != len(sentences):
+        timings = []
         total_dur = max(10.0, result.audio_duration.total_seconds())
         total_chars = sum(len(s["ja"]) for s in sentences) or 1
         cur = 0.0
@@ -219,7 +230,7 @@ def render_visuals(article: dict, bg_path: str, cover_path: str):
         draw.text((80, y_cursor), line, font=font_title, fill=(248, 250, 252))
         y_cursor += 76
 
-    draw.text((80, y_cursor + 20), "jlpt.toolyoyo.com · 完整假名注音与核心单词解析", font=font_sub, fill=(148, 163, 184))
+    draw.text((80, y_cursor + 20), "完整假名注音与核心单词解析", font=font_sub, fill=(148, 163, 184))
 
     # 视频底图（底部留空给 FFmpeg 字幕）
     img.save(bg_path, quality=92)
@@ -235,6 +246,21 @@ def render_visuals(article: dict, bg_path: str, cover_path: str):
 def main():
     jst = datetime.timezone(datetime.timedelta(hours=9))
     date_str = datetime.datetime.now(jst).strftime("%Y-%m-%d")
+
+    if os.environ.get("REUSE_LATEST") == "true" and os.path.exists("data/latest.json"):
+        with open("data/latest.json", encoding="utf-8") as f:
+            article = json.load(f)
+        if article.get("date") == date_str:
+            print(f"复用今日已发布新闻重新合成: {article['title']}")
+            article["youtube_id"] = None
+            article["bvid"] = None
+            os.makedirs("build", exist_ok=True)
+            synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+            render_visuals(article, "build/bg.jpg", "build/cover.jpg")
+            with open("data/latest.json", "w", encoding="utf-8") as f:
+                json.dump(article, f, ensure_ascii=False, indent=2)
+            print(f"重新生成完成，B站合规结果: {article['bili_safe']}")
+            return
 
     raw_entries = fetch_rss_entries()
     candidates = prefilter_candidates(raw_entries, max_candidates=8)
