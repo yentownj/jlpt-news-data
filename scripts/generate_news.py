@@ -224,7 +224,7 @@ def load_background(w=1280, h=720):
     anchor_path = os.path.join(os.path.dirname(__file__), "..", "assets", "anchor.png")
     if os.path.exists(anchor_path):
         anchor = Image.open(anchor_path).convert("RGBA")
-        anchor.thumbnail((330, 400))
+        anchor.thumbnail((240, 300))
         img.paste(anchor, (w - anchor.width - 18, h - anchor.height), anchor)
     return img
 
@@ -248,8 +248,9 @@ def wrap_by_width(draw, text, font, max_width):
             lines.append(cur)
         return lines
     lines, cur = [], ""
+    max_chars = max(8, int(max_width // max(1, font.size)))
     for ch in text:
-        if draw.textlength(cur + ch, font=font) > max_width and cur:
+        if cur and (len(cur) >= max_chars or draw.textlength(cur + ch, font=font) > max_width):
             lines.append(cur)
             cur = ch
         else:
@@ -259,9 +260,11 @@ def wrap_by_width(draw, text, font, max_width):
     # 标点不单独成行
     merged = []
     for line in lines:
-        if merged and line and line[0] in "。、！？」）":
-            merged[-1] += line
-        else:
+        # 行首标点只把标点本身并到上一行，不能整行合并
+        while merged and line and line[0] in "。、！？」）":
+            merged[-1] += line[0]
+            line = line[1:]
+        if line:
             merged.append(line)
     return merged
 
