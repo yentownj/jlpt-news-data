@@ -1,0 +1,237 @@
+import datetime
+import glob
+import json
+import os
+import re
+import feedparser
+import azure.cognitiveservices.speech as speechsdk
+from openai import OpenAI
+from PIL import Image, ImageDraw, ImageFont
+from news_filter import prefilter_candidates, select_best_news_with_llm, final_audit_content
+
+# 温和分区 RSS（科学、经济、文化、IT、生活）
+RSS_FEEDS = [
+    "https://www.nhk.or.jp/rss/news/cat3.xml",
+    "https://www.nhk.or.jp/rss/news/cat2.xml",
+    "https://www.nhk.or.jp/rss/news/cat5.xml",
+    "https://news.yahoo.co.jp/rss/topics/science.xml",
+    "https://news.yahoo.co.jp/rss/topics/it.xml",
+    "https://news.yahoo.co.jp/rss/topics/life.xml",
+]
+
+client = OpenAI(
+    api_key=os.environ["LLM_API_KEY"],
+    base_url=os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1"),
+)
+MODEL_NAME = os.environ.get("LLM_MODEL", "gpt-4o-mini")
+
+
+def call_llm_json(system_prompt: str, user_prompt: str) -> dict:
+    resp = client.chat.completions.create(
+        model=MODEL_NAME,
+        temperature=0.3,
+        response_format={"type": "json_object"},
+        messages=[
+            {"role": "system", "content": system_prompt},
+            {"role": "user", "content": user_prompt},
+        ],
+    )
+    return json.loads(resp.choices[0].message.content)
+
+
+def fetch_rss_entries() -> list[dict]:
+    entries = []
+    for url in RSS_FEEDS:
+        try:
+            feed = feedparser.parse(url)
+            for e in feed.entries[:6]:
+                entries.append({
+                    "title": e.get("title", ""),
+                    "summary": re.sub(r"<[^>]+>", "", e.get("summary", "")),
+                })
+        except Exception as err:
+            print(f"RSS 获取跳过 {url}: {err}")
+    return entries
+
+
+def rewrite_for_jlpt(topic: dict, date_str: str) -> dict:
+    system_prompt = """你是专业的 JLPT 日语教研老师。请根据提供的新闻线索，原创改写一篇适合 JLPT N3/N4 考生的每日日语新闻短文。
+要求：
+1. 必须完全用自己的语言重新组织（严禁照抄原句），长度约 220~300 日文字符，分为 5~7 个自然句（每句以「。」结尾），适合朗读 1 分钟左右。
+2. 提供带 HTML <ruby> 标签的完整假名注音版本，格式如：<ruby>天気<rt>てんき</rt></ruby>。
+3. 提炼 6~8 个核心词汇（含读音、词性、中文释义、JLPT 等级）和 2 个核心语法点。
+4. 设计 1~2 道仿 JLPT 阅读理解四选一选择题（quiz），考察细节事实或推断，含题干、选项、正确选项索引与简要解析。
+5. 严格输出 JSON：
+{
+  "title": "简短清晰的中文/日文双语风格标题（不超过28字）",
+  "title_ja": "纯日文标题",
+  "level": "N3",
+  "category": "科技生活",
+  "summary": "一句话中文导读",
+  "sentences": [
+    {"ja": "日文原句。", "ruby": "带<ruby>注音</ruby>的日文句。", "cn": "自然流畅的中文翻译。"}
+  ],
+  "vocab": [
+    {"word": "単語", "reading": "たんご", "meaning": "单词", "level": "N4"}
+  ],
+  "grammar": [
+    {"pattern": "〜ようになる", "meaning": "变得……", "example": "例句说明"}
+  ],
+  "quiz": [
+    {
+      "question": "本文の内容と合っているものはどれですか。",
+      "options": ["選択肢A", "選択肢B", "選択肢C", "選択肢D"],
+      "answer_index": 0,
+      "explanation": "解析说明正误理由。"
+    }
+  ]
+}"""
+    article = call_llm_json(system_prompt, json.dumps(topic, ensure_ascii=False))
+    article["date"] = date_str
+    article["jp_text"] = "".join(s["ja"] for s in article["sentences"])
+    article["cn_text"] = "".join(s["cn"] for s in article["sentences"])
+    return article
+
+
+def format_srt_time(seconds: float) -> str:
+    ms = max(0, int(round(seconds * 1000)))
+    h, rem = divmod(ms, 3600000)
+    m, rem = divmod(rem, 60000)
+    s, ms = divmod(rem, 1000)
+    return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+
+
+def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str):
+    """使用 Azure TTS 合成 64kbps 单声道日语播报并捕获精准句级时间轴"""
+    speech_config = speechsdk.SpeechConfig(
+        subscription=os.environ["AZURE_SPEECH_KEY"],
+        region=os.environ["AZURE_SPEECH_REGION"],
+    )
+    speech_config.speech_synthesis_voice_name = "ja-JP-NanamiNeural"
+    speech_config.set_speech_synthesis_output_format(
+        speechsdk.SpeechSynthesisOutputFormat.Audio16Khz64KBitRateMonoMp3
+    )
+    speech_config.set_property(
+        speechsdk.PropertyId.SpeechServiceResponse_RequestSentenceBoundary, "true"
+    )
+    audio_config = speechsdk.audio.AudioOutputConfig(filename=mp3_path)
+    synthesizer = speechsdk.SpeechSynthesizer(speech_config=speech_config, audio_config=audio_config)
+
+    timings = []
+
+    def on_boundary(evt):
+        if evt.boundary_type == speechsdk.SpeechSynthesisBoundaryType.Sentence:
+            start_s = evt.audio_offset / 10_000_000.0
+            dur_s = evt.duration.total_seconds()
+            timings.append((start_s, start_s + dur_s, evt.text.strip()))
+
+    synthesizer.synthesis_word_boundary.connect(on_boundary)
+
+    full_text = "\n".join(s["ja"] for s in sentences)
+    result = synthesizer.speak_text_async(full_text).get()
+    if result.reason != speechsdk.ResultReason.SynthesizingAudioCompleted:
+        raise RuntimeError(f"Azure TTS 合成失败: {result.reason}")
+
+    # 兜底：若句级事件未触发则按字符比例估算字幕时间轴
+    if not timings:
+        total_dur = max(10.0, result.audio_duration.total_seconds())
+        total_chars = sum(len(s["ja"]) for s in sentences) or 1
+        cur = 0.0
+        for s in sentences:
+            dur = total_dur * (len(s["ja"]) / total_chars)
+            timings.append((cur, cur + dur, s["ja"]))
+            cur += dur
+
+    # 生成双语对照 SRT（上方日文，下方中文）
+    with open(srt_path, "w", encoding="utf-8") as f:
+        for idx, (start_s, end_s, ja_line) in enumerate(timings, 1):
+            cn_line = sentences[idx - 1]["cn"] if idx <= len(sentences) else ""
+            subtitle_body = f"{ja_line}\n{cn_line}" if cn_line else ja_line
+            f.write(f"{idx}\n{format_srt_time(start_s)} --> {format_srt_time(end_s)}\n{subtitle_body}\n\n")
+
+
+def find_cjk_font() -> str:
+    candidates = (
+        glob.glob("/usr/share/fonts/**/NotoSansCJK*Bold*.ttc", recursive=True)
+        + glob.glob("/usr/share/fonts/**/NotoSansCJK*.ttc", recursive=True)
+    )
+    if not candidates:
+        raise FileNotFoundError("未找到 NotoSansCJK 字体，请确认已安装 fonts-noto-cjk")
+    return candidates[0]
+
+
+def wrap_text(text: str, max_chars: int = 18) -> list[str]:
+    return [text[i : i + max_chars] for i in range(0, len(text), max_chars)]
+
+
+def render_visuals(article: dict, bg_path: str, cover_path: str):
+    """用 Pillow 绘制 1280x720 极简学习风视频底图与平台封面图（0 版权风险）"""
+    font_path = find_cjk_font()
+    w, h = 1280, 720
+    img = Image.new("RGB", (w, h), (18, 26, 46))
+    draw = ImageDraw.Draw(img)
+
+    # 柔和深蓝渐变背景
+    for y in range(h):
+        r = int(18 + (30 - 18) * (y / h))
+        g = int(28 + (48 - 28) * (y / h))
+        b = int(52 + (88 - 52) * (y / h))
+        draw.line([(0, y), (w, y)], fill=(r, g, b))
+
+    font_tag = ImageFont.truetype(font_path, 32)
+    font_title = ImageFont.truetype(font_path, 54)
+    font_sub = ImageFont.truetype(font_path, 30)
+
+    # 顶部品牌与日期徽章
+    badge_text = f"JLPT {article['level']} 毎日ニュース  |  {article['date']}  |  {article.get('category', '日常')}"
+    draw.rounded_rectangle([(80, 65), (920, 128)], radius=14, fill=(38, 99, 235))
+    draw.text((108, 76), badge_text, font=font_tag, fill=(255, 255, 255))
+
+    # 主标题居中上部（为底部双语字幕预留充足空间）
+    y_cursor = 185
+    for line in wrap_text(article["title_ja"], 18)[:3]:
+        draw.text((80, y_cursor), line, font=font_title, fill=(248, 250, 252))
+        y_cursor += 76
+
+    draw.text((80, y_cursor + 20), "jlpt.toolyoyo.com · 完整假名注音与核心单词解析", font=font_sub, fill=(148, 163, 184))
+
+    # 视频底图（底部留空给 FFmpeg 字幕）
+    img.save(bg_path, quality=92)
+
+    # 封面图（额外加上醒目中文标题方便 B站/YouTube 点击）
+    cover = img.copy()
+    cdraw = ImageDraw.Draw(cover)
+    cdraw.rounded_rectangle([(80, 520), (1200, 645)], radius=18, fill=(15, 23, 42))
+    cdraw.text((112, 555), f"今日主题：{article['title'][:24]}", font=ImageFont.truetype(font_path, 40), fill=(250, 204, 21))
+    cover.save(cover_path, quality=92)
+
+
+def main():
+    jst = datetime.timezone(datetime.timedelta(hours=9))
+    date_str = datetime.datetime.now(jst).strftime("%Y-%m-%d")
+
+    raw_entries = fetch_rss_entries()
+    candidates = prefilter_candidates(raw_entries, max_candidates=8)
+    chosen = select_best_news_with_llm(candidates, call_llm_json)
+    print(f"选中选题: {chosen['title']}")
+
+    article = rewrite_for_jlpt(chosen, date_str)
+    article["bili_safe"] = final_audit_content(
+        article["title"], article["jp_text"], article["cn_text"], call_llm_json
+    )
+    article["youtube_id"] = None
+    article["bvid"] = None
+
+    os.makedirs("build", exist_ok=True)
+    os.makedirs("data/history", exist_ok=True)
+
+    synthesize_audio_and_srt(article["sentences"], "build/audio.mp3", "build/sub.srt")
+    render_visuals(article, "build/bg.jpg", "build/cover.jpg")
+
+    with open("data/latest.json", "w", encoding="utf-8") as f:
+        json.dump(article, f, ensure_ascii=False, indent=2)
+    print(f"生成完成，B站合规结果: {article['bili_safe']}")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,128 @@
+name: Daily JLPT News Pipeline
+
+on:
+  schedule:
+    - cron: "30 22 * * *" # UTC 22:30 = 北京时间次日 06:30 / 东京时间 07:30
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish-daily-news:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: 1. 检出仓库
+        uses: actions/checkout@v4
+
+      - name: 2. 安装 FFmpeg、日文字体与 biliup-rs
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-cjk curl xz-utils
+          BILIUP_URL=$(curl -s https://api.github.com/repos/biliup/biliup-rs/releases/latest \
+            | grep "browser_download_url.*x86_64-linux-musl.tar.xz" \
+            | cut -d '"' -f 4)
+          curl -L "$BILIUP_URL" -o biliup.tar.xz
+          tar -xvf biliup.tar.xz
+          BILIUP_BIN=$(find . -maxdepth 3 -name "biliup" -type f | head -n 1)
+          sudo mv "$BILIUP_BIN" /usr/local/bin/biliup
+          sudo chmod +x /usr/local/bin/biliup
+
+      - name: 3. 配置 Python 与依赖
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - run: pip install -r requirements.txt
+
+      - name: 4. 生成新闻、音频字幕与轻量 MP4
+        env:
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: |
+          python scripts/generate_news.py
+          bash scripts/make_video.sh
+
+      - name: 5. 上传视频至 YouTube
+        env:
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: python scripts/upload_youtube.py
+
+      - name: 6. 检查 B站合规熔断开关
+        id: check_bili
+        run: |
+          SAFE=$(python -c "import json; print('true' if json.load(open('data/latest.json')).get('bili_safe') else 'false')")
+          echo "allowed=$SAFE" >> "$GITHUB_OUTPUT"
+          echo "B站合规检查结果: $SAFE"
+
+      - name: 7. 上传视频至 B站并提取 BV 号
+        if: steps.check_bili.outputs.allowed == 'true'
+        env:
+          BILI_COOKIES: ${{ secrets.BILI_COOKIES }}
+        run: |
+          printf '%s' "$BILI_COOKIES" > cookies.json
+          TITLE=$(python -c "import json; d=json.load(open('data/latest.json')); print(f\"【JLPT每日日语新闻】{d['title']}（{d['level']}精听）\"[:80])")
+          DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['date'])")
+          DESC="完整假名注音、单词解析与免费精读请访问：https://jlpt.toolyoyo.com/news/${DATE}"
+
+          UPLOAD_LOG=$(biliup -u cookies.json upload build/output.mp4 \
+            --copyright 1 \
+            --tid 208 \
+            --title "$TITLE" \
+            --desc "$DESC" \
+            --tag "日语学习,JLPT,日语听力,日语新闻" \
+            --cover build/cover.jpg 2>&1) || true
+          echo "$UPLOAD_LOG"
+
+          BVID=$(echo "$UPLOAD_LOG" | grep -oE 'BV[0-9A-Za-z]{10}' | head -n 1 || true)
+          if [ -n "$BVID" ]; then
+            BVID="$BVID" python - << 'PY'
+import json, os
+with open("data/latest.json", "r", encoding="utf-8") as f:
+    d = json.load(f)
+d["bvid"] = os.environ["BVID"]
+with open("data/latest.json", "w", encoding="utf-8") as f:
+    json.dump(d, f, ensure_ascii=False, indent=2)
+PY
+          else
+            echo "::warning::未获取到 B站 BV 号，可能 Cookie 过期，本次已自动降级仅发布网站与 YouTube"
+          fi
+          rm -f cookies.json
+
+      - name: 8. 归档历史记录与索引并提交部署
+        run: |
+          python - << 'PY'
+import json, os
+with open("data/latest.json", "r", encoding="utf-8") as f:
+    latest = json.load(f)
+date = latest["date"]
+os.makedirs("data/history", exist_ok=True)
+with open(f"data/history/{date}.json", "w", encoding="utf-8") as f:
+    json.dump(latest, f, ensure_ascii=False, indent=2)
+
+index_path = "data/index.json"
+index = json.load(open(index_path, "r", encoding="utf-8")) if os.path.exists(index_path) else []
+index = [item for item in index if item["date"] != date]
+index.insert(0, {
+    "date": date,
+    "title": latest["title"],
+    "title_ja": latest["title_ja"],
+    "level": latest["level"],
+    "category": latest.get("category", ""),
+    "has_bili": bool(latest.get("bvid")),
+    "has_yt": bool(latest.get("youtube_id")),
+})
+with open(index_path, "w", encoding="utf-8") as f:
+    json.dump(index[:365], f, ensure_ascii=False, indent=2)
+PY
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/latest.json data/index.json data/history/
+          git commit -m "chore(news): publish daily JLPT news $(date -u +%Y-%m-%d)" || exit 0
+          git push

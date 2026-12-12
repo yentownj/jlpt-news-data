@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+build/
+client_secrets.json
+cookies.json
+.DS_Store
