@@ -321,16 +321,16 @@ def render_frames(article: dict, timings: list):
         reading = ruby_to_reading(sentence.get("ruby", "")) or sentence["ja"]
         en_text = sentence.get("translations", {}).get("en", "")
         # 自适应字号：从大到小试，直到整块文字装进白卡（底部留给波形）
-        for r_size, j_size, c_size, e_size in [(32, 54, 36, 30), (30, 50, 34, 28), (28, 46, 32, 26), (26, 43, 30, 25), (24, 40, 29, 24)]:
+        for r_size, j_size, c_size, e_size in [(32, 54, 36, 30), (30, 50, 34, 28), (28, 46, 32, 26), (26, 43, 30, 25), (24, 40, 29, 24), (22, 37, 27, 22), (20, 34, 25, 20)]:
             r_lines = wrap_by_width(draw, reading, ImageFont.truetype(font_path, r_size), width)
             j_lines = wrap_by_width(draw, sentence["ja"], ImageFont.truetype(font_path, j_size), width)
             c_lines = wrap_by_width(draw, sentence.get("cn", ""), ImageFont.truetype(font_path, c_size), 860)
             e_lines = wrap_by_width(draw, en_text, ImageFont.truetype(font_path, e_size), 860) if en_text else []
             total = (len(r_lines) * (r_size + 12) + 14 + len(j_lines) * (j_size + 14) + 34
                      + len(c_lines) * (c_size + 12) + (10 + len(e_lines) * (e_size + 9) if e_lines else 0))
-            if 188 + total <= 592:
+            if 180 + total <= 596:
                 break
-        y = draw_left(draw, r_lines, x, 188, ImageFont.truetype(font_path, r_size), (43, 73, 188), r_size + 12)
+        y = draw_left(draw, r_lines, x, 180, ImageFont.truetype(font_path, r_size), (43, 73, 188), r_size + 12)
         y = draw_left(draw, j_lines, x, y + 14, ImageFont.truetype(font_path, j_size), (41, 35, 35), j_size + 14)
         draw.line([(x, y + 10), (x + 120, y + 10)], fill=(238, 88, 35), width=5)
         y = draw_left(draw, c_lines, x, y + 32, ImageFont.truetype(font_path, c_size), (188, 57, 14), c_size + 12)

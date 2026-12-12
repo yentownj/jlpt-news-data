@@ -109,13 +109,20 @@ def main():
     if not rpid:
         raise SystemExit(f"B站评论发布失败: {last}")
 
-    top = request(
-        "https://api.bilibili.com/x/v2/reply/top",
-        cookies,
-        form={"oid": aid, "type": 1, "rpid": rpid, "action": 1, "csrf": csrf},
-        referer=referer,
-    )
-    if top.get("code") != 0:
+    # 视频未过审可见时置顶接口返回 -404，重试等待
+    top = None
+    for attempt in range(20):
+        top = request(
+            "https://api.bilibili.com/x/v2/reply/top",
+            cookies,
+            form={"oid": aid, "type": 1, "rpid": rpid, "action": 1, "csrf": csrf},
+            referer=referer,
+        )
+        if top.get("code") == 0:
+            break
+        print(f"置顶重试 {attempt + 1}/20: code={top.get('code')} {top.get('message')}")
+        time.sleep(30)
+    if not top or top.get("code") != 0:
         raise SystemExit(f"B站评论已发布但置顶失败: {top}")
     print(f"B站置顶评论发布成功: {bvid} rpid={rpid}")
 
