@@ -155,8 +155,12 @@ def synthesize_audio_and_srt(sentences: list[dict], mp3_path: str, srt_path: str
     synthesizer.synthesis_word_boundary.connect(on_boundary)
 
     # SSML 合成：逐句 <s> + 固定句间停顿 + 略放慢语速，避免纯文本逐句起调造成的语气中断
+    def tts_text(ja):
+        # 合成专用文本：去掉引号，避免 」と 处被当作短语边界停顿+重新起调（画面字幕仍用原文）
+        return ja.translate(str.maketrans("", "", "「」『』"))
+
     ssml_sentences = "".join(
-        f"<s>{xml_escape(s['ja'])}</s>" + ('<break time="350ms"/>' if i < len(sentences) - 1 else "")
+        f"<s>{xml_escape(tts_text(s['ja']))}</s>" + ('<break time="350ms"/>' if i < len(sentences) - 1 else "")
         for i, s in enumerate(sentences)
     )
     ssml = (
