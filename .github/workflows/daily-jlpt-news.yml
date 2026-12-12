@@ -25,10 +25,8 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-cjk curl xz-utils
-          BILIUP_URL=$(curl -s https://api.github.com/repos/biliup/biliup-rs/releases/latest \
-            | grep "browser_download_url.*x86_64-linux-musl.tar.xz" \
-            | cut -d '"' -f 4)
-          curl -L "$BILIUP_URL" -o biliup.tar.xz
+          curl -fL --retry 3 -o biliup.tar.xz \
+            https://github.com/biliup/biliup-rs/releases/download/v0.2.4/biliupR-v0.2.4-x86_64-linux-musl.tar.xz
           tar -xvf biliup.tar.xz
           BILIUP_BIN=$(find . -maxdepth 3 -name "biliup" -type f | head -n 1)
           sudo mv "$BILIUP_BIN" /usr/local/bin/biliup
@@ -75,7 +73,10 @@ jobs:
           printf '%s' "$BILI_COOKIES" > cookies.json
           TITLE=$(python -c "import json; d=json.load(open('data/latest.json')); print(f\"【JLPT每日日语新闻】{d['title']}（{d['level']}精听）\"[:80])")
           DATE=$(python -c "import json; print(json.load(open('data/latest.json'))['date'])")
-          DESC="完整假名注音、单词解析与免费精读，链接见置顶评论。"
+          SUMMARY=$(python -c "import json; print(json.load(open('data/latest.json')).get('summary',''))")
+          DESC="完整假名注音、单词解析与免费精读，链接见置顶评论。
+
+          导读：${SUMMARY}"
 
           UPLOAD_LOG=$(biliup -u cookies.json upload build/output.mp4 \
             --copyright 1 \
