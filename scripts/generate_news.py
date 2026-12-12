@@ -3,6 +3,7 @@ import glob
 import json
 import os
 import re
+import shutil
 from xml.sax.saxutils import escape as xml_escape
 import feedparser
 import azure.cognitiveservices.speech as speechsdk
@@ -412,6 +413,19 @@ def render_frames(article: dict, timings: list):
             f.write(f"file '{os.path.abspath(frame_path)}'\nduration {dur:.3f}\n")
         f.write(f"file '{os.path.abspath(entries[-1][0])}'\n")
 
+def attach_audio_and_timings(article: dict, timings: list, mp3_src: str) -> None:
+    date_str = article.get("date") or datetime.date.today().isoformat()
+    os.makedirs("data/audio", exist_ok=True)
+    mp3_dst = f"data/audio/{date_str}.mp3"
+    if os.path.exists(mp3_src):
+        shutil.copyfile(mp3_src, mp3_dst)
+        article["audio_path"] = f"audio/{date_str}.mp3"
+    for idx, sentence in enumerate(article.get("sentences", [])):
+        if idx < len(timings):
+            sentence["start"] = round(float(timings[idx][0]), 3)
+            sentence["end"] = round(float(timings[idx][1]), 3)
+
+
 def main():
     jst = datetime.timezone(datetime.timedelta(hours=9))
     now_jst = datetime.datetime.now(jst)
@@ -429,6 +443,7 @@ def main():
             timings = synthesize_audio_and_srt(
                 article["sentences"], "build/audio.mp3", "build/sub.srt", article.get("level", "N3")
             )
+            attach_audio_and_timings(article, timings, "build/audio.mp3")
             render_frames(article, timings)
             render_visuals(article, "build/bg.jpg", "build/cover.jpg")
             with open("data/latest.json", "w", encoding="utf-8") as f:
@@ -455,6 +470,7 @@ def main():
     timings = synthesize_audio_and_srt(
         article["sentences"], "build/audio.mp3", "build/sub.srt", target_level
     )
+    attach_audio_and_timings(article, timings, "build/audio.mp3")
     render_frames(article, timings)
     render_visuals(article, "build/bg.jpg", "build/cover.jpg")
 
