@@ -30,18 +30,27 @@ def main():
         data = json.load(f)
 
     youtube = get_youtube_service()
-    title = f"【JLPT每日日语新闻】{data['title']}（{data['level']}精听）"[:100]
     summary_en = data.get("summary_i18n", {}).get("en", "")
     title_en = data.get("title_i18n", {}).get("en", "")
+    # YouTube 全球平台：标题英文在前、中文在后
+    if title_en:
+        # 标题限 100 字：英文截断保中文完整
+        prefix = f"【JLPT News {data['level']}】"
+        budget = 100 - len(prefix) - len(data["title"]) - 3
+        en_short = title_en if len(title_en) <= budget else title_en[:budget - 1].rsplit(" ", 1)[0] + "…"
+        title = f"{prefix}{en_short} | {data['title']}"
+    else:
+        title = f"【JLPT每日日语新闻】{data['title']}（{data['level']}精听）"[:100]
+    # 简介英文在前（折叠区外可见）、中文在后
     description = (
-        f"完整假名注音、单词解析与免费精读请访问：\n"
-        f"https://jlpt.toolyoyo.com/news/{data['date']}\n\n"
-        f"导读：{data.get('summary', '')}\n\n"
         f"Full furigana, vocabulary breakdown and free close reading:\n"
         f"https://jlpt.toolyoyo.com/news/{data['date']}\n\n"
         + (f"{title_en}\n" if title_en else "")
         + (f"{summary_en}\n\n" if summary_en else "")
-        + f"#日语学习 #JLPT #日语听力 #日语新闻 #LearnJapanese #JapaneseListening"
+        + f"完整假名注音、单词解析与免费精读请访问：\n"
+        f"https://jlpt.toolyoyo.com/news/{data['date']}\n\n"
+        f"导读：{data.get('summary', '')}\n\n"
+        f"#日语学习 #JLPT #日语听力 #日语新闻 #LearnJapanese #JapaneseListening"
     )
 
     body = {
