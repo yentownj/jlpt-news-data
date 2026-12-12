@@ -83,13 +83,13 @@ jobs:
           BVID=$(echo "$UPLOAD_LOG" | grep -oE 'BV[0-9A-Za-z]{10}' | head -n 1 || true)
           if [ -n "$BVID" ]; then
             BVID="$BVID" python - << 'PY'
-import json, os
-with open("data/latest.json", "r", encoding="utf-8") as f:
-    d = json.load(f)
-d["bvid"] = os.environ["BVID"]
-with open("data/latest.json", "w", encoding="utf-8") as f:
-    json.dump(d, f, ensure_ascii=False, indent=2)
-PY
+          import json, os
+          with open("data/latest.json", "r", encoding="utf-8") as f:
+              d = json.load(f)
+          d["bvid"] = os.environ["BVID"]
+          with open("data/latest.json", "w", encoding="utf-8") as f:
+              json.dump(d, f, ensure_ascii=False, indent=2)
+          PY
           else
             echo "::warning::未获取到 B站 BV 号，可能 Cookie 过期，本次已自动降级仅发布网站与 YouTube"
           fi
@@ -98,29 +98,29 @@ PY
       - name: 8. 归档历史记录与索引并提交部署
         run: |
           python - << 'PY'
-import json, os
-with open("data/latest.json", "r", encoding="utf-8") as f:
-    latest = json.load(f)
-date = latest["date"]
-os.makedirs("data/history", exist_ok=True)
-with open(f"data/history/{date}.json", "w", encoding="utf-8") as f:
-    json.dump(latest, f, ensure_ascii=False, indent=2)
+          import json, os
+          with open("data/latest.json", "r", encoding="utf-8") as f:
+              latest = json.load(f)
+          date = latest["date"]
+          os.makedirs("data/history", exist_ok=True)
+          with open(f"data/history/{date}.json", "w", encoding="utf-8") as f:
+              json.dump(latest, f, ensure_ascii=False, indent=2)
 
-index_path = "data/index.json"
-index = json.load(open(index_path, "r", encoding="utf-8")) if os.path.exists(index_path) else []
-index = [item for item in index if item["date"] != date]
-index.insert(0, {
-    "date": date,
-    "title": latest["title"],
-    "title_ja": latest["title_ja"],
-    "level": latest["level"],
-    "category": latest.get("category", ""),
-    "has_bili": bool(latest.get("bvid")),
-    "has_yt": bool(latest.get("youtube_id")),
-})
-with open(index_path, "w", encoding="utf-8") as f:
-    json.dump(index[:365], f, ensure_ascii=False, indent=2)
-PY
+          index_path = "data/index.json"
+          index = json.load(open(index_path, "r", encoding="utf-8")) if os.path.exists(index_path) else []
+          index = [item for item in index if item["date"] != date]
+          index.insert(0, {
+              "date": date,
+              "title": latest["title"],
+              "title_ja": latest["title_ja"],
+              "level": latest["level"],
+              "category": latest.get("category", ""),
+              "has_bili": bool(latest.get("bvid")),
+              "has_yt": bool(latest.get("youtube_id")),
+          })
+          with open(index_path, "w", encoding="utf-8") as f:
+              json.dump(index[:365], f, ensure_ascii=False, indent=2)
+          PY
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add data/latest.json data/index.json data/history/
