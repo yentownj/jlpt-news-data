@@ -63,11 +63,20 @@ def main():
     if not csrf or "SESSDATA" not in cookies:
         raise SystemExit("BILI_COOKIES 中缺少 bili_jct/SESSDATA，无法发评论")
 
-    view = request(
-        f"https://api.bilibili.com/x/web-interface/view?bvid={bvid}", cookies
-    )
-    aid = view["data"]["aid"]
     referer = f"https://www.bilibili.com/video/{bvid}"
+    # 视频刚上传还在审核时 view 接口查不到，先重试等它可见
+    aid = None
+    for attempt in range(20):
+        view = request(
+            f"https://api.bilibili.com/x/web-interface/view?bvid={bvid}", cookies
+        )
+        if view.get("code") == 0 and view.get("data"):
+            aid = view["data"]["aid"]
+            break
+        print(f"视频尚未可见重试 {attempt + 1}/20: code={view.get('code')} {view.get('message')}")
+        time.sleep(30)
+    if not aid:
+        raise SystemExit(f"B站视频长时间不可见，无法发置顶评论: {bvid}")
     message = (
         f"完整假名注音、单词解析与免费精读：https://jlpt.toolyoyo.com/news/{date}"
     )
@@ -75,7 +84,7 @@ def main():
     # 视频刚上传可能还在审核，评论接口会拒绝；重试等待
     rpid = None
     last = None
-    for attempt in range(10):
+    for attempt in range(20):
         last = request(
             "https://api.bilibili.com/x/v2/reply/add",
             cookies,
@@ -91,8 +100,8 @@ def main():
         if last.get("code") == 0:
             rpid = last["data"]["rpid"]
             break
-        print(f"评论发布重试 {attempt + 1}/10: code={last.get('code')} {last.get('message')}")
-        time.sleep(60)
+        print(f"评论发布重试 {attempt + 1}/20: code={last.get('code')} {last.get('message')}")
+        time.sleep(30)
     if not rpid:
         raise SystemExit(f"B站评论发布失败: {last}")
 
