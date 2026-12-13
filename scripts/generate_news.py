@@ -92,16 +92,27 @@ MODEL_NAME = os.environ.get("LLM_MODEL", "gpt-4o-mini")
 
 
 def call_llm_json(system_prompt: str, user_prompt: str) -> dict:
-    resp = client.chat.completions.create(
-        model=MODEL_NAME,
-        temperature=0.3,
-        response_format={"type": "json_object"},
-        messages=[
-            {"role": "system", "content": system_prompt},
-            {"role": "user", "content": user_prompt},
-        ],
-    )
-    return json.loads(resp.choices[0].message.content)
+    # LLM 偶尔返回未转义引号等非法 JSON：重试 3 次，并要求只输出合法 JSON
+    last_err = None
+    for attempt in range(3):
+        resp = client.chat.completions.create(
+            model=MODEL_NAME,
+            temperature=0.3 if attempt == 0 else 0.1,
+            response_format={"type": "json_object"},
+            messages=[
+                {"role": "system", "content": system_prompt},
+                {"role": "user", "content": user_prompt},
+            ],
+        )
+        content = resp.choices[0].message.content or ""
+        content = re.sub(r"^```(?:json)?\s*|\s*```$", "", content.strip())
+        try:
+            return json.loads(content)
+        except json.JSONDecodeError as e:
+            last_err = e
+            print(f"LLM JSON 解析失败（第 {attempt + 1}/3 次）: {e}")
+            user_prompt = user_prompt + "\n\n注意：上次输出不是合法 JSON。只输出合法 JSON，字符串内的引号必须转义，不要输出任何解释文字。"
+    raise last_err
 
 
 def fetch_rss_entries() -> list[dict]:

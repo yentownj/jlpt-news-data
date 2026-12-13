@@ -2,7 +2,8 @@ name: Daily JLPT News Pipeline
 
 on:
   schedule:
-    - cron: "30 22 * * *" # UTC 22:30 = 北京时间次日 06:30 / 东京时间 07:30
+    - cron: "17 22 * * *" # UTC 22:17 = 北京时间次日 06:17（避开整点/半点高峰，GitHub 定时易丢）
+    - cron: "7 23 * * *" # UTC 23:07 = 北京时间次日 07:07 备用：主定时丢了时补跑，已发布则自动跳过
   workflow_dispatch:
     inputs:
       reuse_today:
@@ -32,7 +33,26 @@ jobs:
       - name: 1. 检出仓库
         uses: actions/checkout@v4
 
+      - name: 1.5 定时防重复检查
+        id: guard
+        run: |
+          python3 - <<'PY'
+          import json, os
+          from datetime import datetime, timedelta, timezone
+          today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
+          latest = ""
+          try:
+              latest = json.load(open("data/latest.json")).get("date", "")
+          except Exception:
+              pass
+          skip = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and latest == today
+          print(f"today(JST)={today} latest={latest} skip={skip}")
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"should_run={'false' if skip else 'true'}\n")
+          PY
+
       - name: 2. 安装 FFmpeg、日文字体与 biliup-rs
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-noto-cjk curl xz-utils
@@ -44,13 +64,16 @@ jobs:
           sudo chmod +x /usr/local/bin/biliup
 
       - name: 3. 配置 Python 与依赖
+        if: steps.guard.outputs.should_run == 'true'
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
           cache: "pip"
       - run: pip install -r requirements.txt
+        if: steps.guard.outputs.should_run == 'true'
 
       - name: 4. 生成新闻、音频字幕与轻量 MP4
+        if: steps.guard.outputs.should_run == 'true'
         env:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
@@ -64,6 +87,7 @@ jobs:
           bash scripts/make_video.sh
 
       - name: 5. 上传视频至 YouTube
+        if: steps.guard.outputs.should_run == 'true'
         env:
           YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
@@ -71,6 +95,7 @@ jobs:
         run: python scripts/upload_youtube.py
 
       - name: 6. 检查 B站合规熔断开关
+        if: steps.guard.outputs.should_run == 'true'
         id: check_bili
         run: |
           SAFE=$(python -c "import json; print('true' if json.load(open('data/latest.json')).get('bili_safe') else 'false')")
@@ -78,6 +103,7 @@ jobs:
           echo "B站合规检查结果: $SAFE"
 
       - name: 7. 上传视频至 B站并提取 BV 号
+        if: steps.guard.outputs.should_run == 'true'
         if: steps.check_bili.outputs.allowed == 'true'
         env:
           BILI_COOKIES: ${{ secrets.BILI_COOKIES }}
@@ -118,6 +144,7 @@ jobs:
           rm -f cookies.json
 
       - name: 8. 归档历史记录与索引并提交部署
+        if: steps.guard.outputs.should_run == 'true'
         run: |
           python - << 'PY'
           import json, os
