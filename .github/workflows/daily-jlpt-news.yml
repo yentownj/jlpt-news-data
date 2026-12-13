@@ -103,8 +103,7 @@ jobs:
           echo "B站合规检查结果: $SAFE"
 
       - name: 7. 上传视频至 B站并提取 BV 号
-        if: steps.guard.outputs.should_run == 'true'
-        if: steps.check_bili.outputs.allowed == 'true'
+        if: steps.guard.outputs.should_run == 'true' && steps.check_bili.outputs.allowed == 'true'
         env:
           BILI_COOKIES: ${{ secrets.BILI_COOKIES }}
         run: |
