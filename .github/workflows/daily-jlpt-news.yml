@@ -35,18 +35,22 @@ jobs:
 
       - name: 1.5 定时防重复检查
         id: guard
+        env:
+          REUSE_LATEST: ${{ inputs.reuse_today }}
         run: |
           python3 - <<'PY'
           import json, os
           from datetime import datetime, timedelta, timezone
           today = datetime.now(timezone(timedelta(hours=9))).strftime("%Y-%m-%d")
-          latest = ""
+          latest, yt_id = "", ""
           try:
-              latest = json.load(open("data/latest.json")).get("date", "")
+              d = json.load(open("data/latest.json"))
+              latest, yt_id = d.get("date", ""), d.get("youtube_id") or ""
           except Exception:
               pass
-          skip = os.environ.get("GITHUB_EVENT_NAME") == "schedule" and latest == today
-          print(f"today(JST)={today} latest={latest} skip={skip}")
+          # 今天已上传过 YouTube 且不是主动复用重发 -> 跳过，防止失败重跑重复发布
+          skip = latest == today and bool(yt_id) and os.environ.get("REUSE_LATEST") != "true"
+          print(f"today(JST)={today} latest={latest} yt={yt_id} skip={skip}")
           with open(os.environ["GITHUB_OUTPUT"], "a") as f:
               f.write(f"should_run={'false' if skip else 'true'}\n")
           PY
@@ -93,6 +97,17 @@ jobs:
           YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: python scripts/upload_youtube.py
+
+      - name: 5.5 立即提交已发布标记（防失败重跑重复发布）
+        if: steps.guard.outputs.should_run == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          mkdir -p data/audio
+          git add data/latest.json data/audio/
+          git commit -m "chore(news): mark today published (youtube)" || exit 0
+          git pull --rebase origin main || true
+          git push || (git pull --rebase origin main && git push)
 
       - name: 6. 检查 B站合规熔断开关
         if: steps.guard.outputs.should_run == 'true'
@@ -175,4 +190,5 @@ jobs:
           mkdir -p data/audio
           git add data/latest.json data/index.json data/history/ data/audio/
           git commit -m "chore(news): publish daily JLPT news $(date -u +%Y-%m-%d)" || exit 0
-          git push
+          git pull --rebase origin main || true
+          git push || (git pull --rebase origin main && git push)
