@@ -1,278 +1,290 @@
 {
-  "title": "诺贝尔化学奖得主疎合宪三表示将继续致力于研究",
-  "title_ja": "ノーベル賞の疎合憲三さん「これからも研究を続けたい」",
+  "title": "放养鸡产的鸡蛋味道更有鲜味",
+  "title_ja": "放し飼いのたまごの味",
   "title_i18n": {
-    "zh-CN": "诺贝尔化学奖得主疎合宪三表示将继续致力于研究",
-    "zh-TW": "諾貝爾化學獎得主疎合憲三表示將繼續致力於研究",
-    "en": "Nobel Chemistry Winner Kenso Soai Expresses Desire to Continue Research",
-    "ja": "ノーベル賞の疎合憲三さん「これからも研究を続けたい」",
-    "ko": "노벨 화학상 수상자 소아이 켄소 씨 '앞으로도 연구 계속하겠다'",
-    "vi": "Nhà khoa học đoạt giải Nobel Hóa học Kenso Soai bày tỏ nguyện vọng tiếp tục nghiên cứu",
-    "th": "เคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมี เผย 'อยากทำการวิจัยต่อไป'",
-    "id": "Pemenang Nobel Kimia Kenso Soai Menyatakan Ingin Terus Melakukan Penelitian"
+    "zh-CN": "放养鸡产的鸡蛋味道更有鲜味",
+    "zh-TW": "放養雞產的雞蛋味道更有鮮味",
+    "en": "Free-range chicken eggs have a stronger umami flavor",
+    "ja": "放し飼いのたまごの味",
+    "ko": "방목해서 키운 달걀은 감칠맛이 특징",
+    "vi": "Trứng gà thả vườn có vị umami đặc trưng",
+    "th": "ไข่ไก่เลี้ยงปล่อยมีรสอูมามิที่เป็นเอกลักษณ์",
+    "id": "Telur ayam umbaran memiliki rasa umami yang khas"
   },
-  "level": "N3",
+  "level": "N5",
   "category": "科技生活",
-  "summary": "获得诺贝尔化学奖的疎合宪三先生在记者会上展示金牌，并表达了培养年轻人才和继续开展研究的意愿。",
+  "summary": "研究发现，即使喂食相同的饲料，根据鸡的饲养环境不同，鸡蛋的味道也会发生变化。",
   "summary_i18n": {
-    "zh-CN": "获得诺贝尔化学奖的疎合宪三先生在记者会上展示金牌，并表达了培养年轻人才和继续开展研究的意愿。",
-    "zh-TW": "獲得諾貝爾化學獎的疎合憲三先生在記者會上展示金牌，並表達了培養年輕人才和繼續開展研究的意願。",
-    "en": "Nobel Chemistry laureate Kenso Soai showcased his medal at a press conference and shared his hope to inspire young researchers and continue his studies.",
-    "ja": "ノーベル化学賞を受賞した疎合憲三さんが記者会見でメダルを披露し、若手の育成や今後の研究への意欲を語りました。",
-    "ko": "노벨 화학상을 수상한 소아이 켄소 씨가 기자회견에서 메달을 선보이며, 젊은 연구자 육성과 향후 연구에 대한 의지를 밝혔습니다.",
-    "vi": "Nhà khoa học đoạt giải Nobel Hóa học Kenso Soai đã khoe huy chương tại cuộc họp báo và chia sẻ mong muốn đào tạo thế hệ trẻ cũng như tiếp tục nghiên cứu.",
-    "th": "นายเคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมีได้โชว์เหรียญรางวัลในงานแถลงข่าว พร้อมเปิดเผยถึงความตั้งใจที่จะสร้างนักวิจัยรุ่นใหม่และทำการวิจัยต่อไป",
-    "id": "Pemenang Nobel Kimia Kenso Soai memamerkan medalinya di konferensi pers dan menyampaikan keinginannya untuk membimbing peneliti muda serta melanjutkan penelitian."
+    "zh-CN": "研究发现，即使喂食相同的饲料，根据鸡的饲养环境不同，鸡蛋的味道也会发生变化。",
+    "zh-TW": "研究發現，即使餵食相同的飼料，根據雞的飼養環境不同，雞蛋的味道也會發生變化。",
+    "en": "Research shows that even with the same feed, the flavor of eggs changes depending on the environment where chickens live.",
+    "ja": "同じえさを食べていても、にわとりの住む場所によってたまごの味が変わることがわかりました。",
+    "ko": "같은 사료를 먹어도 닭이 사는 환경에 따라 달걀 맛이 달라진다는 연구 결과가 나왔습니다.",
+    "vi": "Nghiên cứu cho thấy dù ăn cùng loại thức ăn, vị của trứng gà vẫn thay đổi tùy theo môi trường sống của gà.",
+    "th": "งานวิจัยพบว่า แม้จะกินอาหารเหมือนกัน แต่รสชาติของไข่ไก่จะเปลี่ยนไปตามสภาพแวดล้อมที่ไก่อาศัยอยู่",
+    "id": "Penelitian menunjukkan bahwa meskipun memakan pakan yang sama, rasa telur ayam berubah tergantung pada lingkungan tempat tinggal ayam."
   },
   "sentences": [
     {
-      "ja": "ノーベル化学賞を受賞した疎合憲三さんが、授賞式の次の日に記者会見を行いました。",
-      "ruby": "<ruby>ノーベル<rt>のーべる</rt></ruby><ruby>化学賞<rt>かがくしょう</rt></ruby>を<ruby>受賞<rt>じゅしょう</rt></ruby>した<ruby>疎合<rt>そあい</rt></ruby><ruby>憲三<rt>けんそう</rt></ruby>さんが、<ruby>授賞式<rt>じゅしょうしき</rt></ruby>の<ruby>次<rt>つぎ</rt></ruby>の<ruby>日<rt>ひ</rt></ruby>に<ruby>記者会見<rt>きしゃかいけん</rt></ruby>を<ruby>行<rt>おこな</rt></ruby>いました。",
-      "cn": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。",
+      "ja": "大学の研究で、鶏の卵の味について新しいことがわかりました。",
+      "ruby": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>で、<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しいことがわかりました。",
+      "cn": "大学的研究发现了一件关于鸡蛋味道的新事实。",
       "translations": {
-        "zh-CN": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。",
-        "zh-TW": "獲得諾貝爾化學獎的疎合憲三先生，在頒獎典禮的次日舉行了新聞發布會。",
-        "en": "Kenso Soai, winner of the Nobel Prize in Chemistry, held a press conference the day after the award ceremony.",
-        "ja": "ノーベル化学賞をとった疎合憲三さんが、授賞式の次の日に記者会見を開きました。",
-        "ko": "노벨 화학상을 수상한 소아이 켄소 씨가 시상식 다음 날 기자회견을 열었습니다.",
-        "vi": "Ông Kenso Soai, người đoạt giải Nobel Hóa học, đã tổ chức một cuộc họp báo vào ngày hôm sau lễ trao giải.",
-        "th": "นายเคนโซ โซไอ ผู้ได้รับรางวัลโนเบลสาขาเคมี ได้จัดงานแถลงข่าวในวันถัดจากพิธีมอบรางวัล",
-        "id": "Kenso Soai, pemenang Hadiah Nobel Kimia, mengadakan konferensi pers sehari setelah upacara penganugerahan."
-      }
+        "zh-CN": "大学的研究发现了一件关于鸡蛋味道的新事实。",
+        "zh-TW": "大學的研究發現了一件關於雞蛋味道的新事實。",
+        "en": "University research revealed something new about the taste of chicken eggs.",
+        "ja": "だいがくのけんきゅうで、たまごのあじのあたらしいことがわかりました。",
+        "ko": "대학 연구에서 닭표 달걀 맛에 대해 새로운 사실을 알게 되었습니다.",
+        "vi": "Nghiên cứu của trường đại học đã phát hiện ra điều mới về vị của trứng gà.",
+        "th": "งานวิจัยของมหาวิทยาลัยได้ค้นพบสิ่งใหม่เกี่ยวกับรสชาติของไข่ไก่",
+        "id": "Penelitian universitas telah menemukan hal baru tentang rasa telur ayam."
+      },
+      "start": 0.05,
+      "end": 7.441
     },
     {
-      "ja": "疎合さんは、受け取ったばかりの金色のメダルを笑顔で報道陣に見せました。",
-      "ruby": "<ruby>疎合<rt>そあい</rt></ruby>さんは、<ruby>受<rt>う</rt></ruby>け<ruby>取<rt>と</rt></ruby>ったばかりの<ruby>金色<rt>きんいろ</rt></ruby>のメダルを<ruby>笑顔<rt>えがお</rt></ruby>で<ruby>報道陣<rt>ほうどうじん</rt></ruby>に<ruby>見<rt>み</rt></ruby>せました。",
-      "cn": "疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。",
+      "ja": "鶏が同じえさを食べても、住む場所によって卵の味が変わります。",
+      "ruby": "<ruby>鶏<rt>にわとり</rt></ruby>が<ruby>同<rt>おな</rt></ruby>じえさを<ruby>食<rt>た</rt></ruby>べても、<ruby>住<rt>す</rt></ruby>む<ruby>場所<rt>ばしょ</rt></ruby>によって<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
+      "cn": "即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。",
       "translations": {
-        "zh-CN": "疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。",
-        "zh-TW": "疎合先生笑著向媒體展示了他在剛剛領到的金色獎牌。",
-        "en": "Mr. Soai showed the gold medal he had just received to the press with a smile.",
-        "ja": "疎合さんは、もらったばかりの金のメダルをにこにこしながら記者たちに見せました。",
-        "ko": "소아이 씨는 방금 받은 금메달을 미소 지으며 취재진에게 보여주었습니다.",
-        "vi": "Ông Soai đã mỉm cười khoe chiếc huy chương vàng vừa nhận được với giới truyền thông.",
-        "th": "นายโซไอได้ยิ้มและแสดงเหรียญทองที่เพิ่งได้รับให้กองทัพผู้สื่อข่าวได้ชม",
-        "id": "Soai memperlihatkan medali emas yang baru saja diterimanya kepada pers sambil tersenyum."
-      }
+        "zh-CN": "即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。",
+        "zh-TW": "即使母雞吃同樣的飼料，雞蛋的味道也會根據牠們生活的地方而改變。",
+        "en": "Even if chickens eat the same food, the taste of the eggs changes depending on where they live.",
+        "ja": "にわとりがおなじものをたべても、すんでいるばしょによってあじがかわります。",
+        "ko": "닭이 같은 먹이를 먹더라도 사는 장소에 따라 달걀 맛이 달라집니다.",
+        "vi": "Dù gà ăn cùng một loại thức ăn, vị của trứng vẫn thay đổi tùy thuộc vào nơi chúng sống.",
+        "th": "แม้ว่าไก่จะกินอาหารเหมือนกัน แต่รสชาติของไข่จะเปลี่ยนไปตามสถานที่ที่พวกมันอยู่",
+        "id": "Meskipun ayam memakan makanan yang sama, rasa telur berubah tergantung pada tempat mereka tinggal."
+      },
+      "start": 7.791,
+      "end": 14.85
     },
     {
-      "ja": "彼は「素晴らしい賞をもらうことができて、とても光栄です」と喜びを語りました。",
-      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は「<ruby>素晴<rt>すば</rt></ruby>らしい<ruby>賞<rt>しょう</rt></ruby>をもらうことができて、とても<ruby>光栄<rt>こうえい</rt></ruby>です」と<ruby>喜<rt>よろこ</rt></ruby>びを<ruby>語<rt>かた</rt></ruby>りました。",
-      "cn": "他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”",
+      "ja": "外で元気に遊ぶ鶏の卵は、とてもおいしい「うまみ」が強くなります。",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>で<ruby>元気<rt>げんき</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>ぶ<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>は、とてもおいしい「うまみ」が<ruby>強<rt>つよ</rt></ruby>くなります。",
+      "cn": "在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。",
       "translations": {
-        "zh-CN": "他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”",
-        "zh-TW": "他表達了自己的喜悅，說道：「能夠獲得這麼棒的獎項，感到非常榮幸。」",
-        "en": "He expressed his joy, saying, 'I am very honored to receive such a wonderful award.'",
-        "ja": "彼は「こんなに素晴らしい賞をもらえて、とても嬉しいです」と喜びを話しました。",
-        "ko": "그는 \"이렇게 멋진 상을 받게 되어 매우 영광입니다\"라며 기쁨을 전했습니다.",
-        "vi": "Ông bày tỏ niềm vui: 'Tôi rất vinh dự khi nhận được giải thưởng tuyệt vời này.'",
-        "th": "เขากล่าวถึงความดีใจว่า 'รู้สึกเป็นเกียรติอย่างยิ่งที่ได้รับรางวัลอันยอดเยี่ยมนี้'",
-        "id": "Dia mengungkapkan kegembiraannya, 'Saya sangat terhormat bisa menerima penghargaan yang luar biasa ini.'"
-      }
+        "zh-CN": "在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。",
+        "zh-TW": "在戶外活潑活動的母雞產下的蛋，美味的「鮮味」會更濃郁。",
+        "en": "Eggs from chickens that run around energetically outdoors have a stronger delicious \"umami\" flavor.",
+        "ja": "そとでげんきにあそぶにわとりのたまごは、うまみがつよくなります。",
+        "ko": "밖에서 활발하게 노는 닭의 달걀은 맛있는 '감칠맛'이 더 강해집니다.",
+        "vi": "Trứng của những con gà chạy nhảy khoẻ mạnh ở ngoài trời sẽ có vị \"umami\" thơm ngon đậm đà hơn.",
+        "th": "ไข่จากไก่ที่วิ่งเล่นอย่างร่าเริงอยู่ข้างนอกจะมีรส \"อูมามิ\" ที่อร่อยเข้มข้นยิ่งขึ้น",
+        "id": "Telur dari ayam yang aktif bermain di luar ruangan memiliki rasa \"umami\" yang jauh lebih kuat dan lezat."
+      },
+      "start": 15.2,
+      "end": 22.612
     },
     {
-      "ja": "また、「今回の受賞をきっかけに、若手の研究者が増えてほしい」と期待を伝えました。",
-      "ruby": "また、「<ruby>今回<rt>こんかい</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>をきっかけに、<ruby>若手<rt>わかて</rt></ruby>の<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えてほしい」と<ruby>期待<rt>きたい</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えました。",
-      "cn": "他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”",
+      "ja": "今、いろいろな買い物をする人がこの卵を買いたいです。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、いろいろな<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>がこの<ruby>卵<rt>たまご</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたいです。",
+      "cn": "现在，许多购物的顾客都想要购买这种鸡蛋。",
       "translations": {
-        "zh-CN": "他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”",
-        "zh-TW": "他還寄予期望說：「希望以此獲獎為契機，能有更多的年輕研究人員出現。」",
-        "en": "He also expressed his hope, saying, 'I hope this award will encourage more young researchers to emerge.'",
-        "ja": "また、「この受賞をきっかけにして、若い研究者が増えてほしい」と期待を話しました。",
-        "ko": "또한 \"이번 수상을 계기로 젊은 연구자가 늘어나기를 바란다\"고 기대감을 드러냈습니다.",
-        "vi": "Ông cũng chia sẻ kỳ vọng: 'Tôi hy vọng giải thưởng này sẽ là động lực để có thêm nhiều nhà nghiên cứu trẻ.'",
-        "th": "นอกจากนี้ เขายังหวังว่า 'อยากให้การได้รับรางวัลครั้งนี้เป็นโอกาสให้มีนักวิจัยรุ่นใหม่เพิ่มขึ้น'",
-        "id": "Dia juga menyampaikan harapannya, 'Saya berharap penghargaan ini menjadi pemicu bertambahnya peneliti muda.'"
-      }
+        "zh-CN": "现在，许多购物的顾客都想要购买这种鸡蛋。",
+        "zh-TW": "現在，許多購物顧客都想要購買這種雞蛋。",
+        "en": "Now, many shoppers want to buy these eggs.",
+        "ja": "いま、たくさんのひとがこのたまごをかいがたがっています。",
+        "ko": "지금 많은 쇼핑객들이 이 달걀을 사고 싶어 합니다.",
+        "vi": "Hiện tại, nhiều người đi chợ đang muốn mua loại trứng này.",
+        "th": "ตอนนี้ ผู้ซื้อหลายคนอยากซื้อไข่ไก่ชนิดนี้",
+        "id": "Sekarang, banyak pembeli yang ingin membeli telur ini."
+      },
+      "start": 22.962,
+      "end": 28.756
     },
     {
-      "ja": "疎合さんはこれからも大学で新しい発見のために研究を続けたいと考えています。",
-      "ruby": "<ruby>疎合<rt>そあい</rt></ruby>さんはこれからも<ruby>大学<rt>だいがく</rt></ruby>で<ruby>新<rt>あたら</rt></ruby>しい<ruby>発見<rt>はっけん</rt></ruby>のために<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けたいと<ruby>考<rt>かんが</rt></ruby>えています。",
-      "cn": "疎合先生打算今后继续在大学里为了新的发现而坚持研究。",
+      "ja": "みなさんも、いろいろな卵の味を食べてみてください。",
+      "ruby": "みなさんも、いろいろな<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてみてください。",
+      "cn": "大家也请一定要尝一尝不同鸡蛋的味道。",
       "translations": {
-        "zh-CN": "疎合先生打算今后继续在大学里为了新的发现而坚持研究。",
-        "zh-TW": "疎合先生打算今後繼續在大學裡為了新的發現而堅持研究。",
-        "en": "Mr. Soai intends to continue his research at the university for new discoveries in the future.",
-        "ja": "疎合さんはこれからも大学で新しい発見をするために研究を続けたいと思っています。",
-        "ko": "소아이 씨는 앞으로도 대학에서 새로운 발견을 위해 연구를 계속하고자 합니다.",
-        "vi": "Ông Soai dự định sẽ tiếp tục nghiên cứu tại trường đại học vì những phát hiện mới trong tương lai.",
-        "th": "นายโซไอตั้งใจว่าจะยังคงทำการวิจัยต่อไปที่มหาวิทยาลัยเพื่อการค้นพบใหม่ๆ",
-        "id": "Soai berencana untuk terus melakukan penelitian di universitas demi penemuan-penemuan baru di masa depan."
-      }
-    },
-    {
-      "ja": "年齢に関係なく挑戦を続ける彼の姿勢に、多くの人が感動しています。",
-      "ruby": "<ruby>年齢<rt>ねんれい</rt></ruby>に<ruby>関係<rt>かんけい</rt></ruby>なく<ruby>挑戦<rt>ちょうせん</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>ける<ruby>彼<rt>かれ</rt></ruby>の<ruby>姿勢<rt>しせい</rt></ruby>に、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が<ruby>感動<rt>かんどう</rt></ruby>しています。",
-      "cn": "不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
-      "translations": {
-        "zh-CN": "不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
-        "zh-TW": "不受年齡限制、堅持不懈追求挑戰的態度，深深打動了許多人。",
-        "en": "Many people are moved by his attitude of continuing to take on challenges regardless of age.",
-        "ja": "年に関係なく挑戦を続ける彼の姿に、たくさんの人が心を動かされています。",
-        "ko": "나이와 상관없이 도전을 이어가는 그의 모습에 많은 사람들이 감동하고 있습니다.",
-        "vi": "Thái độ tiếp tục thử thách bản thân không quan trọng tuổi tác của ông đã làm nhiều người xúc động.",
-        "th": "ทัศนคติของเขาที่ยังคงท้าทายตัวเองโดยไม่เกี่ยงเรื่องอายุทำให้ผู้คนมากมายประทับใจ",
-        "id": "Banyak orang tersentuh oleh sikapnya yang terus menerima tantangan tanpa memandang usia."
-      }
+        "zh-CN": "大家也请一定要尝一尝不同鸡蛋的味道。",
+        "zh-TW": "大家也請一定要嘗一嘗不同雞蛋的味道。",
+        "en": "Everyone, please try tasting different kinds of eggs as well.",
+        "ja": "みなさんも、いろいろなたまごをたべてみてください。",
+        "ko": "여러분도 다양한 달걀 맛을 시식해 보세요.",
+        "vi": "Mọi người cũng hãy thử ăn và cảm nhận các vị trứng khác nhau nhé.",
+        "th": "ทุกคนก็ลองชิมรสชาติของไข่ไก่แบบต่างๆ ดูนะครับ",
+        "id": "Coba juga rasakan berbagai macam rasa telur, ya."
+      },
+      "start": 29.106,
+      "end": 34.444
     }
   ],
   "vocab": [
     {
-      "word": "受賞",
-      "reading": "じゅしょう",
-      "meaning": "获奖，得奖",
+      "word": "鶏",
+      "reading": "にわとり",
+      "meaning": "鸡",
       "meaning_i18n": {
-        "zh-CN": "获奖，得奖",
-        "zh-TW": "獲獎，得獎",
-        "en": "winning an award",
-        "ja": "賞をもらうこと",
-        "ko": "수상",
-        "vi": "nhận giải thưởng",
-        "th": "การได้รับรางวัล",
-        "id": "menerima penghargaan"
+        "zh-CN": "鸡",
+        "zh-TW": "雞",
+        "en": "chicken",
+        "ja": "にわとり",
+        "ko": "닭",
+        "vi": "gà",
+        "th": "ไก่",
+        "id": "ayam"
       },
-      "level": "N3"
+      "level": "N5"
     },
     {
-      "word": "記者会見",
-      "reading": "きしゃかいけん",
-      "meaning": "新闻发布会，记者招待会",
+      "word": "卵",
+      "reading": "たまご",
+      "meaning": "鸡蛋",
       "meaning_i18n": {
-        "zh-CN": "新闻发布会，记者招待会",
-        "zh-TW": "新聞發布會，記者招待會",
-        "en": "press conference",
-        "ja": "記者を集めて質問に答えること",
-        "ko": "기자회견",
-        "vi": "cuộc họp báo",
-        "th": "การแถลงข่าว",
-        "id": "konferensi pers"
+        "zh-CN": "鸡蛋",
+        "zh-TW": "雞蛋",
+        "en": "egg",
+        "ja": "たまご",
+        "ko": "달걀",
+        "vi": "trứng",
+        "th": "ไข่",
+        "id": "telur"
       },
-      "level": "N3"
+      "level": "N5"
     },
     {
-      "word": "報道陣",
-      "reading": "ほうどうじん",
-      "meaning": "媒体报道人员，新闻界人士",
+      "word": "味",
+      "reading": "あじ",
+      "meaning": "味道",
       "meaning_i18n": {
-        "zh-CN": "媒体报道人员，新闻界人士",
-        "zh-TW": "媒體報導人員，新聞界人士",
-        "en": "press corps / members of the media",
-        "ja": "取材をする記者たちのグループ",
-        "ko": "취재진",
-        "vi": "giới truyền thông / các nhà báo",
-        "th": "กองทัพผู้สื่อข่าว",
-        "id": "pers / jurnalis"
+        "zh-CN": "味道",
+        "zh-TW": "味道",
+        "en": "taste / flavor",
+        "ja": "あじ",
+        "ko": "맛",
+        "vi": "hương vị",
+        "th": "รสชาติ",
+        "id": "rasa"
       },
-      "level": "N2"
+      "level": "N5"
     },
     {
-      "word": "光栄",
-      "reading": "こうえい",
-      "meaning": "光荣，荣幸",
+      "word": "場所",
+      "reading": "ばしょ",
+      "meaning": "场所，地方",
       "meaning_i18n": {
-        "zh-CN": "光荣，荣幸",
-        "zh-TW": "光榮，榮幸",
-        "en": "honored / privilege",
-        "ja": "名誉に思うこと",
-        "ko": "영광",
-        "vi": "vinh dự",
-        "th": "เป็นเกียรติ",
-        "id": "kehormatan / bangga"
+        "zh-CN": "场所，地方",
+        "zh-TW": "場所，地方",
+        "en": "place / location",
+        "ja": "ばしょ",
+        "ko": "장소",
+        "vi": "nơi / địa điểm",
+        "th": "สถานที่",
+        "id": "tempat"
       },
-      "level": "N3"
+      "level": "N5"
     },
     {
-      "word": "若手",
-      "reading": "わかて",
-      "meaning": "年轻一辈，年轻的干将",
+      "word": "外",
+      "reading": "そと",
+      "meaning": "外面",
       "meaning_i18n": {
-        "zh-CN": "年轻一辈，年轻的干将",
-        "zh-TW": "年輕一輩，年輕的幹將",
-        "en": "young person / young professional",
-        "ja": "年齢が若い人",
-        "ko": "젊은이 / 신진",
-        "vi": "người trẻ tuổi / thế hệ trẻ",
-        "th": "คนรุ่นใหม่",
-        "id": "orang muda / peneliti muda"
+        "zh-CN": "外面",
+        "zh-TW": "外面",
+        "en": "outside",
+        "ja": "そと",
+        "ko": "밖",
+        "vi": "bên ngoài",
+        "th": "ข้างนอก",
+        "id": "luar"
       },
-      "level": "N2"
+      "level": "N5"
     },
     {
-      "word": "挑戦",
-      "reading": "ちょうせん",
-      "meaning": "挑战",
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "有精神的，健康的",
       "meaning_i18n": {
-        "zh-CN": "挑战",
-        "zh-TW": "挑戰",
-        "en": "challenge",
-        "ja": "難しいことに取り組むこと",
-        "ko": "도전",
-        "vi": "thử thách",
-        "th": "การท้าทาย",
-        "id": "tantangan"
+        "zh-CN": "有精神的，健康的",
+        "zh-TW": "有精神的，健康的",
+        "en": "energetic / healthy",
+        "ja": "げんき",
+        "ko": "건강함 / 활기참",
+        "vi": "khoẻ mạnh / hăng hái",
+        "th": "ร่าเริง / แข็งแรง",
+        "id": "sehat / bersemangat"
       },
-      "level": "N3"
+      "level": "N5"
+    },
+    {
+      "word": "買い物",
+      "reading": "かいもの",
+      "meaning": "购物",
+      "meaning_i18n": {
+        "zh-CN": "购物",
+        "zh-TW": "購物",
+        "en": "shopping",
+        "ja": "かいもの",
+        "ko": "쇼핑",
+        "vi": "mua sắm",
+        "th": "การซื้อของ",
+        "id": "belanja"
+      },
+      "level": "N5"
     }
   ],
   "grammar": [
     {
-      "pattern": "V-た＋ばかり",
-      "meaning": "刚做完某动作，刚完成某事",
+      "pattern": "〜によって",
+      "meaning": "根据……（不同而改变）",
       "meaning_i18n": {
-        "zh-CN": "刚做完某动作，刚完成某事",
-        "zh-TW": "剛做完某動作，剛完成某事",
-        "en": "have just done something",
-        "ja": "〜した直後であること",
-        "ko": "막 ~한 참이다",
-        "vi": "vừa mới làm gì",
-        "th": "เพิ่งจะ...เสร็จ",
-        "id": "baru saja melakukan sesuatu"
+        "zh-CN": "根据……（不同而改变）",
+        "zh-TW": "根據……（不同而改變）",
+        "en": "depending on...",
+        "ja": "〜によって違う",
+        "ko": "~에 따라",
+        "vi": "tùy thuộc vào...",
+        "th": "ขึ้นอยู่กับ...",
+        "id": "tergantung pada..."
       },
-      "example": "受け取ったばかりのメダルを見せました。"
+      "example": "住む場所によって、卵の味が変わります。"
     },
     {
-      "pattern": "V-て＋ほしい",
-      "meaning": "希望（他人）做某事",
+      "pattern": "〜たい",
+      "meaning": "想要做……",
       "meaning_i18n": {
-        "zh-CN": "希望（他人）做某事",
-        "zh-TW": "希望（他人）做某事",
-        "en": "want someone to do something",
-        "ja": "他の人に〜してほしいと願うこと",
-        "ko": "~해 주었으면 좋겠다",
-        "vi": "muốn ai đó làm gì",
-        "th": "อยากให้ (ผู้อื่น) ทำ...",
-        "id": "ingin seseorang melakukan sesuatu"
+        "zh-CN": "想要做……",
+        "zh-TW": "想要做……",
+        "en": "want to do...",
+        "ja": "〜することをのぞむ",
+        "ko": "~하고 싶다",
+        "vi": "muốn làm...",
+        "th": "อยาก...",
+        "id": "ingin melakukan..."
       },
-      "example": "若手の研究者が増えてほしいです。"
+      "example": "この卵を買いたいです。"
     }
   ],
   "quiz": [
     {
-      "question": "疎合憲三さんの発言や考えについて、本文の内容と合っているものはどれですか。",
+      "question": "鶏の卵の味は、どうして変わりますか。",
       "options": [
-        "今回の受賞をきっかけに、若い研究者が増えることを願っている。",
-        "賞をもらったので、これからは研究をやめて休もうと考えている。",
-        "授賞式で受け取ったメダルを見せるのを嫌がった。",
-        "年齢のせいで新しいことに挑戦するのが難しくなったと言っている。"
+        "鶏が住む場所が違うからです。",
+        "鶏が食べるえさが全然違うからです。",
+        "卵を買い物する店が違うからです。",
+        "卵を食べる人が違うからです。"
       ],
       "answer_index": 0,
-      "explanation": "第四句明确提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此获奖为契机，年轻研究员能够增加），因此选项1正确。选项2与第五句的“想继续研究”矛盾；选项3与第二句“笑着展示奖牌”矛盾；选项4与第六句“不顾年龄继续挑战”矛盾。",
+      "explanation": "文章第二句指出「住む場所によって卵の味が変わります」（根据鸡生活的地方不同，鸡蛋的味道会改变），因此答案是 A。",
       "explanation_i18n": {
-        "zh-CN": "第四句明确提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此获奖为契机，年轻研究员能够增加），因此选项1正确。选项2与第五句的“想继续研究”矛盾；选项3与第二句“笑着展示奖牌”矛盾；选项4与第六句“不顾年龄继续挑战”矛盾。",
-        "zh-TW": "第四句明確提到「今回の受賞をきっかけに、若手の研究者が増えてほしい」（希望以此獲獎為契機，年輕研究員能夠增加），因此選項1正確。選項2與第五句的「想繼續研究」矛盾；選項3與第二句「笑著展示獎牌」矛盾；選項4與第六句「不顧年齡繼續挑戰」矛盾。",
-        "en": "Option 1 is correct because sentence 4 explicitly states he hopes the award will lead to an increase in young researchers. Option 2 contradicts sentence 5; option 3 contradicts sentence 2; option 4 contradicts sentence 6.",
-        "ja": "4文目に「若手の研究者が増えてほしい」とあるので、選択肢1が正解です。2は5文目の「研究を続けたい」、3は2文目の「笑顔で見せた」、4は6文目の「挑戦を続ける」と矛盾します。",
-        "ko": "네 번째 문장에서 '젊은 연구자가 늘어나기를 바란다'고 하였으므로 1번이 정답입니다. 2번은 연구를 계속하겠다는 5번째 문장, 3번은 미소 지으며 보여주었다는 2번째 문장, 4번은 도전을 계속한다는 6번째 문장과 반대됩니다.",
-        "vi": "Lựa chọn 1 đúng vì câu 4 ghi rõ ông hy vọng giải thưởng sẽ giúp tăng số lượng nhà nghiên cứu trẻ. Lựa chọn 2 mâu thuẫn với câu 5; lựa chọn 3 mâu thuẫn với câu 2; lựa chọn 4 mâu thuẫn với câu 6.",
-        "th": "ตัวเลือก 1 ถูกต้องเพราะประโยคที่ 4 ระบุชัดเจนว่าอยากให้มีนักวิจัยรุ่นใหม่เพิ่มขึ้น ตัวเลือก 2 ขัดแย้งกับประโยคที่ 5 ตัวเลือก 3 ขัดแย้งกับประโยคที่ 2 และตัวเลือก 4 ขัดแย้งกับประโยคที่ 6",
-        "id": "Opsi 1 benar karena kalimat ke-4 menyatakan ia berharap penghargaan ini menambah jumlah peneliti muda. Opsi 2 bertentangan dengan kalimat ke-5; opsi 3 bertentangan dengan kalimat ke-2; opsi 4 bertentangan dengan kalimat ke-6."
+        "zh-CN": "文章第二句指出「住む場所によって卵の味が変わります」（根据鸡生活的地方不同，鸡蛋的味道会改变），因此答案是 A。",
+        "zh-TW": "文章第二句指出「住む場所によって卵の味が変わります」（根據雞生活的地方不同，雞蛋的味道會改變），因此答案是 A。",
+        "en": "The second sentence states that the flavor of eggs changes depending on where the chickens live, so the correct option is A.",
+        "ja": "文章の２つ目の文に「住む場所によって卵の味が変わります」と書かれているため、正解はAです。",
+        "ko": "본문의 두 번째 문장에서 '사는 장소에 따라 달걀 맛이 달라집니다'라고 했으므로 정답은 A입니다.",
+        "vi": "Câu thứ hai trong bài viết có nói \"tùy thuộc vào nơi gà sống mà vị của trứng thay đổi\", do đó đáp án đúng là A.",
+        "th": "ประโยคที่สองในบทความระบุว่า \"รสชาติของไข่จะเปลี่ยนไปตามสถานที่ที่ไก่อาศัยอยู่\" ดังนั้น คำตอบที่ถูกต้องคือ A",
+        "id": "Kalimat kedua dalam teks menyatakan bahwa \"rasa telur berubah tergantung pada tempat tinggal ayam\", sehingga jawaban yang benar adalah A."
       }
     }
   ],
-  "date": "2026-12-12",
-  "jp_text": "ノーベル化学賞を受賞した疎合憲三さんが、授賞式の次の日に記者会見を行いました。疎合さんは、受け取ったばかりの金色のメダルを笑顔で報道陣に見せました。彼は「素晴らしい賞をもらうことができて、とても光栄です」と喜びを語りました。また、「今回の受賞をきっかけに、若手の研究者が増えてほしい」と期待を伝えました。疎合さんはこれからも大学で新しい発見のために研究を続けたいと考えています。年齢に関係なく挑戦を続ける彼の姿勢に、多くの人が感動しています。",
-  "cn_text": "获得诺贝尔化学奖的疎合宪三先生，在颁奖典礼的次日举行了新闻发布会。疎合先生笑着向媒体展示了他刚刚领到的金色奖牌。他表达了自己的喜悦，说道：“能够获得这么棒的奖项，感到非常荣幸。”他还寄予期望说：“希望以此获奖为契机，能有更多的年轻研究人员出现。”疎合先生打算今后继续在大学里为了新的发现而坚持研究。不受年龄限制、坚持不懈追求挑战的态度，深深打动了许多人。",
+  "date": "2026-12-13",
+  "jp_text": "大学の研究で、鶏の卵の味について新しいことがわかりました。鶏が同じえさを食べても、住む場所によって卵の味が変わります。外で元気に遊ぶ鶏の卵は、とてもおいしい「うまみ」が強くなります。今、いろいろな買い物をする人がこの卵を買いたいです。みなさんも、いろいろな卵の味を食べてみてください。",
+  "cn_text": "大学的研究发现了一件关于鸡蛋味道的新事实。即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。现在，许多购物的顾客都想要购买这种鸡蛋。大家也请一定要尝一尝不同鸡蛋的味道。",
   "bili_safe": true,
-  "youtube_id": "Sk9P4VhOpgw",
-  "bvid": "BV1WwyAzyEXo"
+  "youtube_id": "bbeczRqhkUw",
+  "bvid": "BV1g6yTzNEQQ",
+  "audio_path": "audio/2026-12-13.mp3"
 }

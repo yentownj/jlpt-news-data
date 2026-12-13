@@ -1,0 +1,290 @@
+{
+  "title": "放养鸡产的鸡蛋味道更有鲜味",
+  "title_ja": "放し飼いのたまごの味",
+  "title_i18n": {
+    "zh-CN": "放养鸡产的鸡蛋味道更有鲜味",
+    "zh-TW": "放養雞產的雞蛋味道更有鮮味",
+    "en": "Free-range chicken eggs have a stronger umami flavor",
+    "ja": "放し飼いのたまごの味",
+    "ko": "방목해서 키운 달걀은 감칠맛이 특징",
+    "vi": "Trứng gà thả vườn có vị umami đặc trưng",
+    "th": "ไข่ไก่เลี้ยงปล่อยมีรสอูมามิที่เป็นเอกลักษณ์",
+    "id": "Telur ayam umbaran memiliki rasa umami yang khas"
+  },
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "研究发现，即使喂食相同的饲料，根据鸡的饲养环境不同，鸡蛋的味道也会发生变化。",
+  "summary_i18n": {
+    "zh-CN": "研究发现，即使喂食相同的饲料，根据鸡的饲养环境不同，鸡蛋的味道也会发生变化。",
+    "zh-TW": "研究發現，即使餵食相同的飼料，根據雞的飼養環境不同，雞蛋的味道也會發生變化。",
+    "en": "Research shows that even with the same feed, the flavor of eggs changes depending on the environment where chickens live.",
+    "ja": "同じえさを食べていても、にわとりの住む場所によってたまごの味が変わることがわかりました。",
+    "ko": "같은 사료를 먹어도 닭이 사는 환경에 따라 달걀 맛이 달라진다는 연구 결과가 나왔습니다.",
+    "vi": "Nghiên cứu cho thấy dù ăn cùng loại thức ăn, vị của trứng gà vẫn thay đổi tùy theo môi trường sống của gà.",
+    "th": "งานวิจัยพบว่า แม้จะกินอาหารเหมือนกัน แต่รสชาติของไข่ไก่จะเปลี่ยนไปตามสภาพแวดล้อมที่ไก่อาศัยอยู่",
+    "id": "Penelitian menunjukkan bahwa meskipun memakan pakan yang sama, rasa telur ayam berubah tergantung pada lingkungan tempat tinggal ayam."
+  },
+  "sentences": [
+    {
+      "ja": "大学の研究で、鶏の卵の味について新しいことがわかりました。",
+      "ruby": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>研究<rt>けんきゅう</rt></ruby>で、<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しいことがわかりました。",
+      "cn": "大学的研究发现了一件关于鸡蛋味道的新事实。",
+      "translations": {
+        "zh-CN": "大学的研究发现了一件关于鸡蛋味道的新事实。",
+        "zh-TW": "大學的研究發現了一件關於雞蛋味道的新事實。",
+        "en": "University research revealed something new about the taste of chicken eggs.",
+        "ja": "だいがくのけんきゅうで、たまごのあじのあたらしいことがわかりました。",
+        "ko": "대학 연구에서 닭표 달걀 맛에 대해 새로운 사실을 알게 되었습니다.",
+        "vi": "Nghiên cứu của trường đại học đã phát hiện ra điều mới về vị của trứng gà.",
+        "th": "งานวิจัยของมหาวิทยาลัยได้ค้นพบสิ่งใหม่เกี่ยวกับรสชาติของไข่ไก่",
+        "id": "Penelitian universitas telah menemukan hal baru tentang rasa telur ayam."
+      },
+      "start": 0.05,
+      "end": 7.441
+    },
+    {
+      "ja": "鶏が同じえさを食べても、住む場所によって卵の味が変わります。",
+      "ruby": "<ruby>鶏<rt>にわとり</rt></ruby>が<ruby>同<rt>おな</rt></ruby>じえさを<ruby>食<rt>た</rt></ruby>べても、<ruby>住<rt>す</rt></ruby>む<ruby>場所<rt>ばしょ</rt></ruby>によって<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
+      "cn": "即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。",
+      "translations": {
+        "zh-CN": "即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。",
+        "zh-TW": "即使母雞吃同樣的飼料，雞蛋的味道也會根據牠們生活的地方而改變。",
+        "en": "Even if chickens eat the same food, the taste of the eggs changes depending on where they live.",
+        "ja": "にわとりがおなじものをたべても、すんでいるばしょによってあじがかわります。",
+        "ko": "닭이 같은 먹이를 먹더라도 사는 장소에 따라 달걀 맛이 달라집니다.",
+        "vi": "Dù gà ăn cùng một loại thức ăn, vị của trứng vẫn thay đổi tùy thuộc vào nơi chúng sống.",
+        "th": "แม้ว่าไก่จะกินอาหารเหมือนกัน แต่รสชาติของไข่จะเปลี่ยนไปตามสถานที่ที่พวกมันอยู่",
+        "id": "Meskipun ayam memakan makanan yang sama, rasa telur berubah tergantung pada tempat mereka tinggal."
+      },
+      "start": 7.791,
+      "end": 14.85
+    },
+    {
+      "ja": "外で元気に遊ぶ鶏の卵は、とてもおいしい「うまみ」が強くなります。",
+      "ruby": "<ruby>外<rt>そと</rt></ruby>で<ruby>元気<rt>げんき</rt></ruby>に<ruby>遊<rt>あそ</rt></ruby>ぶ<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>は、とてもおいしい「うまみ」が<ruby>強<rt>つよ</rt></ruby>くなります。",
+      "cn": "在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。",
+      "translations": {
+        "zh-CN": "在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。",
+        "zh-TW": "在戶外活潑活動的母雞產下的蛋，美味的「鮮味」會更濃郁。",
+        "en": "Eggs from chickens that run around energetically outdoors have a stronger delicious \"umami\" flavor.",
+        "ja": "そとでげんきにあそぶにわとりのたまごは、うまみがつよくなります。",
+        "ko": "밖에서 활발하게 노는 닭의 달걀은 맛있는 '감칠맛'이 더 강해집니다.",
+        "vi": "Trứng của những con gà chạy nhảy khoẻ mạnh ở ngoài trời sẽ có vị \"umami\" thơm ngon đậm đà hơn.",
+        "th": "ไข่จากไก่ที่วิ่งเล่นอย่างร่าเริงอยู่ข้างนอกจะมีรส \"อูมามิ\" ที่อร่อยเข้มข้นยิ่งขึ้น",
+        "id": "Telur dari ayam yang aktif bermain di luar ruangan memiliki rasa \"umami\" yang jauh lebih kuat dan lezat."
+      },
+      "start": 15.2,
+      "end": 22.612
+    },
+    {
+      "ja": "今、いろいろな買い物をする人がこの卵を買いたいです。",
+      "ruby": "<ruby>今<rt>いま</rt></ruby>、いろいろな<ruby>買<rt>か</rt></ruby>い<ruby>物<rt>もの</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>がこの<ruby>卵<rt>たまご</rt></ruby>を<ruby>買<rt>か</rt></ruby>いたいです。",
+      "cn": "现在，许多购物的顾客都想要购买这种鸡蛋。",
+      "translations": {
+        "zh-CN": "现在，许多购物的顾客都想要购买这种鸡蛋。",
+        "zh-TW": "現在，許多購物顧客都想要購買這種雞蛋。",
+        "en": "Now, many shoppers want to buy these eggs.",
+        "ja": "いま、たくさんのひとがこのたまごをかいがたがっています。",
+        "ko": "지금 많은 쇼핑객들이 이 달걀을 사고 싶어 합니다.",
+        "vi": "Hiện tại, nhiều người đi chợ đang muốn mua loại trứng này.",
+        "th": "ตอนนี้ ผู้ซื้อหลายคนอยากซื้อไข่ไก่ชนิดนี้",
+        "id": "Sekarang, banyak pembeli yang ingin membeli telur ini."
+      },
+      "start": 22.962,
+      "end": 28.756
+    },
+    {
+      "ja": "みなさんも、いろいろな卵の味を食べてみてください。",
+      "ruby": "みなさんも、いろいろな<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>を<ruby>食<rt>た</rt></ruby>べてみてください。",
+      "cn": "大家也请一定要尝一尝不同鸡蛋的味道。",
+      "translations": {
+        "zh-CN": "大家也请一定要尝一尝不同鸡蛋的味道。",
+        "zh-TW": "大家也請一定要嘗一嘗不同雞蛋的味道。",
+        "en": "Everyone, please try tasting different kinds of eggs as well.",
+        "ja": "みなさんも、いろいろなたまごをたべてみてください。",
+        "ko": "여러분도 다양한 달걀 맛을 시식해 보세요.",
+        "vi": "Mọi người cũng hãy thử ăn và cảm nhận các vị trứng khác nhau nhé.",
+        "th": "ทุกคนก็ลองชิมรสชาติของไข่ไก่แบบต่างๆ ดูนะครับ",
+        "id": "Coba juga rasakan berbagai macam rasa telur, ya."
+      },
+      "start": 29.106,
+      "end": 34.444
+    }
+  ],
+  "vocab": [
+    {
+      "word": "鶏",
+      "reading": "にわとり",
+      "meaning": "鸡",
+      "meaning_i18n": {
+        "zh-CN": "鸡",
+        "zh-TW": "雞",
+        "en": "chicken",
+        "ja": "にわとり",
+        "ko": "닭",
+        "vi": "gà",
+        "th": "ไก่",
+        "id": "ayam"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "卵",
+      "reading": "たまご",
+      "meaning": "鸡蛋",
+      "meaning_i18n": {
+        "zh-CN": "鸡蛋",
+        "zh-TW": "雞蛋",
+        "en": "egg",
+        "ja": "たまご",
+        "ko": "달걀",
+        "vi": "trứng",
+        "th": "ไข่",
+        "id": "telur"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "味",
+      "reading": "あじ",
+      "meaning": "味道",
+      "meaning_i18n": {
+        "zh-CN": "味道",
+        "zh-TW": "味道",
+        "en": "taste / flavor",
+        "ja": "あじ",
+        "ko": "맛",
+        "vi": "hương vị",
+        "th": "รสชาติ",
+        "id": "rasa"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "場所",
+      "reading": "ばしょ",
+      "meaning": "场所，地方",
+      "meaning_i18n": {
+        "zh-CN": "场所，地方",
+        "zh-TW": "場所，地方",
+        "en": "place / location",
+        "ja": "ばしょ",
+        "ko": "장소",
+        "vi": "nơi / địa điểm",
+        "th": "สถานที่",
+        "id": "tempat"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "meaning": "外面",
+      "meaning_i18n": {
+        "zh-CN": "外面",
+        "zh-TW": "外面",
+        "en": "outside",
+        "ja": "そと",
+        "ko": "밖",
+        "vi": "bên ngoài",
+        "th": "ข้างนอก",
+        "id": "luar"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "有精神的，健康的",
+      "meaning_i18n": {
+        "zh-CN": "有精神的，健康的",
+        "zh-TW": "有精神的，健康的",
+        "en": "energetic / healthy",
+        "ja": "げんき",
+        "ko": "건강함 / 활기참",
+        "vi": "khoẻ mạnh / hăng hái",
+        "th": "ร่าเริง / แข็งแรง",
+        "id": "sehat / bersemangat"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "買い物",
+      "reading": "かいもの",
+      "meaning": "购物",
+      "meaning_i18n": {
+        "zh-CN": "购物",
+        "zh-TW": "購物",
+        "en": "shopping",
+        "ja": "かいもの",
+        "ko": "쇼핑",
+        "vi": "mua sắm",
+        "th": "การซื้อของ",
+        "id": "belanja"
+      },
+      "level": "N5"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜によって",
+      "meaning": "根据……（不同而改变）",
+      "meaning_i18n": {
+        "zh-CN": "根据……（不同而改变）",
+        "zh-TW": "根據……（不同而改變）",
+        "en": "depending on...",
+        "ja": "〜によって違う",
+        "ko": "~에 따라",
+        "vi": "tùy thuộc vào...",
+        "th": "ขึ้นอยู่กับ...",
+        "id": "tergantung pada..."
+      },
+      "example": "住む場所によって、卵の味が変わります。"
+    },
+    {
+      "pattern": "〜たい",
+      "meaning": "想要做……",
+      "meaning_i18n": {
+        "zh-CN": "想要做……",
+        "zh-TW": "想要做……",
+        "en": "want to do...",
+        "ja": "〜することをのぞむ",
+        "ko": "~하고 싶다",
+        "vi": "muốn làm...",
+        "th": "อยาก...",
+        "id": "ingin melakukan..."
+      },
+      "example": "この卵を買いたいです。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "鶏の卵の味は、どうして変わりますか。",
+      "options": [
+        "鶏が住む場所が違うからです。",
+        "鶏が食べるえさが全然違うからです。",
+        "卵を買い物する店が違うからです。",
+        "卵を食べる人が違うからです。"
+      ],
+      "answer_index": 0,
+      "explanation": "文章第二句指出「住む場所によって卵の味が変わります」（根据鸡生活的地方不同，鸡蛋的味道会改变），因此答案是 A。",
+      "explanation_i18n": {
+        "zh-CN": "文章第二句指出「住む場所によって卵の味が変わります」（根据鸡生活的地方不同，鸡蛋的味道会改变），因此答案是 A。",
+        "zh-TW": "文章第二句指出「住む場所によって卵の味が変わります」（根據雞生活的地方不同，雞蛋的味道會改變），因此答案是 A。",
+        "en": "The second sentence states that the flavor of eggs changes depending on where the chickens live, so the correct option is A.",
+        "ja": "文章の２つ目の文に「住む場所によって卵の味が変わります」と書かれているため、正解はAです。",
+        "ko": "본문의 두 번째 문장에서 '사는 장소에 따라 달걀 맛이 달라집니다'라고 했으므로 정답은 A입니다.",
+        "vi": "Câu thứ hai trong bài viết có nói \"tùy thuộc vào nơi gà sống mà vị của trứng thay đổi\", do đó đáp án đúng là A.",
+        "th": "ประโยคที่สองในบทความระบุว่า \"รสชาติของไข่จะเปลี่ยนไปตามสถานที่ที่ไก่อาศัยอยู่\" ดังนั้น คำตอบที่ถูกต้องคือ A",
+        "id": "Kalimat kedua dalam teks menyatakan bahwa \"rasa telur berubah tergantung pada tempat tinggal ayam\", sehingga jawaban yang benar adalah A."
+      }
+    }
+  ],
+  "date": "2026-12-13",
+  "jp_text": "大学の研究で、鶏の卵の味について新しいことがわかりました。鶏が同じえさを食べても、住む場所によって卵の味が変わります。外で元気に遊ぶ鶏の卵は、とてもおいしい「うまみ」が強くなります。今、いろいろな買い物をする人がこの卵を買いたいです。みなさんも、いろいろな卵の味を食べてみてください。",
+  "cn_text": "大学的研究发现了一件关于鸡蛋味道的新事实。即使母鸡吃同样的饲料，鸡蛋的味道也会根据它们生活的地方而改变。在户外活泼活动的母鸡产下的蛋，美味的“鲜味”会更浓郁。现在，许多购物的顾客都想要购买这种鸡蛋。大家也请一定要尝一尝不同鸡蛋的味道。",
+  "bili_safe": true,
+  "youtube_id": "bbeczRqhkUw",
+  "bvid": "BV1g6yTzNEQQ",
+  "audio_path": "audio/2026-12-13.mp3"
+}

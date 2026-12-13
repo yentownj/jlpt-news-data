@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-13",
+    "title": "放养鸡产的鸡蛋味道更有鲜味",
+    "title_ja": "放し飼いのたまごの味",
+    "title_i18n": {
+      "zh-CN": "放养鸡产的鸡蛋味道更有鲜味",
+      "zh-TW": "放養雞產的雞蛋味道更有鮮味",
+      "en": "Free-range chicken eggs have a stronger umami flavor",
+      "ja": "放し飼いのたまごの味",
+      "ko": "방목해서 키운 달걀은 감칠맛이 특징",
+      "vi": "Trứng gà thả vườn có vị umami đặc trưng",
+      "th": "ไข่ไก่เลี้ยงปล่อยมีรสอูมามิที่เป็นเอกลักษณ์",
+      "id": "Telur ayam umbaran memiliki rasa umami yang khas"
+    },
+    "level": "N5",
+    "category": "科技生活",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-12",
     "title": "诺贝尔化学奖得主疎合宪三表示将继续致力于研究",
     "title_ja": "ノーベル賞の疎合憲三さん「これからも研究を続けたい」",
