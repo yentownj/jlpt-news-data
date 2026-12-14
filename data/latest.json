@@ -1,245 +1,245 @@
 {
-  "title": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
-  "title_ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
+  "title": "手机无法关闭的广告引发困扰：按钮太小不易识别",
+  "title_ja": "スマートフォンで消せない広告に困る人が増えています",
   "title_i18n": {
-    "zh-CN": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
-    "zh-TW": "放養雞的雞蛋更鮮美！飼養環境改變口味",
-    "en": "Free-Range Eggs Have Stronger Umami! Rearing Environment Changes Taste",
-    "ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
-    "ko": "방목 계란은 감칠맛이 강하다! 사육 환경에 따라 맛 변화",
-    "vi": "Trứng gà thả vườn có vị umami đậm đà hơn! Nơi nuôi làm thay đổi vị",
-    "th": "ไข่ไก่ปล่อยธรรมชาติมีรสอูมามิเข้มข้น! สถานที่เลี้ยงทำให้รสชาติเปลี่ยน",
-    "id": "Telur Ayam Bebas Memiliki Umami Lebih Kuat! Lingkungan Pemeliharaan Mengubah Rasa"
+    "zh-CN": "手机无法关闭的广告引发困扰：按钮太小不易识别",
+    "zh-TW": "手機無法關閉的廣告引發困擾：按鈕太小不易識別",
+    "en": "Growing Complaints Over Unclosable Mobile Ads with Tiny Buttons",
+    "ja": "スマートフォンで消せない広告に困る人が増えています",
+    "ko": "스마트폰에서 닫을 수 없는 광고로 불편을 겪는 사람들 증가",
+    "vi": "Nhiều người gặp rắc rối với quảng cáo không thể tắt trên điện thoại",
+    "th": "โฆษณาบนสมาร์ทโฟนที่กดปิดไม่ได้ สร้างความเดือดร้อนมากขึ้น",
+    "id": "Banyak Orang Kesulitan dengan Iklan yang Tidak Bisa Dihapus di Ponsel Pintar"
   },
   "level": "N5",
   "category": "科技生活",
-  "summary": "研究发现，即使母鸡吃同样的食物，在外散养与在室内饲养的鸡蛋口感和鲜味也会有所不同。",
+  "summary": "在手机上看新闻时，很多广告的关闭按钮太小难以找到，导致误触或无法关闭广告的人日益增多。",
   "summary_i18n": {
-    "zh-CN": "研究发现，即使母鸡吃同样的食物，在外散养与在室内饲养的鸡蛋口感和鲜味也会有所不同。",
-    "zh-TW": "研究發現，即使母雞吃同樣的食物，在外放養與在室內飼養的雞蛋口感和鮮味也會有所不同。",
-    "en": "Research shows that even if chickens eat the same feed, the taste and umami of their eggs differ depending on whether they are raised outside or indoors.",
-    "ja": "にわとりが同じえさを食べていても、外で育てるか部屋で育てるかで卵の味が変わることが分かりました。",
-    "ko": "닭이 같은 먹이를 먹더라도 밖에서 키우는지 방에서 키우는지에 따라 계란 맛이 달라진다는 연구 결과가 나왔습니다.",
-    "vi": "Nghiên cứu cho thấy dù gà ăn cùng thức ăn, vị của trứng vẫn khác nhau tùy thuộc vào việc nuôi ngoài trời hay trong phòng.",
-    "th": "งานวิจัยพบว่า แม้ไก่จะกินอาหารเหมือนกัน แต่รสชาติของไข่จะแตกต่างกันไปตามการเลี้ยงนอกบ้านหรือในห้อง",
-    "id": "Penelitian menunjukkan bahwa meskipun ayam memakan makanan yang sama, rasa telur berbeda tergantung apakah dipelihara di luar atau di dalam ruangan."
+    "zh-CN": "在手机上看新闻时，很多广告的关闭按钮太小难以找到，导致误触或无法关闭广告的人日益增多。",
+    "zh-TW": "在手機上看新聞時，很多廣告的關閉按鈕太小難以找到，導致誤觸或無法關閉廣告的人日益增多。",
+    "en": "When reading news on smartphones, many ads have tiny close buttons that are hard to find, leading to an increasing number of troubled users.",
+    "ja": "スマートフォンでニュースを見るとき、広告の「×」ボタンが小さくて消せないという相談が増えています。",
+    "ko": "스마트폰으로 뉴스를 볼 때, 광고의 닫기 버튼이 너무 작아 닫지 못해 불편해하는 상담이 늘고 있습니다.",
+    "vi": "Khi xem tin tức trên điện thoại, nút tắt quảng cáo quá nhỏ khiến nhiều người không thể tắt và gặp rắc rối.",
+    "th": "เมื่อดูข่าวบนสมาร์ทโฟน ปุ่มปิดโฆษณามีขนาดเล็กมากจนกดปิดไม่ได้ ทำให้มีผู้ได้รับความเดือดร้อนเพิ่มขึ้น",
+    "id": "Saat membaca berita di ponsel pintar, tombol tutup iklan sangat kecil sehingga sulit dihapus, menyebabkan banyak orang merasa terganggu."
   },
   "sentences": [
     {
-      "ja": "大学のグループが、鶏の卵の味について新しい発表をしました。",
-      "ruby": "<ruby>大学<rt>だいがく</rt></ruby>の<ruby>グループ<rt>ぐるーぷ</rt></ruby>が、<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しい<ruby>発表<rt>はっぴょう</rt></ruby>をしました。",
-      "cn": "大学的研究小组就鸡蛋的口味做出了新的发布。",
+      "ja": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。",
+      "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、スマートフォンでニュースを<ruby>見<rt>み</rt></ruby>るとき、<ruby>画面<rt>がめん</rt></ruby>に<ruby>広告<rt>こうこく</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。",
+      "cn": "最近，在手机上看新闻时，屏幕上经常会出现广告。",
       "translations": {
-        "zh-CN": "大学的研究小组就鸡蛋的口味做出了新的发布。",
-        "zh-TW": "大學的研究小組就雞蛋的口味做出了新的發布。",
-        "en": "A university group made a new announcement about the taste of chicken eggs.",
-        "ja": "大学の研究グループが、にわとのたまごのあじについてあたらしいはっぴょうをしました。",
-        "ko": "대학 연구팀이 닭계란의 맛에 대해 새로운 발표를 했습니다.",
-        "vi": "Nhóm nghiên cứu của trường đại học đã đưa ra thông báo mới về vị của trứng gà.",
-        "th": "กลุ่มวิจัยของมหาวิทยาลัยได้ประกาศเรื่องใหม่เกี่ยวกับรสชาติของไข่ไก่",
-        "id": "Kelompok peneliti universitas telah membuat pengumuman baru tentang rasa telur ayam."
+        "zh-CN": "最近，在手机上看新闻时，屏幕上经常会出现广告。",
+        "zh-TW": "最近，在手機上看新聞時，螢幕上經常會出現廣告。",
+        "en": "Recently, when reading news on smartphones, ads appear on the screen.",
+        "ja": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。",
+        "ko": "요즘 스마트폰으로 뉴스를 볼 때 화면에 광고가 나옵니다.",
+        "vi": "Gần đây, khi xem tin tức trên điện thoại thông minh, quảng cáo thường xuất hiện trên màn hình.",
+        "th": "หมู่นี้ เวลาดูข่าวบนสมาร์ทโฟน จะมีโฆษณาขึ้นมาบนหน้าจอ",
+        "id": "Akhir-akhir ini, saat membaca berita di ponsel pintar, iklan muncul di layar."
       },
       "start": 0.05,
-      "end": 7.691
+      "end": 6.824
     },
     {
-      "ja": "鶏が同じえさを食べても、生活する場所によって卵の味が変わります。",
-      "ruby": "<ruby>鶏<rt>にわとり</rt></ruby>が<ruby>同<rt>おな</rt></ruby>じえさを<ruby>食<rt>た</rt></ruby>べても、<ruby>生活<rt>せいかつ</rt></ruby>する<ruby>場所<rt>ばしょ</rt></ruby>によって<ruby>卵<rt>たまご</rt></ruby>の<ruby>味<rt>あじ</rt></ruby>が<ruby>変<rt>か</rt></ruby>わります。",
-      "cn": "即使母鸡吃相同的饲料，根据生活场所的不同，鸡蛋的味道也会发生变化。",
+      "ja": "多くの人が「広告を消すことができない」と言って、困っています。",
+      "ruby": "<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が「<ruby>広告<rt>こうこく</rt></ruby>を<ruby>消<rt>け</rt></ruby>すことができない」と<ruby>言<rt>い</rt></ruby>って、<ruby>困<rt>こま</rt></ruby>っています。",
+      "cn": "许多人表示“无法关闭广告”，对此感到非常困扰。",
       "translations": {
-        "zh-CN": "即使母鸡吃相同的饲料，根据生活场所的不同，鸡蛋的味道也会发生变化。",
-        "zh-TW": "即使母雞吃相同的飼料，根據生活場所的不同，雞蛋的味道也會發生變化。",
-        "en": "Even if chickens eat the same food, the taste of the eggs changes depending on where they live.",
-        "ja": "にわとりがとおなじえさをたべても、すんでいるばしょによってたまごのあじがかわります。",
-        "ko": "닭이 같은 먹이를 먹더라도 살고 있는 장소에 따라 계란 맛이 달라집니다.",
-        "vi": "Dù gà ăn cùng một loại thức ăn, vị của trứng vẫn thay đổi tùy thuộc vào nơi chúng sống.",
-        "th": "แม้ว่าไก่จะกินอาหารเหมือนกัน แต่รสชาติของไข่จะเปลี่ยนไปตามสถานที่ที่พวกมันอาศัยอยู่",
-        "id": "Meskipun ayam memakan makanan yang sama, rasa telur berubah tergantung tempat mereka tinggal."
+        "zh-CN": "许多人表示“无法关闭广告”，对此感到非常困扰。",
+        "zh-TW": "許多人表示「無法關閉廣告」，對此感到非常困擾。",
+        "en": "Many people are troubled, saying they cannot close the ads.",
+        "ja": "多くの人が「広告を消すことができない」と言って、困っています。",
+        "ko": "많은 사람들이 \"광고를 닫을 수 없다\"며 불편해하고 있습니다.",
+        "vi": "Nhiều người nói rằng \"không thể tắt quảng cáo\" và cảm thấy rất phiền phức.",
+        "th": "หลายคนบอกว่า \"ไม่สามารถปิดโฆษณาได้\" และกำลังได้รับความเดือดร้อน",
+        "id": "Banyak orang merasa terganggu dan berkata 'tidak bisa menghapus iklan'."
       },
-      "start": 8.041,
-      "end": 15.629
+      "start": 7.174,
+      "end": 13.453
     },
     {
-      "ja": "外で自由に動く鶏の卵は、うまみがとても強いです。",
-      "ruby": "<ruby>外<rt>そと</rt></ruby>で<ruby>自由<rt>じゆう</rt></ruby>に<ruby>動<rt>うご</rt></ruby>く<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>は、うまみがとても<ruby>強<rt>つよ</rt></ruby>いです。",
-      "cn": "在室外自由活动的母鸡产的蛋，鲜味非常浓郁。",
+      "ja": "広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。",
+      "ruby": "<ruby>広告<rt>こうこく</rt></ruby>を<ruby>消<rt>け</rt></ruby>す「×」のボタンがとても<ruby>小<rt>ちい</rt></ruby>さくて、どこにあるかわかりにくいです。",
+      "cn": "关闭广告的“×”按钮非常小，很难看清在哪里。",
       "translations": {
-        "zh-CN": "在室外自由活动的母鸡产的蛋，鲜味非常浓郁。",
-        "zh-TW": "在室外自由活動的母雞產的蛋，鮮味非常濃鬱。",
-        "en": "Eggs from chickens that move around freely outside have a very strong umami flavor.",
-        "ja": "そとでじゆうにうごくにわとりのたまごは、うまみがとてもつよいです。",
-        "ko": "밖에서 자유롭게 움직이는 닭의 계란은 감칠맛(우마미)이 매우 강합니다.",
-        "vi": "Trứng của gà di chuyển tự do bên ngoài có vị umami (vị ngọt thịt) rất đậm đà.",
-        "th": "ไข่จากไก่ที่เคลื่อนไหวได้อย่างอิสระด้านนอกจะมีรสอูมามิที่เข้มข้นมาก",
-        "id": "Telur dari ayam yang bergerak bebas di luar ruangan memiliki rasa umami yang sangat kuat."
+        "zh-CN": "关闭广告的“×”按钮非常小，很难看清在哪里。",
+        "zh-TW": "關閉廣告的「×」按鈕非常小，很難看清在哪裡。",
+        "en": "The 'X' button to close the ad is very small and hard to find.",
+        "ja": "広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。",
+        "ko": "광고를 닫는 '×' 버튼이 너무 작아서 어디에 있는지 찾기 어렵습니다.",
+        "vi": "Nút \"×\" để tắt quảng cáo rất nhỏ nên khó mà biết nó ở đâu.",
+        "th": "ปุ่ม \"×\" สำหรับปิดโฆษณามีขนาดเล็กมาก จนยากที่จะรู้ว่าอยู่ตรงไหน",
+        "id": "Tombol 'X' untuk menghapus iklan sangat kecil sehingga sulit diketahui letaknya."
       },
-      "start": 15.979,
-      "end": 22.479
+      "start": 13.803,
+      "end": 20.935
     },
     {
-      "ja": "小さい部屋の中で育てた鶏の卵とは味が違うことが分かりました。",
-      "ruby": "<ruby>小<rt>ちい</rt></ruby>さい<ruby>部屋<rt>へや</rt></ruby>の<ruby>中<rt>なか</rt></ruby>で<ruby>育<rt>そだ</rt></ruby>てた<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>卵<rt>たまご</rt></ruby>とは<ruby>味<rt>あじ</rt></ruby>が<ruby>違<rt>ちが</rt></ruby>うことが<ruby>分<rt>わ</rt></ruby>かりました。",
-      "cn": "研究发现，这种蛋与在小房间里饲养的母鸡产的蛋味道不同。",
+      "ja": "ボタンを押そうとして、間違えて広告を開いてしまう人もいます。",
+      "ruby": "ボタンを<ruby>押<rt>お</rt></ruby>そうとして、<ruby>間違<rt>まちが</rt></ruby>えて<ruby>広告<rt>こうこく</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いてしまう<ruby>人<rt>ひと</rt></ruby>もいます。",
+      "cn": "甚至有些人想要按关闭按钮，却不小心点开了广告。",
       "translations": {
-        "zh-CN": "研究发现，这种蛋与在小房间里饲养的母鸡产的蛋味道不同。",
-        "zh-TW": "研究發現，這種蛋與在小房間裡飼養的母雞產的蛋味道不同。",
-        "en": "It was found that the taste is different from eggs of chickens raised inside small rooms.",
-        "ja": "ちいさいへやのなかでそだてたにわとのたまごとはあじがちがうことがわかりました。",
-        "ko": "작은 방 안에서 키운 닭의 계란과는 맛이 다르다는 것을 알게 되었습니다.",
-        "vi": "Người ta nhận ra rằng vị của nó khác với trứng của gà được nuôi trong phòng nhỏ.",
-        "th": "ได้พบว่ารสชาติแตกต่างจากไข่ของไก่ที่เลี้ยงในห้องเล็กๆ",
-        "id": "Diketahui bahwa rasanya berbeda dengan telur ayam yang dipelihara di dalam ruangan kecil."
+        "zh-CN": "甚至有些人想要按关闭按钮，却不小心点开了广告。",
+        "zh-TW": "甚至有些人想要按關閉按鈕，卻不小心點開了廣告。",
+        "en": "Some people accidentally open the ad when trying to press the close button.",
+        "ja": "ボタンを押そうとして、間違えて広告を開いてしまう人もいます。",
+        "ko": "버튼을 눌러 닫으려다가 실수로 광고를 열어버리는 사람도 있습니다.",
+        "vi": "Có những người định bấm nút tắt nhưng lại vô tình mở quảng cáo ra.",
+        "th": "พยายามจะกดปุ่มปิด แต่กลับเผลอกดเปิดโฆษณาขึ้นมาก็มี",
+        "id": "Ada juga orang yang mencoba menekan tombol tetapi tidak sengaja malah membuka iklan."
       },
-      "start": 22.829,
-      "end": 30.109
+      "start": 21.285,
+      "end": 27.726
     },
     {
-      "ja": "私たちが卵を買うとき、鶏の育ち方を見るのも楽しいです。",
-      "ruby": "<ruby>私<rt>わたし</rt></ruby>たちが<ruby>卵<rt>たまご</rt></ruby>を<ruby>買<rt>か</rt></ruby>うとき、<ruby>鶏<rt>にわとり</rt></ruby>の<ruby>育<rt>そだ</rt></ruby>ち<ruby>方<rt>かた</rt></ruby>を<ruby>見<rt>み</rt></ruby>るのも<ruby>楽<rt>たの</rt></ruby>しいです。",
-      "cn": "我们买鸡蛋的时候，关注母鸡的饲养方式也是一件有趣的事。",
+      "ja": "スマートフォンを使うときは、画面をよく見て気をつけましょう。",
+      "ruby": "スマートフォンを<ruby>使<rt>つか</rt></ruby>うときは、<ruby>画面<rt>がめん</rt></ruby>をよく<ruby>見<rt>み</rt></ruby>て<ruby>気<rt>き</rt></ruby>をつけましょう。",
+      "cn": "在使用手机时，请仔细看清屏幕，多加注意。",
       "translations": {
-        "zh-CN": "我们买鸡蛋的时候，关注母鸡的饲养方式也是一件有趣的事。",
-        "zh-TW": "我們買雞蛋的時候，關注母雞的飼養方式也是一件有趣的事。",
-        "en": "When we buy eggs, it is also fun to look at how the chickens were raised.",
-        "ja": "わたしたちがたまごをかうとき、にわとのそだちかたをみるのもたのしいです。",
-        "ko": "우리가 계란을 살 때 닭이 어떻게 자랐는지 보는 것도 재미있습니다.",
-        "vi": "Khi chúng ta mua trứng, việc xem cách nuôi gà cũng rất thú vị.",
-        "th": "ตอนที่เราซื้อไข่ การดูวิธีเลี้ยงไก่ก็สนุกดีเหมือนกัน",
-        "id": "Saat kita membeli telur, menyenangkan juga untuk melihat cara ayam tersebut dibesarkan."
+        "zh-CN": "在使用手机时，请仔细看清屏幕，多加注意。",
+        "zh-TW": "在使用手機時，請仔細看清螢幕，多加注意。",
+        "en": "When using your smartphone, look closely at the screen and be careful.",
+        "ja": "スマートフォンを使うときは、画面をよく見て気をつけましょう。",
+        "ko": "스마트폰을 사용할 때는 화면을 잘 보고 주의합시다.",
+        "vi": "Khi sử dụng điện thoại, hãy nhìn kỹ màn hình và cẩn thận nhé.",
+        "th": "เวลาใช้สมาร์ทโฟน ให้มองหน้าจอให้ดีและระมัดระวังกันด้วยนะ",
+        "id": "Saat menggunakan ponsel pintar, perhatikan layar dengan baik dan berhati-hatilah."
       },
-      "start": 30.459,
-      "end": 37.253
+      "start": 28.076,
+      "end": 34.106
     }
   ],
   "vocab": [
     {
-      "word": "卵",
-      "reading": "たまご",
-      "meaning": "鸡蛋",
+      "word": "画面",
+      "reading": "がめん",
+      "meaning": "画面，屏幕",
       "meaning_i18n": {
-        "zh-CN": "鸡蛋",
-        "zh-TW": "雞蛋",
-        "en": "egg",
-        "ja": "たまご",
-        "ko": "계란",
-        "vi": "trứng",
-        "th": "ไข่",
-        "id": "telur"
+        "zh-CN": "画面，屏幕",
+        "zh-TW": "畫面，螢幕",
+        "en": "screen",
+        "ja": "テレビやスマホの表示部分",
+        "ko": "화면",
+        "vi": "màn hình",
+        "th": "หน้าจอ",
+        "id": "layar"
       },
       "level": "N5"
     },
     {
-      "word": "味",
-      "reading": "あじ",
-      "meaning": "味道",
+      "word": "広告",
+      "reading": "こうこく",
+      "meaning": "广告",
       "meaning_i18n": {
-        "zh-CN": "味道",
-        "zh-TW": "味道",
-        "en": "taste / flavor",
-        "ja": "あじ",
-        "ko": "맛",
-        "vi": "vị",
-        "th": "รสชาติ",
-        "id": "rasa"
+        "zh-CN": "广告",
+        "zh-TW": "廣告",
+        "en": "advertisement",
+        "ja": "商品やサービスを知らせる案内",
+        "ko": "광고",
+        "vi": "quảng cáo",
+        "th": "โฆษณา",
+        "id": "iklan"
       },
       "level": "N5"
     },
     {
-      "word": "場所",
-      "reading": "ばしょ",
-      "meaning": "场所、地方",
+      "word": "消す",
+      "reading": "けす",
+      "meaning": "关闭，消除",
       "meaning_i18n": {
-        "zh-CN": "场所、地方",
-        "zh-TW": "場所、地方",
-        "en": "place / location",
-        "ja": "ばしょ",
-        "ko": "장소",
-        "vi": "nơi / địa điểm",
-        "th": "สถานที่",
-        "id": "tempat"
+        "zh-CN": "关闭，消除",
+        "zh-TW": "關閉，消除",
+        "en": "to erase / to close",
+        "ja": "見えないようにする、なくす",
+        "ko": "지우다, 끄다",
+        "vi": "tắt, xóa",
+        "th": "ลบ, ปิด",
+        "id": "menghapus, mematikan"
       },
       "level": "N5"
     },
     {
-      "word": "自由",
-      "reading": "じゆう",
-      "meaning": "自由",
+      "word": "困る",
+      "reading": "こまる",
+      "meaning": "困扰，发愁",
       "meaning_i18n": {
-        "zh-CN": "自由",
-        "zh-TW": "自由",
-        "en": "free / freedom",
-        "ja": "じゆう",
-        "ko": "자유",
-        "vi": "tự do",
-        "th": "อิสระ",
-        "id": "bebas"
+        "zh-CN": "困扰，发愁",
+        "zh-TW": "困擾，發愁",
+        "en": "to be troubled / in trouble",
+        "ja": "どうしたらいいかわからなくて悩む",
+        "ko": "곤란하다, 난처하다",
+        "vi": "gặp khó khăn, phiền phức",
+        "th": "เดือดร้อน, ลำบากใจ",
+        "id": "kesulitan, bingung"
       },
       "level": "N5"
     },
     {
-      "word": "部屋",
-      "reading": "へや",
-      "meaning": "房间",
+      "word": "小さい",
+      "reading": "ちいさい",
+      "meaning": "小的",
       "meaning_i18n": {
-        "zh-CN": "房间",
-        "zh-TW": "房間",
-        "en": "room",
-        "ja": "へや",
-        "ko": "방",
-        "vi": "căn phòng",
-        "th": "ห้อง",
-        "id": "kamar / ruangan"
+        "zh-CN": "小的",
+        "zh-TW": "小的",
+        "en": "small",
+        "ja": "大きさが少ない",
+        "ko": "작다",
+        "vi": "nhỏ",
+        "th": "เล็ก",
+        "id": "kecil"
       },
       "level": "N5"
     },
     {
-      "word": "買う",
-      "reading": "かう",
-      "meaning": "购买",
+      "word": "間違える",
+      "reading": "まちがえる",
+      "meaning": "弄错，搞错",
       "meaning_i18n": {
-        "zh-CN": "购买",
-        "zh-TW": "購買",
-        "en": "to buy",
-        "ja": "かう",
-        "ko": "사다",
-        "vi": "mua",
-        "th": "ซื้อ",
-        "id": "membeli"
+        "zh-CN": "弄错，搞错",
+        "zh-TW": "弄錯，搞錯",
+        "en": "to make a mistake",
+        "ja": "正しいこととちがうことをする",
+        "ko": "틀리다, 실수하다",
+        "vi": "nhầm lẫn, làm sai",
+        "th": "ทำผิด, เข้าใจผิด",
+        "id": "salah, keliru"
       },
       "level": "N5"
     },
     {
-      "word": "強い",
-      "reading": "つよい",
-      "meaning": "强、浓",
+      "word": "使う",
+      "reading": "つかう",
+      "meaning": "使用",
       "meaning_i18n": {
-        "zh-CN": "强、浓",
-        "zh-TW": "強、濃",
-        "en": "strong",
-        "ja": "つよい",
-        "ko": "강하다",
-        "vi": "mạnh / đậm",
-        "th": "เข้มข้น / แข็งแรง",
-        "id": "kuat"
+        "zh-CN": "使用",
+        "zh-TW": "使用",
+        "en": "to use",
+        "ja": "物を利用する",
+        "ko": "사용하다, 쓰다",
+        "vi": "sử dụng",
+        "th": "ใช้",
+        "id": "menggunakan"
       },
       "level": "N5"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜ても",
-      "meaning": "即使……也……",
+      "pattern": "〜ができる / 〜ことができる",
+      "meaning": "能…… / 会…… / 可以……",
       "meaning_i18n": {
-        "zh-CN": "即使……也……",
-        "zh-TW": "即使……也……",
-        "en": "even if / even though",
-        "ja": "〜であっても",
-        "ko": "~해도 / ~하더라도",
-        "vi": "cho dù... cũng...",
-        "th": "แม้ว่า... ก็...",
-        "id": "meskipun..."
+        "zh-CN": "能…… / 会…… / 可以……",
+        "zh-TW": "能…… / 會…… / 可以……",
+        "en": "can do / be able to do...",
+        "ja": "〜する能力や可能性がある",
+        "ko": "~할 수 있다",
+        "vi": "có thể...",
+        "th": "สามารถ...ได้",
+        "id": "bisa / dapat..."
       },
-      "example": "同じえさを食べても、味が変わります。"
+      "example": "広告を消すことができません。(无法关闭广告。)"
     },
     {
       "pattern": "〜とき",
@@ -247,44 +247,46 @@
       "meaning_i18n": {
         "zh-CN": "……的时候",
         "zh-TW": "……的時候",
-        "en": "when / at the time of",
-        "ja": "〜するとき / 〜のとき",
+        "en": "when...",
+        "ja": "〜の場面・時間で",
         "ko": "~할 때",
         "vi": "khi...",
-        "th": "ตอนที่...",
-        "id": "saat... / ketika..."
+        "th": "เมื่อ / ตอนที่...",
+        "id": "saat / ketika..."
       },
-      "example": "卵を買うとき、どこで育ったか見ます。"
+      "example": "ニュースを見るとき、広告が出ます。(看新闻的时候，会出现广告。)"
     }
   ],
   "quiz": [
     {
-      "question": "外で自由に動く鶏の卵にはどんな特徴がありますか。",
+      "question": "記事の内容と合っているものはどれですか。",
       "options": [
-        "うまみが強い",
-        "部屋の中の卵と同じ味",
-        "えさの味が違う",
-        "値段がとても安い"
+        "広告を消すボタンが小さくて、分かりにくいです。",
+        "スマートフォンでニュースを見るとき、広告は出ません。",
+        "広告のボタンが大きくて、簡単に押すことができます。",
+        "広告のことで困っている人はだれもいません。"
       ],
       "answer_index": 0,
-      "explanation": "文章第3句明确提到「外で自由に動く鶏の卵は、うまみがとても強いです」（在室外自由活动的母鸡产的蛋，鲜味非常浓郁）。因此选项0是正确答案。",
+      "explanation": "文章中提到关闭广告的“×”按钮非常小且难以分辨，因此选项1正确。选项2与“画面会出现广告”矛盾；选项3与“按钮小且难按”矛盾；选项4与“许多人很困扰”矛盾。",
       "explanation_i18n": {
-        "zh-CN": "文章第3句明确提到“在室外自由活动的母鸡产的蛋，鲜味非常浓郁”。因此选项0是正确答案。",
-        "zh-TW": "文章第3句明確提到「在室外自由活動的母雞產的蛋，鮮味非常濃鬱」。因此選項0是正確答案。",
-        "en": "Sentence 3 explicitly states that eggs from chickens moving freely outside have a very strong umami flavor. Thus, Option 0 is correct.",
-        "ja": "文章の3文目に「外で自由に動く鶏の卵は、うまみがとても強いです」と書かれています。そのため0が正しいです。",
-        "ko": "본문 세 번째 문장에 '밖에서 자유롭게 움직이는 닭의 계란은 감칠맛이 매우 강하다'라고 명시되어 있으므로 0번이 정답입니다.",
-        "vi": "Câu 3 trong bài nêu rõ rằng trứng gà di chuyển tự do bên ngoài có vị umami rất đậm đà. Do đó lựa chọn 0 là đáp án đúng.",
-        "th": "ประโยคที่ 3 ระบุชัดเจนว่าไข่จากไก่ที่เคลื่อนไหวได้อย่างอิสระด้านนอกจะมีรสอูมามิที่เข้มข้นมาก ดังนั้นตัวเลือก 0 จึงเป็นคำตอบที่ถูกต้อง",
-        "id": "Kalimat ke-3 secara jelas menyatakan bahwa telur ayam yang bergerak bebas di luar memiliki rasa umami yang sangat kuat. Maka dari itu pilihan 0 adalah jawaban yang benar."
+        "zh-CN": "文章中提到关闭广告的“×”按钮非常小且难以分辨，因此选项1正确。选项2与“画面会出现广告”矛盾；选项3与“按钮小且难按”矛盾；选项4与“许多人很困扰”矛盾。",
+        "zh-TW": "文章中提到關閉廣告的「×」按鈕非常小且難以分辨，因此選項1正確。選項2與「畫面會出現廣告」矛盾；選項3與「按鈕小且難按」矛盾；選項4與「許多人很困擾」矛盾。",
+        "en": "Option 1 is correct because the article states that the 'X' button to close ads is small and hard to find. Option 2 contradicts 'ads appear', Option 3 contradicts 'buttons are small', and Option 4 contradicts 'many people are troubled'.",
+        "ja": "文章に「広告を消す『×』のボタンがとても小さくて、どこにあるかわかりにくいです」とあるので、選択肢1が正しいです。",
+        "ko": "본문에 광고를 닫는 '×' 버튼이 작아서 찾기 어렵다고 했으므로 1번이 정답입니다.",
+        "vi": "Bài viết có đề cập nút '×' để tắt quảng cáo rất nhỏ và khó thấy nên đáp án 1 là đúng.",
+        "th": "ในบทความระบุว่าปุ่ม '×' สำหรับปิดโฆษณามีขนาดเล็กและสังเกตได้ยาก ดังนั้นข้อ 1 จึงถูกต้อง",
+        "id": "Opsi 1 benar karena artikel menyebutkan bahwa tombol 'X' untuk menutup iklan sangat kecil dan sulit ditemukan."
       }
     }
   ],
   "date": "2026-12-14",
-  "jp_text": "大学のグループが、鶏の卵の味について新しい発表をしました。鶏が同じえさを食べても、生活する場所によって卵の味が変わります。外で自由に動く鶏の卵は、うまみがとても強いです。小さい部屋の中で育てた鶏の卵とは味が違うことが分かりました。私たちが卵を買うとき、鶏の育ち方を見るのも楽しいです。",
-  "cn_text": "大学的研究小组就鸡蛋的口味做出了新的发布。即使母鸡吃相同的饲料，根据生活场所的不同，鸡蛋的味道也会发生变化。在室外自由活动的母鸡产的蛋，鲜味非常浓郁。研究发现，这种蛋与在小房间里饲养的母鸡产的蛋味道不同。我们买鸡蛋的时候，关注母鸡的饲养方式也是一件有趣的事。",
+  "jp_text": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。多くの人が「広告を消すことができない」と言って、困っています。広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。ボタンを押そうとして、間違えて広告を開いてしまう人もいます。スマートフォンを使うときは、画面をよく見て気をつけましょう。",
+  "cn_text": "最近，在手机上看新闻时，屏幕上经常会出现广告。许多人表示“无法关闭广告”，对此感到非常困扰。关闭广告的“×”按钮非常小，很难看清在哪里。甚至有些人想要按关闭按钮，却不小心点开了广告。在使用手机时，请仔细看清屏幕，多加注意。",
+  "source_title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
   "bili_safe": true,
-  "youtube_id": "zHvyCVQjuZE",
-  "bvid": "BV1bSCUzLEX2",
+  "youtube_id": "lkNPBooFc14",
+  "bvid": null,
   "audio_path": "audio/2026-12-14.mp3"
 }
