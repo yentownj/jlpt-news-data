@@ -1,292 +1,309 @@
 {
-  "title": "手机无法关闭的广告引发困扰：按钮太小不易识别",
-  "title_ja": "スマートフォンで消せない広告に困る人が増えています",
+  "title": "防止黑熊伤人 日本明确“政府猎人”的新人才要求",
+  "title_ja": "クマ被害対策で「ガバメントハンター」の人材像を発表",
   "title_i18n": {
-    "zh-CN": "手机无法关闭的广告引发困扰：按钮太小不易识别",
-    "zh-TW": "手機無法關閉的廣告引發困擾：按鈕太小不易識別",
-    "en": "Growing Complaints Over Unclosable Mobile Ads with Tiny Buttons",
-    "ja": "スマートフォンで消せない広告に困る人が増えています",
-    "ko": "스마트폰에서 닫을 수 없는 광고로 불편을 겪는 사람들 증가",
-    "vi": "Nhiều người gặp rắc rối với quảng cáo không thể tắt trên điện thoại",
-    "th": "โฆษณาบนสมาร์ทโฟนที่กดปิดไม่ได้ สร้างความเดือดร้อนมากขึ้น",
-    "id": "Banyak Orang Kesulitan dengan Iklan yang Tidak Bisa Dihapus di Ponsel Pintar"
+    "zh-CN": "防止黑熊伤人 日本明确“政府猎人”的新人才要求",
+    "zh-TW": "防止黑熊傷人 日本明確「政府獵人」的新人才要求",
+    "en": "Japan Outlines Role for 'Government Hunters' to Tackle Bear Incidents",
+    "ja": "クマ被害対策で「ガバメントハンター」の人材像を発表",
+    "ko": "곰 피해 대책, '정부 헌터'의 인재상 발표",
+    "vi": "Nhật Bản đưa ra yêu cầu đối với 'Thợ săn chính phủ' nhằm phòng防 hại do gấu",
+    "th": "ญี่ปุ่นกำหนดบทบาท 'นักล่าของรัฐ' เพื่อรับมือปัญหาหมีทำร้ายคน",
+    "id": "Jepang Menetapkan Peran 'Pemburu Pemerintah' untuk Mengatasi Masalah Beruang"
   },
-  "level": "N5",
+  "level": "N4",
   "category": "科技生活",
-  "summary": "在手机上看新闻时，很多广告的关闭按钮太小难以找到，导致误触或无法关闭广告的人日益增多。",
+  "summary": "为了应对黑熊出没和伤人事件，日本环境省明确了“政府猎人”不仅要能捕获黑熊，还要具备预防和防护措施的能力。",
   "summary_i18n": {
-    "zh-CN": "在手机上看新闻时，很多广告的关闭按钮太小难以找到，导致误触或无法关闭广告的人日益增多。",
-    "zh-TW": "在手機上看新聞時，很多廣告的關閉按鈕太小難以找到，導致誤觸或無法關閉廣告的人日益增多。",
-    "en": "When reading news on smartphones, many ads have tiny close buttons that are hard to find, leading to an increasing number of troubled users.",
-    "ja": "スマートフォンでニュースを見るとき、広告の「×」ボタンが小さくて消せないという相談が増えています。",
-    "ko": "스마트폰으로 뉴스를 볼 때, 광고의 닫기 버튼이 너무 작아 닫지 못해 불편해하는 상담이 늘고 있습니다.",
-    "vi": "Khi xem tin tức trên điện thoại, nút tắt quảng cáo quá nhỏ khiến nhiều người không thể tắt và gặp rắc rối.",
-    "th": "เมื่อดูข่าวบนสมาร์ทโฟน ปุ่มปิดโฆษณามีขนาดเล็กมากจนกดปิดไม่ได้ ทำให้มีผู้ได้รับความเดือดร้อนเพิ่มขึ้น",
-    "id": "Saat membaca berita di ponsel pintar, tombol tutup iklan sangat kecil sehingga sulit dihapus, menyebabkan banyak orang merasa terganggu."
+    "zh-CN": "为了应对黑熊出没和伤人事件，日本环境省明确了“政府猎人”不仅要能捕获黑熊，还要具备预防和防护措施的能力。",
+    "zh-TW": "為了應對黑熊出沒和傷人事件，日本環境省明確了「政府獵人」不僅要能捕獲黑熊，還要具備預防和防護措施的能力。",
+    "en": "To address bear encounters and injuries, Japan's Ministry of the Environment has clarified that 'Government Hunters' should not only capture bears but also implement preventive measures.",
+    "ja": "クマの被害を減らすため、環境省は「ガバメントハンター」に捕獲だけでなく予防対策も求める新しい方針を示しました。",
+    "ko": "곰 피해를 줄이기 위해 일본 환경성은 '정부 헌터'가 곰 포획뿐만 아니라 예방 대책도 담당할 수 있어야 한다는 기준을 발표했습니다.",
+    "vi": "Để giảm thiệt hại do gấu gây ra, Bộ Môi trường Nhật Bản đã làm rõ rằng 'thợ săn chính phủ' không chỉ bắt gấu mà còn phải thực hiện các biện pháp phòng ngừa.",
+    "th": "เพื่อลดปัญหาหมีทำร้ายคน กระทรวงสิ่งแวดล้อมญี่ปุ่นได้ระบุว่า 'นักล่าของรัฐ' ควรมีความสามารถทั้งการจับหมีและการป้องกันไม่ให้หมีเข้าเขตชุมชน",
+    "id": "Untuk mengurangi masalah beruang, Kementerian Lingkungan Hidup Jepang menyatakan bahwa 'pemburu pemerintah' tidak hanya bertugas menangkap beruang tetapi juga melakukan tindakan pencegahan."
   },
   "sentences": [
     {
-      "ja": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。",
-      "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、スマートフォンでニュースを<ruby>見<rt>み</rt></ruby>るとき、<ruby>画面<rt>がめん</rt></ruby>に<ruby>広告<rt>こうこく</rt></ruby>が<ruby>出<rt>で</rt></ruby>ます。",
-      "cn": "最近，在手机上看新闻时，屏幕上经常会出现广告。",
+      "ja": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。",
+      "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>でクマが<ruby>出<rt>で</rt></ruby>て、<ruby>人<rt>ひと</rt></ruby>がけがをする<ruby>事故<rt>じこ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
+      "cn": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。",
       "translations": {
-        "zh-CN": "最近，在手机上看新闻时，屏幕上经常会出现广告。",
-        "zh-TW": "最近，在手機上看新聞時，螢幕上經常會出現廣告。",
-        "en": "Recently, when reading news on smartphones, ads appear on the screen.",
-        "ja": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。",
-        "ko": "요즘 스마트폰으로 뉴스를 볼 때 화면에 광고가 나옵니다.",
-        "vi": "Gần đây, khi xem tin tức trên điện thoại thông minh, quảng cáo thường xuất hiện trên màn hình.",
-        "th": "หมู่นี้ เวลาดูข่าวบนสมาร์ทโฟน จะมีโฆษณาขึ้นมาบนหน้าจอ",
-        "id": "Akhir-akhir ini, saat membaca berita di ponsel pintar, iklan muncul di layar."
+        "zh-CN": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。",
+        "zh-TW": "最近，在日本的許多地方都出現了黑熊，導致有人受傷的事故正在增加。",
+        "en": "Recently, bears have appeared in many places in Japan, and accidents causing injuries are increasing.",
+        "ja": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。",
+        "ko": "최근 일본 여러 지역에서 곰이 나타나 사람이 다치는 사고가 늘고 있습니다.",
+        "vi": "Gần đây, gấu đã xuất hiện ở nhiều nơi tại Nhật Bản, và số vụ tai nạn làm người bị thương đang gia tăng.",
+        "th": "ช่วงนี้มีหมีปรากฏตัวในหลายพื้นที่ของญี่ปุ่น และอุบัติเหตุที่ทำให้คนได้รับบาดเจ็บกำลังเพิ่มขึ้น",
+        "id": "Baru-baru ini, beruang muncul di berbagai tempat di Jepang, dan kecelakaan yang menyebabkan orang terluka semakin meningkat."
       },
       "start": 0.05,
-      "end": 6.824
+      "end": 7.472
     },
     {
-      "ja": "多くの人が「広告を消すことができない」と言って、困っています。",
-      "ruby": "<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>が「<ruby>広告<rt>こうこく</rt></ruby>を<ruby>消<rt>け</rt></ruby>すことができない」と<ruby>言<rt>い</rt></ruby>って、<ruby>困<rt>こま</rt></ruby>っています。",
-      "cn": "许多人表示“无法关闭广告”，对此感到非常困扰。",
+      "ja": "そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。",
+      "ruby": "そこで、<ruby>町<rt>まち</rt></ruby>や<ruby>市<rt>し</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く「ガバメントハンター」という<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>専門家<rt>せんもんか</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>になっています。",
+      "cn": "因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。",
       "translations": {
-        "zh-CN": "许多人表示“无法关闭广告”，对此感到非常困扰。",
-        "zh-TW": "許多人表示「無法關閉廣告」，對此感到非常困擾。",
-        "en": "Many people are troubled, saying they cannot close the ads.",
-        "ja": "多くの人が「広告を消すことができない」と言って、困っています。",
-        "ko": "많은 사람들이 \"광고를 닫을 수 없다\"며 불편해하고 있습니다.",
-        "vi": "Nhiều người nói rằng \"không thể tắt quảng cáo\" và cảm thấy rất phiền phức.",
-        "th": "หลายคนบอกว่า \"ไม่สามารถปิดโฆษณาได้\" และกำลังได้รับความเดือดร้อน",
-        "id": "Banyak orang merasa terganggu dan berkata 'tidak bisa menghapus iklan'."
+        "zh-CN": "因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。",
+        "zh-TW": "因此，在城鎮和城市裡工作的名為「政府獵人」的特殊專家變得十分必要。",
+        "en": "Therefore, special experts called 'Government Hunters' working for towns and cities have become necessary.",
+        "ja": "そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。",
+        "ko": "그래서 마을이나 시에서 일하는 '정부 헌터'라는 특별한 전문가가 필요해지고 있습니다.",
+        "vi": "Do đó, các chuyên gia đặc biệt được gọi là 'thợ săn chính phủ' làm việc tại các thị trấn và thành phố đang trở nên cần thiết.",
+        "th": "ดังนั้น ผู้เชี่ยวชาญพิเศษที่เรียกว่า 'นักล่าของรัฐ' ซึ่งทำงานให้เมืองและเทศบาลจึงมีความจำเป็นมากขึ้น",
+        "id": "Oleh karena itu, ahli khusus yang disebut 'pemburu pemerintah' yang bekerja untuk kota dan daerah menjadi sangat dibutuhkan."
       },
-      "start": 7.174,
-      "end": 13.453
+      "start": 7.822,
+      "end": 15.753
     },
     {
-      "ja": "広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。",
-      "ruby": "<ruby>広告<rt>こうこく</rt></ruby>を<ruby>消<rt>け</rt></ruby>す「×」のボタンがとても<ruby>小<rt>ちい</rt></ruby>さくて、どこにあるかわかりにくいです。",
-      "cn": "关闭广告的“×”按钮非常小，很难看清在哪里。",
+      "ja": "環境省は、この仕事をする人について新しい考え方を発表しました。",
+      "ruby": "<ruby>環境省<rt>かんきょうしょう</rt></ruby>は、この<ruby>仕事<rt>しごと</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しい<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
+      "cn": "环境省针对从事这项工作的人提出了新的指示与要求。",
       "translations": {
-        "zh-CN": "关闭广告的“×”按钮非常小，很难看清在哪里。",
-        "zh-TW": "關閉廣告的「×」按鈕非常小，很難看清在哪裡。",
-        "en": "The 'X' button to close the ad is very small and hard to find.",
-        "ja": "広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。",
-        "ko": "광고를 닫는 '×' 버튼이 너무 작아서 어디에 있는지 찾기 어렵습니다.",
-        "vi": "Nút \"×\" để tắt quảng cáo rất nhỏ nên khó mà biết nó ở đâu.",
-        "th": "ปุ่ม \"×\" สำหรับปิดโฆษณามีขนาดเล็กมาก จนยากที่จะรู้ว่าอยู่ตรงไหน",
-        "id": "Tombol 'X' untuk menghapus iklan sangat kecil sehingga sulit diketahui letaknya."
+        "zh-CN": "环境省针对从事这项工作的人提出了新的指示与要求。",
+        "zh-TW": "環境省針對從事這項工作的人提出了新的指示與要求。",
+        "en": "The Ministry of the Environment has announced a new guideline regarding people who do this work.",
+        "ja": "環境省は、この仕事をする人について新しい考え方を発表しました。",
+        "ko": "환경성은 이 일을 하는 사람에 대해 새로운 기준과 방향성을 발표했습니다.",
+        "vi": "Bộ Môi trường đã công bố quan điểm mới về những người làm công việc này.",
+        "th": "กระทรวงสิ่งแวดล้อมได้ประกาศแนวคิดใหม่เกี่ยวกับผู้ที่จะมาทำหน้าที่นี้",
+        "id": "Kementerian Lingkungan Hidup telah mengumumkan pandangan baru mengenai orang yang melakukan pekerjaan ini."
       },
-      "start": 13.803,
-      "end": 20.935
+      "start": 16.103,
+      "end": 23.394
     },
     {
-      "ja": "ボタンを押そうとして、間違えて広告を開いてしまう人もいます。",
-      "ruby": "ボタンを<ruby>押<rt>お</rt></ruby>そうとして、<ruby>間違<rt>まちが</rt></ruby>えて<ruby>広告<rt>こうこく</rt></ruby>を<ruby>開<rt>ひら</rt></ruby>いてしまう<ruby>人<rt>ひと</rt></ruby>もいます。",
-      "cn": "甚至有些人想要按关闭按钮，却不小心点开了广告。",
+      "ja": "ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。",
+      "ruby": "ガバメントハンターは、クマを<ruby>捕<rt>つか</rt></ruby>まえることだけでなく、クマが<ruby>町<rt>まち</rt></ruby>に<ruby>来<rt>こ</rt></ruby>ないようにする<ruby>対策<rt>たいさく</rt></ruby>も<ruby>大切<rt>たいせつ</rt></ruby>です。",
+      "cn": "政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。",
       "translations": {
-        "zh-CN": "甚至有些人想要按关闭按钮，却不小心点开了广告。",
-        "zh-TW": "甚至有些人想要按關閉按鈕，卻不小心點開了廣告。",
-        "en": "Some people accidentally open the ad when trying to press the close button.",
-        "ja": "ボタンを押そうとして、間違えて広告を開いてしまう人もいます。",
-        "ko": "버튼을 눌러 닫으려다가 실수로 광고를 열어버리는 사람도 있습니다.",
-        "vi": "Có những người định bấm nút tắt nhưng lại vô tình mở quảng cáo ra.",
-        "th": "พยายามจะกดปุ่มปิด แต่กลับเผลอกดเปิดโฆษณาขึ้นมาก็มี",
-        "id": "Ada juga orang yang mencoba menekan tombol tetapi tidak sengaja malah membuka iklan."
+        "zh-CN": "政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。",
+        "zh-TW": "政府獵人不僅要捕獲黑熊，防止黑熊進入城鎮的防護對策也非常重要。",
+        "en": "For government hunters, not only capturing bears but also taking measures to prevent bears from coming into towns is important.",
+        "ja": "ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。",
+        "ko": "정부 헌터는 곰을 잡는 것뿐만 아니라, 곰이 마을에 오지 않도록 하는 대책도 중요합니다.",
+        "vi": "Đối với thợ săn chính phủ, không chỉ việc bắt gấu mà việc thực hiện biện pháp ngăn gấu đến thị trấn cũng rất quan trọng.",
+        "th": "สำหรับนักล่าของรัฐ ไม่เพียงแต่การจับหมีเท่านั้น แต่มาตรการป้องกันไม่ให้หมีเข้ามาในเมืองก็มีความสำคัญเช่นกัน",
+        "id": "Bagi pemburu pemerintah, tidak hanya menangkap beruang, tetapi tindakan pencegahan agar beruang tidak datang ke kota juga sangat penting."
       },
-      "start": 21.285,
-      "end": 27.726
+      "start": 23.744,
+      "end": 32.619
     },
     {
-      "ja": "スマートフォンを使うときは、画面をよく見て気をつけましょう。",
-      "ruby": "スマートフォンを<ruby>使<rt>つか</rt></ruby>うときは、<ruby>画面<rt>がめん</rt></ruby>をよく<ruby>見<rt>み</rt></ruby>て<ruby>気<rt>き</rt></ruby>をつけましょう。",
-      "cn": "在使用手机时，请仔细看清屏幕，多加注意。",
+      "ja": "これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。",
+      "ruby": "これからは、クマの<ruby>行動<rt>こうどう</rt></ruby>をよく<ruby>調<rt>しら</rt></ruby>べて、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>生活<rt>せいかつ</rt></ruby>できるように<ruby>守<rt>まも</rt></ruby>ることが<ruby>期待<rt>きたい</rt></ruby>されています。",
+      "cn": "今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。",
       "translations": {
-        "zh-CN": "在使用手机时，请仔细看清屏幕，多加注意。",
-        "zh-TW": "在使用手機時，請仔細看清螢幕，多加注意。",
-        "en": "When using your smartphone, look closely at the screen and be careful.",
-        "ja": "スマートフォンを使うときは、画面をよく見て気をつけましょう。",
-        "ko": "스마트폰을 사용할 때는 화면을 잘 보고 주의합시다.",
-        "vi": "Khi sử dụng điện thoại, hãy nhìn kỹ màn hình và cẩn thận nhé.",
-        "th": "เวลาใช้สมาร์ทโฟน ให้มองหน้าจอให้ดีและระมัดระวังกันด้วยนะ",
-        "id": "Saat menggunakan ponsel pintar, perhatikan layar dengan baik dan berhati-hatilah."
+        "zh-CN": "今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。",
+        "zh-TW": "今後人們期待他們能夠仔細研究黑熊的行為，保護大家實現安全生活。",
+        "en": "From now on, they are expected to carefully study bear behavior and protect residents so that everyone can live safely.",
+        "ja": "これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。",
+        "ko": "앞으로는 곰의 행동을 잘 조사하여 안전하게 생활할 수 있도록 지키는 것이 기대되고 있습니다.",
+        "vi": "Từ nay trở đi, họ được kỳ vọng sẽ nghiên cứu kỹ hành vi của gấu và bảo vệ cư dân để mọi người có thể sống safe.",
+        "th": "จากนี้ไป คาดหวังว่าพวกเขาจะศึกษาพฤติกรรมของหมีอย่างละเอียด และช่วยปกป้องเพื่อให้ผู้คนดำเนินชีวิตได้อย่างปลอดภัย",
+        "id": "Ke depannya, mereka diharapkan dapat mempelajari perilaku beruang dengan baik dan melindungi warga agar dapat hidup dengan aman."
       },
-      "start": 28.076,
-      "end": 34.106
+      "start": 32.969,
+      "end": 41.692
+    },
+    {
+      "ja": "各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
+      "ruby": "<ruby>各自治体<rt>かくじちたい</rt></ruby>は、このような<ruby>専門家<rt>せんもんか</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やして、<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>町<rt>まち</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ろうとしています。",
+      "cn": "各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
+      "translations": {
+        "zh-CN": "各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
+        "zh-TW": "各個地方政府正在試圖增加這類專家，努力建設安全的城鎮。",
+        "en": "Local governments are trying to increase such experts to create safe towns.",
+        "ja": "各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
+        "ko": "각 지자체는 이러한 전문가를 늘려서 안전한 마을을 만들려고 하고 있습니다.",
+        "vi": "Các chính quyền địa phương đang cố gắng tăng cường các chuyên gia như vậy để xây dựng thị trấn an toàn.",
+        "th": "องค์กรปกครองส่วนท้องถิ่นต่างๆ กำลังพยายามเพิ่มผู้เชี่ยวชาญเหล่านี้เพื่อสร้างเมืองที่ปลอดภัย",
+        "id": "Pemerintah daerah setempat berusaha meningkatkan jumlah ahli seperti ini untuk menciptakan kota yang aman."
+      },
+      "start": 42.042,
+      "end": 49.528
     }
   ],
   "vocab": [
     {
-      "word": "画面",
-      "reading": "がめん",
-      "meaning": "画面，屏幕",
+      "word": "事故",
+      "reading": "じこ",
+      "meaning": "事故，意外",
       "meaning_i18n": {
-        "zh-CN": "画面，屏幕",
-        "zh-TW": "畫面，螢幕",
-        "en": "screen",
-        "ja": "テレビやスマホの表示部分",
-        "ko": "화면",
-        "vi": "màn hình",
-        "th": "หน้าจอ",
-        "id": "layar"
+        "zh-CN": "事故，意外",
+        "zh-TW": "事故，意外",
+        "en": "accident",
+        "ja": "事故、思いがけない出来事",
+        "ko": "사고",
+        "vi": "tai nạn",
+        "th": "อุบัติเหตุ",
+        "id": "kecelakaan"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "広告",
-      "reading": "こうこく",
-      "meaning": "广告",
+      "word": "専門家",
+      "reading": "せんもんか",
+      "meaning": "专家",
       "meaning_i18n": {
-        "zh-CN": "广告",
-        "zh-TW": "廣告",
-        "en": "advertisement",
-        "ja": "商品やサービスを知らせる案内",
-        "ko": "광고",
-        "vi": "quảng cáo",
-        "th": "โฆษณา",
-        "id": "iklan"
+        "zh-CN": "专家",
+        "zh-TW": "專家",
+        "en": "expert, specialist",
+        "ja": "専門の知識や技術を持つ人",
+        "ko": "전문가",
+        "vi": "chuyên gia",
+        "th": "ผู้เชี่ยวชาญ",
+        "id": "pakar, ahli"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "消す",
-      "reading": "けす",
-      "meaning": "关闭，消除",
+      "word": "発表",
+      "reading": "はっぴょう",
+      "meaning": "发表，公布",
       "meaning_i18n": {
-        "zh-CN": "关闭，消除",
-        "zh-TW": "關閉，消除",
-        "en": "to erase / to close",
-        "ja": "見えないようにする、なくす",
-        "ko": "지우다, 끄다",
-        "vi": "tắt, xóa",
-        "th": "ลบ, ปิด",
-        "id": "menghapus, mematikan"
+        "zh-CN": "发表，公布",
+        "zh-TW": "發表，公布",
+        "en": "announcement, presentation",
+        "ja": "公に知らせること",
+        "ko": "발표",
+        "vi": "thông báo, công bố",
+        "th": "การประกาศ, การแถลง",
+        "id": "pengumuman, publikasi"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "困る",
-      "reading": "こまる",
-      "meaning": "困扰，发愁",
+      "word": "捕まえる",
+      "reading": "つかまえる",
+      "meaning": "抓住，捕获",
       "meaning_i18n": {
-        "zh-CN": "困扰，发愁",
-        "zh-TW": "困擾，發愁",
-        "en": "to be troubled / in trouble",
-        "ja": "どうしたらいいかわからなくて悩む",
-        "ko": "곤란하다, 난처하다",
-        "vi": "gặp khó khăn, phiền phức",
-        "th": "เดือดร้อน, ลำบากใจ",
-        "id": "kesulitan, bingung"
+        "zh-CN": "抓住，捕获",
+        "zh-TW": "抓住，捕獲",
+        "en": "to catch, to arrest",
+        "ja": "逃げないように押さえる、捕獲する",
+        "ko": "잡다, 포획하다",
+        "vi": "bắt, tóm",
+        "th": "จับ",
+        "id": "menangkap"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "小さい",
-      "reading": "ちいさい",
-      "meaning": "小的",
+      "word": "対策",
+      "reading": "たいさく",
+      "meaning": "对策，对付方法",
       "meaning_i18n": {
-        "zh-CN": "小的",
-        "zh-TW": "小的",
-        "en": "small",
-        "ja": "大きさが少ない",
-        "ko": "작다",
-        "vi": "nhỏ",
-        "th": "เล็ก",
-        "id": "kecil"
+        "zh-CN": "对策，对付方法",
+        "zh-TW": "對策，對付方法",
+        "en": "countermeasure, remedy",
+        "ja": "問題に対処する方法",
+        "ko": "대책",
+        "vi": "biện pháp, đối sách",
+        "th": "มาตรการ",
+        "id": "tindakan pencegahan, langkah"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "間違える",
-      "reading": "まちがえる",
-      "meaning": "弄错，搞错",
+      "word": "行動",
+      "reading": "こうどう",
+      "meaning": "行动，举止",
       "meaning_i18n": {
-        "zh-CN": "弄错，搞错",
-        "zh-TW": "弄錯，搞錯",
-        "en": "to make a mistake",
-        "ja": "正しいこととちがうことをする",
-        "ko": "틀리다, 실수하다",
-        "vi": "nhầm lẫn, làm sai",
-        "th": "ทำผิด, เข้าใจผิด",
-        "id": "salah, keliru"
+        "zh-CN": "行动，举止",
+        "zh-TW": "行動，舉止",
+        "en": "action, behavior",
+        "ja": "動くこと、行い",
+        "ko": "행동",
+        "vi": "hành động",
+        "th": "พฤติกรรม, การกระทำ",
+        "id": "tindakan, perilaku"
       },
-      "level": "N5"
+      "level": "N4"
     },
     {
-      "word": "使う",
-      "reading": "つかう",
-      "meaning": "使用",
+      "word": "安全",
+      "reading": "あんぜん",
+      "meaning": "安全",
       "meaning_i18n": {
-        "zh-CN": "使用",
-        "zh-TW": "使用",
-        "en": "to use",
-        "ja": "物を利用する",
-        "ko": "사용하다, 쓰다",
-        "vi": "sử dụng",
-        "th": "ใช้",
-        "id": "menggunakan"
+        "zh-CN": "安全",
+        "zh-TW": "安全",
+        "en": "safety, security",
+        "ja": "危険がないこと",
+        "ko": "안전",
+        "vi": "an toàn",
+        "th": "ปลอดภัย",
+        "id": "aman, keselamatan"
       },
-      "level": "N5"
+      "level": "N4"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜ができる / 〜ことができる",
-      "meaning": "能…… / 会…… / 可以……",
+      "pattern": "〜だけでなく（〜も）",
+      "meaning": "不仅……而且（也）……",
       "meaning_i18n": {
-        "zh-CN": "能…… / 会…… / 可以……",
-        "zh-TW": "能…… / 會…… / 可以……",
-        "en": "can do / be able to do...",
-        "ja": "〜する能力や可能性がある",
-        "ko": "~할 수 있다",
-        "vi": "có thể...",
-        "th": "สามารถ...ได้",
-        "id": "bisa / dapat..."
+        "zh-CN": "不仅……而且（也）……",
+        "zh-TW": "不僅……而且（也）……",
+        "en": "not only... but also...",
+        "ja": "〜だけでなく、さらに〜も",
+        "ko": "~뿐만 아니라 (~도)",
+        "vi": "không chỉ... mà còn...",
+        "th": "ไม่เพียงแต่... เท่านั้น (แต่ยัง... อีกด้วย)",
+        "id": "tidak hanya... tetapi juga..."
       },
-      "example": "広告を消すことができません。(无法关闭广告。)"
+      "example": "彼（かれ）は日本語（にほんご）だけでなく、英語（えいご）も話（はな）せます。"
     },
     {
-      "pattern": "〜とき",
-      "meaning": "……的时候",
+      "pattern": "〜ようにする",
+      "meaning": "努力做到…… / 尽量做到……",
       "meaning_i18n": {
-        "zh-CN": "……的时候",
-        "zh-TW": "……的時候",
-        "en": "when...",
-        "ja": "〜の場面・時間で",
-        "ko": "~할 때",
-        "vi": "khi...",
-        "th": "เมื่อ / ตอนที่...",
-        "id": "saat / ketika..."
+        "zh-CN": "努力做到…… / 尽量做到……",
+        "zh-TW": "努力做到…… / 儘量做到……",
+        "en": "to try to / make sure to do...",
+        "ja": "意識してそうなるように努力する",
+        "ko": "~하도록 하다 (effort/habit)",
+        "vi": "cố gắng làm gì...",
+        "th": "พยายามที่จะ...",
+        "id": "berusaha untuk / mengusahakan agar..."
       },
-      "example": "ニュースを見るとき、広告が出ます。(看新闻的时候，会出现广告。)"
+      "example": "毎日（まいにち）野菜（やさい）を食（た）べるようにしています。"
     }
   ],
   "quiz": [
     {
-      "question": "記事の内容と合っているものはどれですか。",
+      "question": "ガバメントハンターの仕事について、環境省はどのように説明しましたか。",
       "options": [
-        "広告を消すボタンが小さくて、分かりにくいです。",
-        "スマートフォンでニュースを見るとき、広告は出ません。",
-        "広告のボタンが大きくて、簡単に押すことができます。",
-        "広告のことで困っている人はだれもいません。"
+        "クマを捕まえることだけが仕事です。",
+        "クマを捕まえることと、クマが町に来ないようにする対策の両方が大切です。",
+        "クマの写真を撮ることが一番大切です。",
+        "町の人にクマの危険さを教えることだけを行います。"
       ],
-      "answer_index": 0,
-      "explanation": "文章中提到关闭广告的“×”按钮非常小且难以分辨，因此选项1正确。选项2与“画面会出现广告”矛盾；选项3与“按钮小且难按”矛盾；选项4与“许多人很困扰”矛盾。",
+      "answer_index": 1,
+      "explanation": "根据文章第4句“ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です”，政府猎人的任务不仅是捕获黑熊，预防黑熊来到城镇的对策也很重要。因此选项2正确。",
       "explanation_i18n": {
-        "zh-CN": "文章中提到关闭广告的“×”按钮非常小且难以分辨，因此选项1正确。选项2与“画面会出现广告”矛盾；选项3与“按钮小且难按”矛盾；选项4与“许多人很困扰”矛盾。",
-        "zh-TW": "文章中提到關閉廣告的「×」按鈕非常小且難以分辨，因此選項1正確。選項2與「畫面會出現廣告」矛盾；選項3與「按鈕小且難按」矛盾；選項4與「許多人很困擾」矛盾。",
-        "en": "Option 1 is correct because the article states that the 'X' button to close ads is small and hard to find. Option 2 contradicts 'ads appear', Option 3 contradicts 'buttons are small', and Option 4 contradicts 'many people are troubled'.",
-        "ja": "文章に「広告を消す『×』のボタンがとても小さくて、どこにあるかわかりにくいです」とあるので、選択肢1が正しいです。",
-        "ko": "본문에 광고를 닫는 '×' 버튼이 작아서 찾기 어렵다고 했으므로 1번이 정답입니다.",
-        "vi": "Bài viết có đề cập nút '×' để tắt quảng cáo rất nhỏ và khó thấy nên đáp án 1 là đúng.",
-        "th": "ในบทความระบุว่าปุ่ม '×' สำหรับปิดโฆษณามีขนาดเล็กและสังเกตได้ยาก ดังนั้นข้อ 1 จึงถูกต้อง",
-        "id": "Opsi 1 benar karena artikel menyebutkan bahwa tombol 'X' untuk menutup iklan sangat kecil dan sulit ditemukan."
+        "zh-CN": "根据文章第4句“ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です”，政府猎人的任务不仅是捕获黑熊，预防黑熊来到城镇的对策也很重要。因此选项2正确。",
+        "zh-TW": "根據文章第4句「ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です」，政府獵人的任務不僅是捕獲黑熊，預防黑熊來到城鎮的對策也很重要。因此選項2正確。",
+        "en": "According to the 4th sentence, government hunters need to not only capture bears but also implement prevention measures to keep bears away from towns. Option 2 is correct.",
+        "ja": "本文の4文目に「クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です」とあるため、選択肢2が正しいです。",
+        "ko": "본문의 4번째 문장에 '곰을 잡는 것뿐만 아니라 마을에 오지 않도록 하는 대책도 중요하다'고 적혀 있으므로 2번 선택지가 정답입니다.",
+        "vi": "Theo câu thứ 4, công việc không chỉ là bắt gấu mà biện pháp ngăn gấu đến thị trấn cũng rất quan trọng. Do đó đáp án 2 đúng.",
+        "th": "ตามประโยคที่ 4 ระบุว่านอกจากจับหมีแล้ว มาตรการป้องกันไม่ให้หมีเข้าเมืองก็สำคัญเช่นกัน ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
+        "id": "Berdasarkan kalimat ke-4, tugas pemburu pemerintah tidak hanya menangkap beruang tetapi juga melakukan pencegahan agar beruang tidak masuk kota. Pilihan 2 benar."
       }
     }
   ],
-  "date": "2026-12-14",
-  "jp_text": "最近、スマートフォンでニュースを見るとき、画面に広告が出ます。多くの人が「広告を消すことができない」と言って、困っています。広告を消す「×」のボタンがとても小さくて、どこにあるかわかりにくいです。ボタンを押そうとして、間違えて広告を開いてしまう人もいます。スマートフォンを使うときは、画面をよく見て気をつけましょう。",
-  "cn_text": "最近，在手机上看新闻时，屏幕上经常会出现广告。许多人表示“无法关闭广告”，对此感到非常困扰。关闭广告的“×”按钮非常小，很难看清在哪里。甚至有些人想要按关闭按钮，却不小心点开了广告。在使用手机时，请仔细看清屏幕，多加注意。",
-  "source_title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
+  "date": "2026-12-15",
+  "jp_text": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。環境省は、この仕事をする人について新しい考え方を発表しました。ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
+  "cn_text": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。环境省针对从事这项工作的人提出了新的指示与要求。政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
+  "source_title": "クマ被害対策 環境省 ガバメントハンターの人材像を初めて示す",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261214de91270",
   "bili_safe": true,
-  "youtube_id": "lkNPBooFc14",
-  "bvid": "BV1tDCUzyEAM",
-  "audio_path": "audio/2026-12-14.mp3"
+  "youtube_id": "jZXdvzLoyGc",
+  "bvid": null,
+  "audio_path": "audio/2026-12-15.mp3"
 }
