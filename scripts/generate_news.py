@@ -9,7 +9,12 @@ import feedparser
 import azure.cognitiveservices.speech as speechsdk
 from openai import OpenAI
 from PIL import Image, ImageDraw, ImageFont
-from news_filter import prefilter_candidates, select_best_news_with_llm, final_audit_content
+from news_filter import (
+    prefilter_candidates,
+    select_best_news_with_llm,
+    final_audit_content,
+    load_recent_history,
+)
 
 # 主站 8 国语言标准代码（含 ja，前端按主站实际代码映射）
 SUPPORTED_LANGS = ["zh-CN", "zh-TW", "en", "ja", "ko", "vi", "th", "id"]
@@ -120,10 +125,11 @@ def fetch_rss_entries() -> list[dict]:
     for url in RSS_FEEDS:
         try:
             feed = feedparser.parse(url)
-            for e in feed.entries[:6]:
+            for e in feed.entries[:10]:
                 entries.append({
                     "title": e.get("title", ""),
                     "summary": re.sub(r"<[^>]+>", "", e.get("summary", "")),
+                    "link": e.get("link", ""),
                 })
         except Exception as err:
             print(f"RSS 获取跳过 {url}: {err}")
@@ -463,12 +469,16 @@ def main():
             return
 
     print(f"今日目标难度: JLPT {target_level} (语速 {LEVEL_PROFILES[target_level]['tts_rate']})")
+    recent_history = load_recent_history("data", limit=30)
+    print(f"已加载近期历史选题 {len(recent_history)} 条用于防重复")
     raw_entries = fetch_rss_entries()
-    candidates = prefilter_candidates(raw_entries, max_candidates=8)
-    chosen = select_best_news_with_llm(candidates, call_llm_json)
+    candidates = prefilter_candidates(raw_entries, max_candidates=12, recent_history=recent_history)
+    chosen = select_best_news_with_llm(candidates, call_llm_json, recent_history=recent_history)
     print(f"选中选题: {chosen['title']}")
 
     article = rewrite_for_jlpt(chosen, date_str, target_level)
+    article["source_title"] = chosen.get("title", "")
+    article["source_link"] = chosen.get("link", "")
     article["bili_safe"] = final_audit_content(
         article["title"], article["jp_text"], article["cn_text"], call_llm_json
     )
