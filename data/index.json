@@ -1,20 +1,22 @@
 [
   {
     "date": "2026-12-14",
-    "title": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
-    "title_ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
+    "title": "手机无法关闭的广告引发困扰：按钮太小不易识别",
+    "title_ja": "スマートフォンで消せない広告に困る人が増えています",
     "title_i18n": {
-      "zh-CN": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
-      "zh-TW": "放養雞的雞蛋更鮮美！飼養環境改變口味",
-      "en": "Free-Range Eggs Have Stronger Umami! Rearing Environment Changes Taste",
-      "ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
-      "ko": "방목 계란은 감칠맛이 강하다! 사육 환경에 따라 맛 변화",
-      "vi": "Trứng gà thả vườn có vị umami đậm đà hơn! Nơi nuôi làm thay đổi vị",
-      "th": "ไข่ไก่ปล่อยธรรมชาติมีรสอูมามิเข้มข้น! สถานที่เลี้ยงทำให้รสชาติเปลี่ยน",
-      "id": "Telur Ayam Bebas Memiliki Umami Lebih Kuat! Lingkungan Pemeliharaan Mengubah Rasa"
+      "zh-CN": "手机无法关闭的广告引发困扰：按钮太小不易识别",
+      "zh-TW": "手機無法關閉的廣告引發困擾：按鈕太小不易識別",
+      "en": "Growing Complaints Over Unclosable Mobile Ads with Tiny Buttons",
+      "ja": "スマートフォンで消せない広告に困る人が増えています",
+      "ko": "스마트폰에서 닫을 수 없는 광고로 불편을 겪는 사람들 증가",
+      "vi": "Nhiều người gặp rắc rối với quảng cáo không thể tắt trên điện thoại",
+      "th": "โฆษณาบนสมาร์ทโฟนที่กดปิดไม่ได้ สร้างความเดือดร้อนมากขึ้น",
+      "id": "Banyak Orang Kesulitan dengan Iklan yang Tidak Bisa Dihapus di Ponsel Pintar"
     },
     "level": "N5",
     "category": "科技生活",
+    "source_title": "“消せない広告”苦情が急増 背景にネット広告の収益構造",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261213de90949",
     "has_bili": true,
     "has_yt": true
   },
