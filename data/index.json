@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
+    "title_ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
+    "title_i18n": {
+      "zh-CN": "散养鸡的鸡蛋更鲜美！饲养环境改变口味",
+      "zh-TW": "放養雞的雞蛋更鮮美！飼養環境改變口味",
+      "en": "Free-Range Eggs Have Stronger Umami! Rearing Environment Changes Taste",
+      "ja": "放し飼いの卵はうまみが強い！飼育場所で味が変化",
+      "ko": "방목 계란은 감칠맛이 강하다! 사육 환경에 따라 맛 변화",
+      "vi": "Trứng gà thả vườn có vị umami đậm đà hơn! Nơi nuôi làm thay đổi vị",
+      "th": "ไข่ไก่ปล่อยธรรมชาติมีรสอูมามิเข้มข้น! สถานที่เลี้ยงทำให้รสชาติเปลี่ยน",
+      "id": "Telur Ayam Bebas Memiliki Umami Lebih Kuat! Lingkungan Pemeliharaan Mengubah Rasa"
+    },
+    "level": "N5",
+    "category": "科技生活",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-13",
     "title": "放养鸡产的鸡蛋味道更有鲜味",
     "title_ja": "放し飼いのたまごの味",
