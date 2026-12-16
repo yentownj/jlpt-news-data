@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "日本火星探査机MMX首次成功拍摄火星影像",
+    "title_ja": "火星探査機「MMX」が撮影した初めての火星画像が公開",
+    "title_i18n": {
+      "zh-CN": "日本火星探査机MMX首次成功拍摄火星影像",
+      "zh-TW": "日本火星探查機MMX首次成功拍攝火星影像",
+      "en": "Japan's Martian spacecraft MMX successfully releases its first captured image of Mars",
+      "ja": "火星探査機「MMX」が撮影した初めての火星画像が公開",
+      "ko": "일본 화성 탐사선 MMX가 촬영한 첫 화성 이미지 공개",
+      "vi": "Tàu thám hiểm sao Hỏa MMX của Nhật Bản công bố hình ảnh đầu tiên",
+      "th": "ยานสำรวจดาวอังคาร MMX ของญี่ปุ่นเผยภาพถ่ายดาวอังคารภาพแรก",
+      "id": "Wahana antariksa Mars MMX Jepang merilis gambar pertama Mars yang diambil"
+    },
+    "level": "N2",
+    "category": "科技生活",
+    "source_title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-16",
     "title": "日本的新网络加密技术",
     "title_ja": "あたらしい　インターネットの　きごう",

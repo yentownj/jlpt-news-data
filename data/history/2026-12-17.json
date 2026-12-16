@@ -1,0 +1,293 @@
+{
+  "title": "日本火星探査机MMX首次成功拍摄火星影像",
+  "title_ja": "火星探査機「MMX」が撮影した初めての火星画像が公開",
+  "title_i18n": {
+    "zh-CN": "日本火星探査机MMX首次成功拍摄火星影像",
+    "zh-TW": "日本火星探查機MMX首次成功拍攝火星影像",
+    "en": "Japan's Martian spacecraft MMX successfully releases its first captured image of Mars",
+    "ja": "火星探査機「MMX」が撮影した初めての火星画像が公開",
+    "ko": "일본 화성 탐사선 MMX가 촬영한 첫 화성 이미지 공개",
+    "vi": "Tàu thám hiểm sao Hỏa MMX của Nhật Bản công bố hình ảnh đầu tiên",
+    "th": "ยานสำรวจดาวอังคาร MMX ของญี่ปุ่นเผยภาพถ่ายดาวอังคารภาพแรก",
+    "id": "Wahana antariksa Mars MMX Jepang merilis gambar pertama Mars yang diambil"
+  },
+  "level": "N2",
+  "category": "科技生活",
+  "summary": "正在飞往火星卫星的日本MMX探测器利用搭载的高清相机首次拍摄到了火星并向公众公开。",
+  "summary_i18n": {
+    "zh-CN": "正在飞往火星卫星的日本MMX探测器利用搭载的高清相机首次拍摄到了火星并向公众公开。",
+    "zh-TW": "正在飛往火星衛星的日本MMX探測器利用搭載的高清相機首次拍攝到了火星並向公眾公開。",
+    "en": "Japan's MMX spacecraft, en route to Martian moons, has released its first-ever image of Mars captured by its onboard high-definition camera.",
+    "ja": "火星の衛星に向かう日本の探査機「MMX」が、高性能カメラで初めて火星を捉え、その画像を公開しました。",
+    "ko": "화성의 위성을 향해 비행 중인 일본의 탐사선 'MMX'가 탑재된 고화질 카메라로 처음 화성을 촬영하여 공개했습니다.",
+    "vi": "Tàu thám hiểm MMX của Nhật Bản trên đường đến các mặt trăng của sao Hỏa đã công bố bức ảnh đầu tiên chụp sao Hỏa bằng camera độ phân giải cao.",
+    "th": "ยานสำรวจ MMX ของญี่ปุ่นที่กำลังเดินทางไปยังดวงจันทร์ของดาวอังคาร ได้เผยภาพถ่ายดาวอังคารภาพแรกที่บันทึกด้วยกล้องความละเอียดสูง",
+    "id": "Wahana antariksa MMX Jepang yang sedang menuju bulan Mars telah merilis gambar pertama Mars yang diambil menggunakan kamera beresolusi tinggi."
+  },
+  "sentences": [
+    {
+      "ja": "火星の衛星を目指して宇宙を航行中の日本の探査機「MMX」が、初めて火星の撮影に成功しました。",
+      "ruby": "<ruby>火星<rt>かせい</rt></ruby>の<ruby>衛星<rt>えいせい</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>して<ruby>宇宙<rt>うちゅう</rt></ruby>を<ruby>航行中<rt>こうこうちゅう</rt></ruby>の<ruby>日本<rt>にほん</rt></ruby>の<ruby>探査機<rt>たんさき</rt></ruby>「MMX」が、<ruby>初<rt>はじ</rt></ruby>めて<ruby>火星<rt>かせい</rt></ruby>の<ruby>撮影<rt>さつえい</rt></ruby>に<ruby>成功<rt>せいこう</rt></ruby>しました。",
+      "cn": "正在宇宙中航行、目标是火星卫星的日本探测器“MMX”，首次成功拍摄了火星。",
+      "translations": {
+        "zh-CN": "正在宇宙中航行、目标是火星卫星的日本探测器“MMX”，首次成功拍摄了火星。",
+        "zh-TW": "正在宇宙中航行、目標是火星衛星的日本探測器「MMX」，首次成功拍攝了火星。",
+        "en": "Japan's spacecraft 'MMX', currently navigating space toward Mars' moons, has successfully captured its first images of Mars.",
+        "ja": "火星の衛星を目指して宇宙を航行中の日本の探査機「MMX」が、初めて火星の撮影に成功しました。",
+        "ko": "화성의 위성을 향해 우주를 항해 중인 일본의 탐사선 'MMX'가 처음으로 화성 촬영에 성공했습니다.",
+        "vi": "Tàu thám hiểm 'MMX' của Nhật Bản đang bay trong vũ trụ hướng tới các mặt trăng của sao Hỏa đã chụp ảnh thành công sao Hỏa lần đầu tiên.",
+        "th": "ยานสำรวจ 'MMX' ของญี่ปุ่นที่กำลังเดินทางในอวกาศไปยังดวงจันทร์ของดาวอังคาร ประสบความสำเร็จในการถ่ายภาพดาวอังคารเป็นครั้งแรก",
+        "id": "Wahana antariksa Jepang 'MMX' yang sedang bernavigasi di luar angkasa menuju bulan Mars, berhasil menangkap gambar pertama Mars."
+      },
+      "start": 0.05,
+      "end": 9.275
+    },
+    {
+      "ja": "今回の撮影は、船内に搭載された最先端のスーパーハイビジョンカメラを用いて行われました。",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>撮影<rt>さつえい</rt></ruby>は、<ruby>船内<rt>せんない</rt></ruby>に<ruby>搭載<rt>とうさい</rt></ruby>された<ruby>最先端<rt>さいせんたん</rt></ruby>のスーパーハイビジョンカメラを<ruby>用<rt>もち</rt></ruby>いて<ruby>行<おこな>おこな</ruby>われました。",
+      "cn": "此次拍摄是利用搭载在船体内的最先进超级高清摄像机进行的。",
+      "translations": {
+        "zh-CN": "此次拍摄是利用搭载在船体内的最先进超级高清摄像机进行的。",
+        "zh-TW": "此次拍攝是利用搭載在船體內的最先進超級高清攝影機進行的。",
+        "en": "This photography was conducted using a state-of-the-art super high-vision camera installed onboard.",
+        "ja": "今回の撮影は、船内に搭載された最先端のスーパーハイビジョンカメラを用いて行われました。",
+        "ko": "이번 촬영은 선내에 탑재된 최첨단 슈퍼 하이비전 카메라를 사용하여 진행되었습니다.",
+        "vi": "Việc chụp ảnh lần này được thực hiện bằng cách sử dụng máy ảnh siêu nét tiên tiến được trang bị trên tàu.",
+        "th": "การถ่ายภาพครั้งนี้ดำเนินการโดยใช้กล้องซูเปอร์ไฮวิชัน 1 ลำตัวเครื่องที่ติดตั้งอยู่บนยาน",
+        "id": "Pemotretan ini dilakukan menggunakan kamera super high-vision mutakhir yang dipasang di dalam pesawat."
+      },
+      "start": 9.625,
+      "end": 17.663
+    },
+    {
+      "ja": "公開された画像には、暗い宇宙空間に浮かぶ赤みを帯びた火星の姿が鮮明に捉えられています。",
+      "ruby": "<ruby>公開<rt>こうかい</rt></ruby>された<ruby>画像<rt>がぞう</rt></ruby>には、<ruby>暗<くら>くら</ruby>い<ruby>宇宙空間<rt>うちゅうくうかん</rt></ruby>に<ruby>浮<う>う</ruby>かぶ<ruby>赤<あか>あか</ruby>みを<ruby>帯<お>お</ruby>びた<ruby>火星<rt>かせい</rt></ruby>の<ruby>姿<すがた>すがた</すがた></ruby>が<ruby>鮮明<rt>せんめい</rt></ruby>に<ruby>捉<とら>とら</ruby>えられています。",
+      "cn": "在公开的图像中，浮现于黑暗宇宙空间中带有红晕的火星身姿被清晰地捕捉到了。",
+      "translations": {
+        "zh-CN": "在公开的图像中，浮现于黑暗宇宙空间中带有红晕的火星身姿被清晰地捕捉到了。",
+        "zh-TW": "在公開的圖像中，浮現於黑暗宇宙空間中帶有紅暈的火星身姿被清晰地捕捉到了。",
+        "en": "In the released image, the reddish appearance of Mars floating in the dark expanse of space is captured clearly.",
+        "ja": "公開された画像には、暗い宇宙空間に浮かぶ赤みを帯びた火星の姿が鮮明に捉えられています。",
+        "ko": "공개된 이미지에는 어두운 우주 공간에 떠 있는 붉은빛을 띤 화성의 모습이 선명하게 담겨 있습니다.",
+        "vi": "Trong bức ảnh được công bố, hình ảnh sao Hỏa có màu đỏ nổi bật trong không gian vũ trụ tối tăm được ghi lại một cách rõ nét.",
+        "th": "ในภาพที่เผยแพร่ ปรากฏภาพของดาวอังคารที่มีสีแดงเรื่อๆ ลอยอยู่ในอวกาศที่มืดมิดได้อย่างชัดเจน",
+        "id": "Dalam gambar yang dirilis, penampakan kemerahan Mars yang melayang di ruang angkasa yang gelap tertangkap dengan jelas."
+      },
+      "start": 18.012,
+      "end": 26.387
+    },
+    {
+      "ja": "地球から遠く離れた過酷な環境のもとで、機器が正常に機能していることが証明されました。",
+      "ruby": "<ruby>地球<rt>ちきゅう</rt></ruby>から<ruby>遠<とお>とお</ruby>く<ruby>離<はな>はな</ruby>れた<ruby>過酷<rt>かこく</rt></ruby>な<ruby>環境<rt>かんきょう</rt></ruby>のもとで、<ruby>機器<rt>きき</rt></ruby>が<ruby>正常<rt>せいじょう</rt></ruby>に<ruby>機能<rt>きのう</rt></ruby>していることが<ruby>証明<rt>しょうめい</rt></ruby>されました。",
+      "cn": "这证明了在远离地球的恶劣环境下，各项仪器设备依然在正常运转。",
+      "translations": {
+        "zh-CN": "这证明了在远离地球的恶劣环境下，各项仪器设备依然在正常运转。",
+        "zh-TW": "這證明了在遠離地球的惡劣環境下，各項儀器設備依然在正常運轉。",
+        "en": "It has been proven that the equipment is functioning normally under harsh conditions far away from Earth.",
+        "ja": "地球から遠く離れた過酷な環境のもとで、機器が正常に機能していることが証明されました。",
+        "ko": "지구에서 멀리 떨어진 혹독한 환경 속에서도 장비가 정상적으로 작동하고 있음이 증명되었습니다.",
+        "vi": "Điều này đã chứng minh rằng các thiết bị vẫn hoạt động bình thường trong môi trường khắc nghiệt ở xa Trái Đất.",
+        "th": "สิ่งนี้พิสูจน์ได้ว่าอุปกรณ์ต่างๆ ยังคงทำงานได้อย่างปกติภายใต้สภาพแวดล้อมที่โหดร้ายห่างไกลจากโลก",
+        "id": "Telah dibuktikan bahwa peralatan berfungsi dengan normal di bawah kondisi ekstrem yang jauh dari Bumi."
+      },
+      "start": 26.738,
+      "end": 34.513
+    },
+    {
+      "ja": "今後はさらに軌道修正を重ねながら、目的地の火星周回轨道への投入を目指す計画です。",
+      "ruby": "<ruby>今後<rt>こんご</rt></ruby>はさらに<ruby>軌道修正<rt>きどうしゅうせい</rt></ruby>を<ruby>重ね<rt>かさね</rt></ruby>ながら、<ruby>目的地<rt>もくてきち</rt></ruby>の<ruby>火星<rt>かせい</rt></ruby><ruby>周回<rt>しゅうかい</rt></ruby><ruby>軌道<rt>きどう</rt></ruby>への<ruby>投入<rt>とうにゅう</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>す<ruby>計画<rt>けいかく</rt></ruby>です。",
+      "cn": "未来计划在不断重复修正轨道的同时，争取进入目的地的火星环绕轨道。",
+      "translations": {
+        "zh-CN": "未来计划在不断重复修正轨道的同时，争取进入目的地的火星环绕轨道。",
+        "zh-TW": "未來計劃在不斷重複修正軌道的同時，爭取進入目的地的火星環繞軌道。",
+        "en": "Going forward, the plan is to repeatedly adjust its trajectory and aim to insert the spacecraft into the target Mars orbit.",
+        "ja": "今後はさらに軌道修正を重ねながら、目的地の火星周回軌道への投入を目指す計画です。",
+        "ko": "앞으로 더욱 궤도 수정을 거듭하며 목적지인 화성 주회 궤도 진입을 목표로 할 계획입니다.",
+        "vi": "Trong thời gian tới, kế hoạch là tiếp tục điều chỉnh quỹ đạo và hướng tới việc đưa tàu vào quỹ đạo quay quanh sao Hỏa.",
+        "th": "จากนี้ไป มีแผนที่จะปรับปรุงวิถีโคจรซ้ำๆ พร้อมกับมุ่งเป้าไปที่การเข้าสู่วงโคจรรอบดาวอังคารซึ่งเป็นจุดหมายปลายทาง",
+        "id": "Kedepannya, rencananya adalah terus mengulang penyesuaian lintasan sambil menargetkan masuk ke orbit mengelilingi Mars."
+      },
+      "start": 34.862,
+      "end": 43.087
+    },
+    {
+      "ja": "科学者たちは、今回の観測成果が将来のサンプルリターン成功につながると期待を寄せています。",
+      "ruby": "<ruby>科学者<rt>かがくしゃ</rt></ruby>たちは、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>観測<rt>かんそく</rt></ruby><ruby>成果<rt>せいか</rt></ruby>が<ruby>将来<rt>しょうらい</rt></ruby>のサンプルリターン<ruby>成功<rt>せいこう</rt></ruby>につながると<ruby>期待<rt>きたい</rt></ruby>を<ruby>寄<よ>よ</ruby>せています。",
+      "cn": "科学家们满怀期待，认为此次观测成果将有助于未来样本返回任务的成功。",
+      "translations": {
+        "zh-CN": "科学家们满怀期待，认为此次观测成果将有助于未来样本返回任务的成功。",
+        "zh-TW": "科學家們滿懷期待，認為此次觀測成果將有助於未來樣本返回任務的成功。",
+        "en": "Scientists are placing high hopes that these observation results will lead to the future success of the sample return mission.",
+        "ja": "科学者たちは、今回の観測成果が将来のサンプルリターン成功につながると期待を寄せています。",
+        "ko": "과학자들은 이번 관측 성과가 장래의 샘플 리턴 성공으로 이어질 것이라고 기대를 모으고 있습니다.",
+        "vi": "Các nhà khoa học đang kỳ vọng rằng kết quả quan sát lần này sẽ dẫn đến thành công của sứ mệnh thu hồi mẫu vật trong tương lai.",
+        "th": "นักวิทยาศาสตร์ต่างคาดหวังว่าผลลัพธ์จากการสังเกตการณ์ครั้งนี้จะนำไปสู่ความสำเร็จในการส่งตัวอย่างกลับโลกในอนาคต",
+        "id": "Para ilmuwan menaruh harapan besar bahwa hasil pengamatan ini akan mengarah pada kesuksesan misi pengambilan sampel di masa depan."
+      },
+      "start": 43.438,
+      "end": 51.638
+    }
+  ],
+  "vocab": [
+    {
+      "word": "探査機",
+      "reading": "たんさき",
+      "meaning": "探测器",
+      "meaning_i18n": {
+        "zh-CN": "探测器",
+        "zh-TW": "探測器",
+        "en": "space probe",
+        "ja": "探査機",
+        "ko": "탐사선",
+        "vi": "tàu thám hiểm",
+        "th": "ยานสำรวจ",
+        "id": "wahana antariksa"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "搭載",
+      "reading": "とうさい",
+      "meaning": "搭载，装载",
+      "meaning_i18n": {
+        "zh-CN": "搭载，装载",
+        "zh-TW": "搭載，裝載",
+        "en": "equipping, loading",
+        "ja": "搭載",
+        "ko": "탑재",
+        "vi": "lắp đặt, trang bị",
+        "th": "การติดตั้งบนยานพาหนะ",
+        "id": "pemasangan, pemuatan"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "鮮明",
+      "reading": "せんめい",
+      "meaning": "鲜明，清晰",
+      "meaning_i18n": {
+        "zh-CN": "鲜明，清晰",
+        "zh-TW": "鮮明，清晰",
+        "en": "clear, vivid",
+        "ja": "鮮明",
+        "ko": "선명",
+        "vi": "rõ nét, sống động",
+        "th": "ชัดเจน",
+        "id": "jelas, cernih"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "過酷",
+      "reading": "かこく",
+      "meaning": "残酷，严酷",
+      "meaning_i18n": {
+        "zh-CN": "残酷，严酷",
+        "zh-TW": "殘酷，嚴酷",
+        "en": "severe, harsh",
+        "ja": "過酷",
+        "ko": "가혹",
+        "vi": "khắc nghiệt",
+        "th": "โหดร้าย, หนักหน่วง",
+        "id": "kejam, berat, keras"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "軌道",
+      "reading": "きどう",
+      "meaning": "轨道",
+      "meaning_i18n": {
+        "zh-CN": "轨道",
+        "zh-TW": "軌道",
+        "en": "orbit, track",
+        "ja": "軌道",
+        "ko": "궤도",
+        "vi": "quỹ đạo",
+        "th": "วงโคจร",
+        "id": "orbit"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "成果",
+      "reading": "せいか",
+      "meaning": "成果，成效",
+      "meaning_i18n": {
+        "zh-CN": "成果，成效",
+        "zh-TW": "成果，成效",
+        "en": "result, outcome",
+        "ja": "成果",
+        "ko": "성과",
+        "vi": "thành quả",
+        "th": "ผลงาน, ผลลัพธ์",
+        "id": "hasil, buah karya"
+      },
+      "level": "N2"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜をめぐって",
+      "meaning": "围绕……",
+      "meaning_i18n": {
+        "zh-CN": "围绕……",
+        "zh-TW": "圍繞……",
+        "en": "concerning, surrounding",
+        "ja": "〜を対象として、〜に関して",
+        "ko": "~을 둘러싸고",
+        "vi": "xoay quanh...",
+        "th": "เกี่ยวกับ..., รอบๆ...",
+        "id": "tentang..., seputar..."
+      },
+      "example": "新しい政策をめぐって、議論が続けられている。"
+    },
+    {
+      "pattern": "〜にともない / 〜に伴い",
+      "meaning": "伴随着……",
+      "meaning_i18n": {
+        "zh-CN": "伴随着……",
+        "zh-TW": "伴隨著……",
+        "en": "along with, as a result of",
+        "ja": "〜と一緒に、〜変化に合わせて",
+        "ko": "~에 따라, ~와 함께",
+        "vi": "cùng với, đi kèm với",
+        "th": "พร้อมกับ..., ตาม...",
+        "id": "seiring dengan..."
+      },
+      "example": "人口の増加に伴い、住宅不足が問題になっている。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "「MMX」の火星撮影について本文の内容と合っているものはどれですか。",
+      "options": [
+        "地球上で撮影された火星の実験用画像が公開された。",
+        "搭載されたカメラを使って初めて火星の撮影に成功した。",
+        "火星の表面に着陸して直接サンプルを採取した。",
+        "通信機器の故障により画像の公開が延期された。"
+      ],
+      "answer_index": 1,
+      "explanation": "文章第二句和第三句提到，MMX利用搭载的最先进超级高清相机首次成功捕捉到了火星的清晰图像，因此选项B正确。",
+      "explanation_i18n": {
+        "zh-CN": "文章第二句和第三句提到，MMX利用搭载的最先进超级高清相机首次成功捕捉到了火星的清晰图像，因此选项B正确。",
+        "zh-TW": "文章第二句和第三句提到，MMX利用搭載的最先進超級高清相機首次成功捕捉到了火星的清晰圖像，因此選項B正確。",
+        "en": "According to the second and third sentences, MMX successfully captured clear images of Mars for the first time using an onboard state-of-the-art camera, making option B correct.",
+        "ja": "本文の2文目と3文目に、MMXが搭載されたカメラを用いて初めて火星の撮影に成功したと書かれているため、Bが正しいです。",
+        "ko": "본문의 두 번째와 세 번째 문장에서 MMX가 탑재된 카메라를 사용하여 처음으로 화성 촬영에 성공했다고 언급하고 있으므로 B가 정답입니다.",
+        "vi": "Theo câu thứ hai và thứ ba của bài, MMX đã thành công chụp lại hình ảnh sao Hỏa lần đầu tiên bằng camera được trang bị trên tàu, nên B là đáp án chính xác.",
+        "th": "จากประโยคที่สองและสามของบทความระบุว่า MMX ประสบความสำเร็จในการถ่ายภาพดาวอังคารเป็นครั้งแรกโดยใช้กล้องที่ติดตั้งบนยาน ดังนั้นตัวเลือก B จึงถูกต้อง",
+        "id": "Menurut kalimat kedua dan ketiga artikel, MMX berhasil menangkap gambar Mars untuk pertama kalinya menggunakan kamera yang ada di dalamnya, sehingga opsi B benar."
+      }
+    }
+  ],
+  "date": "2026-12-17",
+  "jp_text": "火星の衛星を目指して宇宙を航行中の日本の探査機「MMX」が、初めて火星の撮影に成功しました。今回の撮影は、船内に搭載された最先端のスーパーハイビジョンカメラを用いて行われました。公開された画像には、暗い宇宙空間に浮かぶ赤みを帯びた火星の姿が鮮明に捉えられています。地球から遠く離れた過酷な環境のもとで、機器が正常に機能していることが証明されました。今後はさらに軌道修正を重ねながら、目的地の火星周回轨道への投入を目指す計画です。科学者たちは、今回の観測成果が将来のサンプルリターン成功につながると期待を寄せています。",
+  "cn_text": "正在宇宙中航行、目标是火星卫星的日本探测器“MMX”，首次成功拍摄了火星。此次拍摄是利用搭载在船体内的最先进超级高清摄像机进行的。在公开的图像中，浮现于黑暗宇宙空间中带有红晕的火星身姿被清晰地捕捉到了。这证明了在远离地球的恶劣环境下，各项仪器设备依然在正常运转。未来计划在不断重复修正轨道的同时，争取进入目的地的火星环绕轨道。科学家们满怀期待，认为此次观测成果将有助于未来样本返回任务的成功。",
+  "source_title": "火星を初めてカメラで捉えた 火星探査機「MMX」の画像公開",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261216de92232",
+  "bili_safe": true,
+  "youtube_id": "eV530SFpvB0",
+  "bvid": "BV1y6m9zhE7C",
+  "audio_path": "audio/2026-12-17.mp3"
+}
