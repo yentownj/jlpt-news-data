@@ -1,0 +1,259 @@
+{
+  "title": "日本的新网络加密技术",
+  "title_ja": "あたらしい　インターネットの　きごう",
+  "title_i18n": {
+    "zh-CN": "日本的新网络加密技术",
+    "zh-TW": "日本的新網路加密技術",
+    "en": "Japan's New Internet Encryption Technology",
+    "ja": "あたらしい　インターネットの　きごう",
+    "ko": "일본의 새로운 인터넷 암호 기술",
+    "vi": "Công nghệ mã hóa internet mới của Nhật Bản",
+    "th": "เทคโนโลยีการเข้ารหัสอินเทอร์เน็ตใหม่ของญี่ปุ่น",
+    "id": "Teknologi Enskripsi Internet Baru Jepang"
+  },
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "日本将开始使用更安全的网络加密技术来保护信息。",
+  "summary_i18n": {
+    "zh-CN": "日本将开始使用更安全的网络加密技术来保护信息。",
+    "zh-TW": "日本將開始使用更安全的網路加密技術來保護資訊。",
+    "en": "Japan will start using safer internet encryption technology to protect information.",
+    "ja": "日本は、情報を守るために、もっと安全なインターネットの暗号技術を使い始めます。",
+    "ko": "일본은 정보를 보호하기 위해 더 안전한 인터넷 암호 기술을 사용하기 시작합니다.",
+    "vi": "Nhật Bản sẽ bắt đầu sử dụng công nghệ mã hóa internet an toàn hơn để bảo vệ thông tin.",
+    "th": "ญี่ปุ่นจะเริ่มใช้เทคโนโลยีการเข้ารหัสอินเทอร์เน็ตที่ปลอดภัยยิ่งขึ้นเพื่อปกป้องข้อมูล",
+    "id": "Jepang akan mulai menggunakan teknologi enkripsi internet yang lebih aman untuk melindungi informasi."
+  },
+  "sentences": [
+    {
+      "ja": "いま、インターネットはたいせつな情報をまもっています。",
+      "ruby": "いま、インターネットはたいせつな<ruby>情報<rt>じょうほう</rt></ruby>をまもっています。",
+      "cn": "现在，互联网正在保护重要的信息。",
+      "translations": {
+        "zh-CN": "现在，互联网正在保护重要的信息。",
+        "zh-TW": "現在，網際網路正在保護重要的資訊。",
+        "en": "Now, the internet is protecting important information.",
+        "ja": "いま、インターネットはたいせつなじょうほうをまもっています。",
+        "ko": "지금 인터넷은 중요한 정보를 보호하고 있습니다.",
+        "vi": "Hiện tại, internet đang bảo vệ thông tin quan trọng.",
+        "th": "ตอนนี้อินเทอร์เน็ตกำลังปกป้องข้อมูลสำคัญอยู่",
+        "id": "Sekarang, internet sedang melindungi informasi penting."
+      },
+      "start": 0.05,
+      "end": 5.441
+    },
+    {
+      "ja": "しかし、あたらしいコンピューターで、その暗号がよまれてしまうおそれがあります。",
+      "ruby": "しかし、あたらしいコンピューターで、その<ruby>暗号<rt>あんごう</rt></ruby>がよまれてしまうおそれがあります。",
+      "cn": "但是，使用新型计算机，这些密码可能会被读取。",
+      "translations": {
+        "zh-CN": "但是，使用新型计算机，这些密码可能会被读取。",
+        "zh-TW": "但是，使用新型電腦，這些密碼可能會被讀取。",
+        "en": "However, with new computers, there is a risk that the encryption may be read.",
+        "ja": "しかし、あたらしいコンピューターで、そのあんごうがよまれてしまうおそれがあります。",
+        "ko": "하지만 새로운 컴퓨터로 그 암호가 읽힐 위험이 있습니다.",
+        "vi": "Tuy nhiên, với máy tính mới, có nguy cơ mã hóa đó có thể bị đọc.",
+        "th": "อย่างไรก็ตาม ด้วยคอมพิวเตอร์ใหม่ อาจมีความเสี่ยงที่การเข้ารหัสจะถูกอ่านได้",
+        "id": "Namun, dengan komputer baru, ada risiko enkripsi tersebut dapat dibaca."
+      },
+      "start": 5.791,
+      "end": 13.262
+    },
+    {
+      "ja": "そのため、日本はあんぜんなあたらしい暗号をつくることを決めました。",
+      "ruby": "そのため、<ruby>日本<rt>にほん</rt></ruby>はあんぜんなあたらしい<ruby>暗号<rt>あんごう</rt></ruby>をつくることを<ruby>決<rt>き</rt></ruby>めました。",
+      "cn": "因此，日本决定制作安全的新密码。",
+      "translations": {
+        "zh-CN": "因此，日本决定制作安全的新密码。",
+        "zh-TW": "因此，日本決定製作安全的密碼。",
+        "en": "Therefore, Japan decided to create a safe new encryption.",
+        "ja": "そのため、にほんはあんぜんなあたらしいあんごうをつくることをきめました。",
+        "ko": "따라서 일본은 안전한 새로운 암호를 만들기로 결정했습니다.",
+        "vi": "Do đó, Nhật Bản đã quyết định tạo ra một mã hóa mới an toàn.",
+        "th": "ดังนั้น ญี่ปุ่นจึงตัดสินใจสร้างการเข้ารหัสใหม่ที่ปลอดภัย",
+        "id": "Oleh karena itu, Jepang memutuskan untuk membuat enkripsi baru yang aman."
+      },
+      "start": 13.612,
+      "end": 20.171
+    },
+    {
+      "ja": "みんなが安心していインターネットをつかえるようになります。",
+      "ruby": "みんなが<ruby>安心<rt>あんしん</rt></ruby>してインターネットをつかえるようになります。",
+      "cn": "大家将能够安心地使用互联网。",
+      "translations": {
+        "zh-CN": "大家将能够安心地使用互联网。",
+        "zh-TW": "大家將能夠安心地使用網際網路。",
+        "en": "Everyone will come to be able to use the internet with peace of mind.",
+        "ja": "みんながかんしんしてインターネットをつかえるようになります。",
+        "ko": "모두가 안심하고 인터넷을 사용할 수 있게 됩니다.",
+        "vi": "Mọi người sẽ có thể sử dụng internet một cách an tâm.",
+        "th": "ทุกคนจะสามารถใช้อินเทอร์เน็ตได้อย่างสบายใจ",
+        "id": "Semua orang akan dapat menggunakan internet dengan tenang."
+      },
+      "start": 20.521,
+      "end": 25.888
+    }
+  ],
+  "vocab": [
+    {
+      "word": "情報",
+      "reading": "じょうほう",
+      "meaning": "信息",
+      "meaning_i18n": {
+        "zh-CN": "信息",
+        "zh-TW": "資訊",
+        "en": "information",
+        "ja": "じょうほう",
+        "ko": "정보",
+        "vi": "thông tin",
+        "th": "ข้อมูล",
+        "id": "informasi"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "暗号",
+      "reading": "あんごう",
+      "meaning": "密码",
+      "meaning_i18n": {
+        "zh-CN": "密码",
+        "zh-TW": "密碼",
+        "en": "encryption / code",
+        "ja": "あんごう",
+        "ko": "암호",
+        "vi": "mật mã",
+        "th": "รหัส",
+        "id": "sandi"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "安全",
+      "reading": "あんぜん",
+      "meaning": "安全",
+      "meaning_i18n": {
+        "zh-CN": "安全",
+        "zh-TW": "安全",
+        "en": "safe",
+        "ja": "あんぜん",
+        "ko": "안전",
+        "vi": "an toàn",
+        "th": "ปลอดภัย",
+        "id": "aman"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "決める",
+      "reading": "きめる",
+      "meaning": "决定",
+      "meaning_i18n": {
+        "zh-CN": "决定",
+        "zh-TW": "決定",
+        "en": "to decide",
+        "ja": "きめる",
+        "ko": "결정하다",
+        "vi": "quyết định",
+        "th": "ตัดสินใจ",
+        "id": "memutuskan"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "安心",
+      "reading": "あんしん",
+      "meaning": "安心",
+      "meaning_i18n": {
+        "zh-CN": "安心",
+        "zh-TW": "安心",
+        "en": "relief / peace of mind",
+        "ja": "あんしん",
+        "ko": "안심",
+        "vi": "an tâm",
+        "th": "สบายใจ",
+        "id": "tenang"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "使う",
+      "reading": "つかう",
+      "meaning": "使用",
+      "meaning_i18n": {
+        "zh-CN": "使用",
+        "zh-TW": "使用",
+        "en": "to use",
+        "ja": "つかう",
+        "ko": "사용하다",
+        "vi": "sử dụng",
+        "th": "ใช้",
+        "id": "menggunakan"
+      },
+      "level": "N5"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ようになる",
+      "meaning": "变得能够……",
+      "meaning_i18n": {
+        "zh-CN": "变得能够……",
+        "zh-TW": "變得能夠……",
+        "en": "to come to be able to do...",
+        "ja": "〜という状態に変わる",
+        "ko": "~하게 되다",
+        "vi": "trở nên có thể...",
+        "th": "กลายเป็นสามารถ...",
+        "id": "mulai bisa..."
+      },
+      "example": "みんなが安心していインターネットをつかえるようになります。"
+    },
+    {
+      "pattern": "〜てしまう",
+      "meaning": "……掉（表示完成或遗憾）",
+      "meaning_i18n": {
+        "zh-CN": "……掉（表示完成或遗憾）",
+        "zh-TW": "……掉（表示完成或遺憾）",
+        "en": "to do something completely / unfortunately",
+        "ja": "動作の完了や残念な気持ちを表す",
+        "ko": "~해 버리다",
+        "vi": "làm mất / làm xong",
+        "th": "...เสียแล้ว / ...and...",
+        "id": "...saja / ...terlanjur"
+      },
+      "example": "その暗号がよまれてしまうおそれがあります。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "日本为什么要制作新的暗号？",
+      "options": [
+        "因为旧暗号不好用",
+        "因为新型计算机可能会读取旧暗号",
+        "因为大家不想用互联网了",
+        "因为电脑太贵了"
+      ],
+      "answer_index": 1,
+      "explanation": "文章第二句提到“使用新型计算机，这些密码可能会被读取”，所以需要制作安全的新密码。",
+      "explanation_i18n": {
+        "zh-CN": "文章第二句提到“使用新型计算机，这些密码可能会被读取”，所以需要制作安全的新密码。",
+        "zh-TW": "文章第二句提到“使用新型電腦，這些密碼可能會被讀取”，所以需要製作安全的新密碼。",
+        "en": "The second sentence mentions that with new computers, encryption might be read, so new safe encryption is needed.",
+        "ja": "文章の2番目で、新しいコンピューターで暗号が読まれてしまうおそれがあると述べています。",
+        "ko": "본문 두 번째 문장에서 새로운 컴퓨터로 암호가 읽힐 위험이 있다고 언급하고 있습니다.",
+        "vi": "Câu thứ hai của bài viết đề cập rằng với máy tính mới, mã hóa có thể bị đọc, vì vậy cần mã hóa mới an toàn.",
+        "th": "ประโยคที่สองของบทความระบุว่าด้วยคอมพิวเตอร์ใหม่ การเข้ารหัสอาจถูกอ่านได้ จึงจำเป็นต้องมีการเข้ารหัสใหม่",
+        "id": "Kalimat kedua artikel menyebutkan bahwa dengan komputer baru, enkripsi dapat dibaca, sehingga diperlukan enkripsi baru yang aman."
+      }
+    }
+  ],
+  "date": "2026-12-16",
+  "jp_text": "いま、インターネットはたいせつな情報をまもっています。しかし、あたらしいコンピューターで、その暗号がよまれてしまうおそれがあります。そのため、日本はあんぜんなあたらしい暗号をつくることを決めました。みんなが安心していインターネットをつかえるようになります。",
+  "cn_text": "现在，互联网正在保护重要的信息。但是，使用新型计算机，这些密码可能会被读取。因此，日本决定制作安全的新密码。大家将能够安心地使用互联网。",
+  "source_title": "日本参加の国際団体 ブロックチェーンの次世代暗号移行加速へ",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261215de91549",
+  "bili_safe": true,
+  "youtube_id": "-QhO1juxuMg",
+  "bvid": "BV1otU3zYEzp",
+  "audio_path": "audio/2026-12-16.mp3"
+}
