@@ -1,229 +1,131 @@
 {
-  "title": "防止黑熊伤人 日本明确“政府猎人”的新人才要求",
-  "title_ja": "クマ被害対策で「ガバメントハンター」の人材像を発表",
+  "title": "日本的新网络加密技术",
+  "title_ja": "あたらしい　インターネットの　きごう",
   "title_i18n": {
-    "zh-CN": "防止黑熊伤人 日本明确“政府猎人”的新人才要求",
-    "zh-TW": "防止黑熊傷人 日本明確「政府獵人」的新人才要求",
-    "en": "Japan Outlines Role for 'Government Hunters' to Tackle Bear Incidents",
-    "ja": "クマ被害対策で「ガバメントハンター」の人材像を発表",
-    "ko": "곰 피해 대책, '정부 헌터'의 인재상 발표",
-    "vi": "Nhật Bản đưa ra yêu cầu đối với 'Thợ săn chính phủ' nhằm phòng防 hại do gấu",
-    "th": "ญี่ปุ่นกำหนดบทบาท 'นักล่าของรัฐ' เพื่อรับมือปัญหาหมีทำร้ายคน",
-    "id": "Jepang Menetapkan Peran 'Pemburu Pemerintah' untuk Mengatasi Masalah Beruang"
+    "zh-CN": "日本的新网络加密技术",
+    "zh-TW": "日本的新網路加密技術",
+    "en": "Japan's New Internet Encryption Technology",
+    "ja": "あたらしい　インターネットの　きごう",
+    "ko": "일본의 새로운 인터넷 암호 기술",
+    "vi": "Công nghệ mã hóa internet mới của Nhật Bản",
+    "th": "เทคโนโลยีการเข้ารหัสอินเทอร์เน็ตใหม่ของญี่ปุ่น",
+    "id": "Teknologi Enskripsi Internet Baru Jepang"
   },
-  "level": "N4",
+  "level": "N5",
   "category": "科技生活",
-  "summary": "为了应对黑熊出没和伤人事件，日本环境省明确了“政府猎人”不仅要能捕获黑熊，还要具备预防和防护措施的能力。",
+  "summary": "日本将开始使用更安全的网络加密技术来保护信息。",
   "summary_i18n": {
-    "zh-CN": "为了应对黑熊出没和伤人事件，日本环境省明确了“政府猎人”不仅要能捕获黑熊，还要具备预防和防护措施的能力。",
-    "zh-TW": "為了應對黑熊出沒和傷人事件，日本環境省明確了「政府獵人」不僅要能捕獲黑熊，還要具備預防和防護措施的能力。",
-    "en": "To address bear encounters and injuries, Japan's Ministry of the Environment has clarified that 'Government Hunters' should not only capture bears but also implement preventive measures.",
-    "ja": "クマの被害を減らすため、環境省は「ガバメントハンター」に捕獲だけでなく予防対策も求める新しい方針を示しました。",
-    "ko": "곰 피해를 줄이기 위해 일본 환경성은 '정부 헌터'가 곰 포획뿐만 아니라 예방 대책도 담당할 수 있어야 한다는 기준을 발표했습니다.",
-    "vi": "Để giảm thiệt hại do gấu gây ra, Bộ Môi trường Nhật Bản đã làm rõ rằng 'thợ săn chính phủ' không chỉ bắt gấu mà còn phải thực hiện các biện pháp phòng ngừa.",
-    "th": "เพื่อลดปัญหาหมีทำร้ายคน กระทรวงสิ่งแวดล้อมญี่ปุ่นได้ระบุว่า 'นักล่าของรัฐ' ควรมีความสามารถทั้งการจับหมีและการป้องกันไม่ให้หมีเข้าเขตชุมชน",
-    "id": "Untuk mengurangi masalah beruang, Kementerian Lingkungan Hidup Jepang menyatakan bahwa 'pemburu pemerintah' tidak hanya bertugas menangkap beruang tetapi juga melakukan tindakan pencegahan."
+    "zh-CN": "日本将开始使用更安全的网络加密技术来保护信息。",
+    "zh-TW": "日本將開始使用更安全的網路加密技術來保護資訊。",
+    "en": "Japan will start using safer internet encryption technology to protect information.",
+    "ja": "日本は、情報を守るために、もっと安全なインターネットの暗号技術を使い始めます。",
+    "ko": "일본은 정보를 보호하기 위해 더 안전한 인터넷 암호 기술을 사용하기 시작합니다.",
+    "vi": "Nhật Bản sẽ bắt đầu sử dụng công nghệ mã hóa internet an toàn hơn để bảo vệ thông tin.",
+    "th": "ญี่ปุ่นจะเริ่มใช้เทคโนโลยีการเข้ารหัสอินเทอร์เน็ตที่ปลอดภัยยิ่งขึ้นเพื่อปกป้องข้อมูล",
+    "id": "Jepang akan mulai menggunakan teknologi enkripsi internet yang lebih aman untuk melindungi informasi."
   },
   "sentences": [
     {
-      "ja": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。",
-      "ruby": "<ruby>最近<rt>さいきん</rt></ruby>、<ruby>日本<rt>にほん</rt></ruby>のいろいろな<ruby>場所<rt>ばしょ</rt></ruby>でクマが<ruby>出<rt>で</rt></ruby>て、<ruby>人<rt>ひと</rt></ruby>がけがをする<ruby>事故<rt>じこ</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>えています。",
-      "cn": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。",
+      "ja": "いま、インターネットはたいせつな情報をまもっています。",
+      "ruby": "いま、インターネットはたいせつな<ruby>情報<rt>じょうほう</rt></ruby>をまもっています。",
+      "cn": "现在，互联网正在保护重要的信息。",
       "translations": {
-        "zh-CN": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。",
-        "zh-TW": "最近，在日本的許多地方都出現了黑熊，導致有人受傷的事故正在增加。",
-        "en": "Recently, bears have appeared in many places in Japan, and accidents causing injuries are increasing.",
-        "ja": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。",
-        "ko": "최근 일본 여러 지역에서 곰이 나타나 사람이 다치는 사고가 늘고 있습니다.",
-        "vi": "Gần đây, gấu đã xuất hiện ở nhiều nơi tại Nhật Bản, và số vụ tai nạn làm người bị thương đang gia tăng.",
-        "th": "ช่วงนี้มีหมีปรากฏตัวในหลายพื้นที่ของญี่ปุ่น และอุบัติเหตุที่ทำให้คนได้รับบาดเจ็บกำลังเพิ่มขึ้น",
-        "id": "Baru-baru ini, beruang muncul di berbagai tempat di Jepang, dan kecelakaan yang menyebabkan orang terluka semakin meningkat."
+        "zh-CN": "现在，互联网正在保护重要的信息。",
+        "zh-TW": "現在，網際網路正在保護重要的資訊。",
+        "en": "Now, the internet is protecting important information.",
+        "ja": "いま、インターネットはたいせつなじょうほうをまもっています。",
+        "ko": "지금 인터넷은 중요한 정보를 보호하고 있습니다.",
+        "vi": "Hiện tại, internet đang bảo vệ thông tin quan trọng.",
+        "th": "ตอนนี้อินเทอร์เน็ตกำลังปกป้องข้อมูลสำคัญอยู่",
+        "id": "Sekarang, internet sedang melindungi informasi penting."
       },
       "start": 0.05,
-      "end": 7.472
+      "end": 5.441
     },
     {
-      "ja": "そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。",
-      "ruby": "そこで、<ruby>町<rt>まち</rt></ruby>や<ruby>市<rt>し</rt></ruby>で<ruby>働<rt>はたら</rt></ruby>く「ガバメントハンター」という<ruby>特別<rt>とくべつ</rt></ruby>な<ruby>専門家<rt>せんもんか</rt></ruby>が<ruby>必要<rt>ひつよう</rt></ruby>になっています。",
-      "cn": "因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。",
+      "ja": "しかし、あたらしいコンピューターで、その暗号がよまれてしまうおそれがあります。",
+      "ruby": "しかし、あたらしいコンピューターで、その<ruby>暗号<rt>あんごう</rt></ruby>がよまれてしまうおそれがあります。",
+      "cn": "但是，使用新型计算机，这些密码可能会被读取。",
       "translations": {
-        "zh-CN": "因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。",
-        "zh-TW": "因此，在城鎮和城市裡工作的名為「政府獵人」的特殊專家變得十分必要。",
-        "en": "Therefore, special experts called 'Government Hunters' working for towns and cities have become necessary.",
-        "ja": "そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。",
-        "ko": "그래서 마을이나 시에서 일하는 '정부 헌터'라는 특별한 전문가가 필요해지고 있습니다.",
-        "vi": "Do đó, các chuyên gia đặc biệt được gọi là 'thợ săn chính phủ' làm việc tại các thị trấn và thành phố đang trở nên cần thiết.",
-        "th": "ดังนั้น ผู้เชี่ยวชาญพิเศษที่เรียกว่า 'นักล่าของรัฐ' ซึ่งทำงานให้เมืองและเทศบาลจึงมีความจำเป็นมากขึ้น",
-        "id": "Oleh karena itu, ahli khusus yang disebut 'pemburu pemerintah' yang bekerja untuk kota dan daerah menjadi sangat dibutuhkan."
+        "zh-CN": "但是，使用新型计算机，这些密码可能会被读取。",
+        "zh-TW": "但是，使用新型電腦，這些密碼可能會被讀取。",
+        "en": "However, with new computers, there is a risk that the encryption may be read.",
+        "ja": "しかし、あたらしいコンピューターで、そのあんごうがよまれてしまうおそれがあります。",
+        "ko": "하지만 새로운 컴퓨터로 그 암호가 읽힐 위험이 있습니다.",
+        "vi": "Tuy nhiên, với máy tính mới, có nguy cơ mã hóa đó có thể bị đọc.",
+        "th": "อย่างไรก็ตาม ด้วยคอมพิวเตอร์ใหม่ อาจมีความเสี่ยงที่การเข้ารหัสจะถูกอ่านได้",
+        "id": "Namun, dengan komputer baru, ada risiko enkripsi tersebut dapat dibaca."
       },
-      "start": 7.822,
-      "end": 15.753
+      "start": 5.791,
+      "end": 13.262
     },
     {
-      "ja": "環境省は、この仕事をする人について新しい考え方を発表しました。",
-      "ruby": "<ruby>環境省<rt>かんきょうしょう</rt></ruby>は、この<ruby>仕事<rt>しごと</rt></ruby>をする<ruby>人<rt>ひと</rt></ruby>について<ruby>新<rt>あたら</rt></ruby>しい<ruby>考<rt>かんが</rt></ruby>え<ruby>方<rt>かた</rt></ruby>を<ruby>発表<rt>はっぴょう</rt></ruby>しました。",
-      "cn": "环境省针对从事这项工作的人提出了新的指示与要求。",
+      "ja": "そのため、日本はあんぜんなあたらしい暗号をつくることを決めました。",
+      "ruby": "そのため、<ruby>日本<rt>にほん</rt></ruby>はあんぜんなあたらしい<ruby>暗号<rt>あんごう</rt></ruby>をつくることを<ruby>決<rt>き</rt></ruby>めました。",
+      "cn": "因此，日本决定制作安全的新密码。",
       "translations": {
-        "zh-CN": "环境省针对从事这项工作的人提出了新的指示与要求。",
-        "zh-TW": "環境省針對從事這項工作的人提出了新的指示與要求。",
-        "en": "The Ministry of the Environment has announced a new guideline regarding people who do this work.",
-        "ja": "環境省は、この仕事をする人について新しい考え方を発表しました。",
-        "ko": "환경성은 이 일을 하는 사람에 대해 새로운 기준과 방향성을 발표했습니다.",
-        "vi": "Bộ Môi trường đã công bố quan điểm mới về những người làm công việc này.",
-        "th": "กระทรวงสิ่งแวดล้อมได้ประกาศแนวคิดใหม่เกี่ยวกับผู้ที่จะมาทำหน้าที่นี้",
-        "id": "Kementerian Lingkungan Hidup telah mengumumkan pandangan baru mengenai orang yang melakukan pekerjaan ini."
+        "zh-CN": "因此，日本决定制作安全的新密码。",
+        "zh-TW": "因此，日本決定製作安全的密碼。",
+        "en": "Therefore, Japan decided to create a safe new encryption.",
+        "ja": "そのため、にほんはあんぜんなあたらしいあんごうをつくることをきめました。",
+        "ko": "따라서 일본은 안전한 새로운 암호를 만들기로 결정했습니다.",
+        "vi": "Do đó, Nhật Bản đã quyết định tạo ra một mã hóa mới an toàn.",
+        "th": "ดังนั้น ญี่ปุ่นจึงตัดสินใจสร้างการเข้ารหัสใหม่ที่ปลอดภัย",
+        "id": "Oleh karena itu, Jepang memutuskan untuk membuat enkripsi baru yang aman."
       },
-      "start": 16.103,
-      "end": 23.394
+      "start": 13.612,
+      "end": 20.171
     },
     {
-      "ja": "ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。",
-      "ruby": "ガバメントハンターは、クマを<ruby>捕<rt>つか</rt></ruby>まえることだけでなく、クマが<ruby>町<rt>まち</rt></ruby>に<ruby>来<rt>こ</rt></ruby>ないようにする<ruby>対策<rt>たいさく</rt></ruby>も<ruby>大切<rt>たいせつ</rt></ruby>です。",
-      "cn": "政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。",
+      "ja": "みんなが安心していインターネットをつかえるようになります。",
+      "ruby": "みんなが<ruby>安心<rt>あんしん</rt></ruby>してインターネットをつかえるようになります。",
+      "cn": "大家将能够安心地使用互联网。",
       "translations": {
-        "zh-CN": "政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。",
-        "zh-TW": "政府獵人不僅要捕獲黑熊，防止黑熊進入城鎮的防護對策也非常重要。",
-        "en": "For government hunters, not only capturing bears but also taking measures to prevent bears from coming into towns is important.",
-        "ja": "ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。",
-        "ko": "정부 헌터는 곰을 잡는 것뿐만 아니라, 곰이 마을에 오지 않도록 하는 대책도 중요합니다.",
-        "vi": "Đối với thợ săn chính phủ, không chỉ việc bắt gấu mà việc thực hiện biện pháp ngăn gấu đến thị trấn cũng rất quan trọng.",
-        "th": "สำหรับนักล่าของรัฐ ไม่เพียงแต่การจับหมีเท่านั้น แต่มาตรการป้องกันไม่ให้หมีเข้ามาในเมืองก็มีความสำคัญเช่นกัน",
-        "id": "Bagi pemburu pemerintah, tidak hanya menangkap beruang, tetapi tindakan pencegahan agar beruang tidak datang ke kota juga sangat penting."
+        "zh-CN": "大家将能够安心地使用互联网。",
+        "zh-TW": "大家將能夠安心地使用網際網路。",
+        "en": "Everyone will come to be able to use the internet with peace of mind.",
+        "ja": "みんながかんしんしてインターネットをつかえるようになります。",
+        "ko": "모두가 안심하고 인터넷을 사용할 수 있게 됩니다.",
+        "vi": "Mọi người sẽ có thể sử dụng internet một cách an tâm.",
+        "th": "ทุกคนจะสามารถใช้อินเทอร์เน็ตได้อย่างสบายใจ",
+        "id": "Semua orang akan dapat menggunakan internet dengan tenang."
       },
-      "start": 23.744,
-      "end": 32.619
-    },
-    {
-      "ja": "これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。",
-      "ruby": "これからは、クマの<ruby>行動<rt>こうどう</rt></ruby>をよく<ruby>調<rt>しら</rt></ruby>べて、<ruby>安全<rt>あんぜん</rt></ruby>に<ruby>生活<rt>せいかつ</rt></ruby>できるように<ruby>守<rt>まも</rt></ruby>ることが<ruby>期待<rt>きたい</rt></ruby>されています。",
-      "cn": "今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。",
-      "translations": {
-        "zh-CN": "今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。",
-        "zh-TW": "今後人們期待他們能夠仔細研究黑熊的行為，保護大家實現安全生活。",
-        "en": "From now on, they are expected to carefully study bear behavior and protect residents so that everyone can live safely.",
-        "ja": "これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。",
-        "ko": "앞으로는 곰의 행동을 잘 조사하여 안전하게 생활할 수 있도록 지키는 것이 기대되고 있습니다.",
-        "vi": "Từ nay trở đi, họ được kỳ vọng sẽ nghiên cứu kỹ hành vi của gấu và bảo vệ cư dân để mọi người có thể sống safe.",
-        "th": "จากนี้ไป คาดหวังว่าพวกเขาจะศึกษาพฤติกรรมของหมีอย่างละเอียด และช่วยปกป้องเพื่อให้ผู้คนดำเนินชีวิตได้อย่างปลอดภัย",
-        "id": "Ke depannya, mereka diharapkan dapat mempelajari perilaku beruang dengan baik dan melindungi warga agar dapat hidup dengan aman."
-      },
-      "start": 32.969,
-      "end": 41.692
-    },
-    {
-      "ja": "各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
-      "ruby": "<ruby>各自治体<rt>かくじちたい</rt></ruby>は、このような<ruby>専門家<rt>せんもんか</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やして、<ruby>安全<rt>あんぜん</rt></ruby>な<ruby>町<rt>まち</rt></ruby>を<ruby>作<rt>つく</rt></ruby>ろうとしています。",
-      "cn": "各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
-      "translations": {
-        "zh-CN": "各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
-        "zh-TW": "各個地方政府正在試圖增加這類專家，努力建設安全的城鎮。",
-        "en": "Local governments are trying to increase such experts to create safe towns.",
-        "ja": "各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
-        "ko": "각 지자체는 이러한 전문가를 늘려서 안전한 마을을 만들려고 하고 있습니다.",
-        "vi": "Các chính quyền địa phương đang cố gắng tăng cường các chuyên gia như vậy để xây dựng thị trấn an toàn.",
-        "th": "องค์กรปกครองส่วนท้องถิ่นต่างๆ กำลังพยายามเพิ่มผู้เชี่ยวชาญเหล่านี้เพื่อสร้างเมืองที่ปลอดภัย",
-        "id": "Pemerintah daerah setempat berusaha meningkatkan jumlah ahli seperti ini untuk menciptakan kota yang aman."
-      },
-      "start": 42.042,
-      "end": 49.528
+      "start": 20.521,
+      "end": 25.888
     }
   ],
   "vocab": [
     {
-      "word": "事故",
-      "reading": "じこ",
-      "meaning": "事故，意外",
+      "word": "情報",
+      "reading": "じょうほう",
+      "meaning": "信息",
       "meaning_i18n": {
-        "zh-CN": "事故，意外",
-        "zh-TW": "事故，意外",
-        "en": "accident",
-        "ja": "事故、思いがけない出来事",
-        "ko": "사고",
-        "vi": "tai nạn",
-        "th": "อุบัติเหตุ",
-        "id": "kecelakaan"
+        "zh-CN": "信息",
+        "zh-TW": "資訊",
+        "en": "information",
+        "ja": "じょうほう",
+        "ko": "정보",
+        "vi": "thông tin",
+        "th": "ข้อมูล",
+        "id": "informasi"
       },
-      "level": "N4"
+      "level": "N5"
     },
     {
-      "word": "専門家",
-      "reading": "せんもんか",
-      "meaning": "专家",
+      "word": "暗号",
+      "reading": "あんごう",
+      "meaning": "密码",
       "meaning_i18n": {
-        "zh-CN": "专家",
-        "zh-TW": "專家",
-        "en": "expert, specialist",
-        "ja": "専門の知識や技術を持つ人",
-        "ko": "전문가",
-        "vi": "chuyên gia",
-        "th": "ผู้เชี่ยวชาญ",
-        "id": "pakar, ahli"
+        "zh-CN": "密码",
+        "zh-TW": "密碼",
+        "en": "encryption / code",
+        "ja": "あんごう",
+        "ko": "암호",
+        "vi": "mật mã",
+        "th": "รหัส",
+        "id": "sandi"
       },
-      "level": "N4"
-    },
-    {
-      "word": "発表",
-      "reading": "はっぴょう",
-      "meaning": "发表，公布",
-      "meaning_i18n": {
-        "zh-CN": "发表，公布",
-        "zh-TW": "發表，公布",
-        "en": "announcement, presentation",
-        "ja": "公に知らせること",
-        "ko": "발표",
-        "vi": "thông báo, công bố",
-        "th": "การประกาศ, การแถลง",
-        "id": "pengumuman, publikasi"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "捕まえる",
-      "reading": "つかまえる",
-      "meaning": "抓住，捕获",
-      "meaning_i18n": {
-        "zh-CN": "抓住，捕获",
-        "zh-TW": "抓住，捕獲",
-        "en": "to catch, to arrest",
-        "ja": "逃げないように押さえる、捕獲する",
-        "ko": "잡다, 포획하다",
-        "vi": "bắt, tóm",
-        "th": "จับ",
-        "id": "menangkap"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "対策",
-      "reading": "たいさく",
-      "meaning": "对策，对付方法",
-      "meaning_i18n": {
-        "zh-CN": "对策，对付方法",
-        "zh-TW": "對策，對付方法",
-        "en": "countermeasure, remedy",
-        "ja": "問題に対処する方法",
-        "ko": "대책",
-        "vi": "biện pháp, đối sách",
-        "th": "มาตรการ",
-        "id": "tindakan pencegahan, langkah"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "行動",
-      "reading": "こうどう",
-      "meaning": "行动，举止",
-      "meaning_i18n": {
-        "zh-CN": "行动，举止",
-        "zh-TW": "行動，舉止",
-        "en": "action, behavior",
-        "ja": "動くこと、行い",
-        "ko": "행동",
-        "vi": "hành động",
-        "th": "พฤติกรรม, การกระทำ",
-        "id": "tindakan, perilaku"
-      },
-      "level": "N4"
+      "level": "N5"
     },
     {
       "word": "安全",
@@ -232,78 +134,126 @@
       "meaning_i18n": {
         "zh-CN": "安全",
         "zh-TW": "安全",
-        "en": "safety, security",
-        "ja": "危険がないこと",
+        "en": "safe",
+        "ja": "あんぜん",
         "ko": "안전",
         "vi": "an toàn",
         "th": "ปลอดภัย",
-        "id": "aman, keselamatan"
+        "id": "aman"
       },
-      "level": "N4"
+      "level": "N5"
+    },
+    {
+      "word": "決める",
+      "reading": "きめる",
+      "meaning": "决定",
+      "meaning_i18n": {
+        "zh-CN": "决定",
+        "zh-TW": "決定",
+        "en": "to decide",
+        "ja": "きめる",
+        "ko": "결정하다",
+        "vi": "quyết định",
+        "th": "ตัดสินใจ",
+        "id": "memutuskan"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "安心",
+      "reading": "あんしん",
+      "meaning": "安心",
+      "meaning_i18n": {
+        "zh-CN": "安心",
+        "zh-TW": "安心",
+        "en": "relief / peace of mind",
+        "ja": "あんしん",
+        "ko": "안심",
+        "vi": "an tâm",
+        "th": "สบายใจ",
+        "id": "tenang"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "使う",
+      "reading": "つかう",
+      "meaning": "使用",
+      "meaning_i18n": {
+        "zh-CN": "使用",
+        "zh-TW": "使用",
+        "en": "to use",
+        "ja": "つかう",
+        "ko": "사용하다",
+        "vi": "sử dụng",
+        "th": "ใช้",
+        "id": "menggunakan"
+      },
+      "level": "N5"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜だけでなく（〜も）",
-      "meaning": "不仅……而且（也）……",
+      "pattern": "〜ようになる",
+      "meaning": "变得能够……",
       "meaning_i18n": {
-        "zh-CN": "不仅……而且（也）……",
-        "zh-TW": "不僅……而且（也）……",
-        "en": "not only... but also...",
-        "ja": "〜だけでなく、さらに〜も",
-        "ko": "~뿐만 아니라 (~도)",
-        "vi": "không chỉ... mà còn...",
-        "th": "ไม่เพียงแต่... เท่านั้น (แต่ยัง... อีกด้วย)",
-        "id": "tidak hanya... tetapi juga..."
+        "zh-CN": "变得能够……",
+        "zh-TW": "變得能夠……",
+        "en": "to come to be able to do...",
+        "ja": "〜という状態に変わる",
+        "ko": "~하게 되다",
+        "vi": "trở nên có thể...",
+        "th": "กลายเป็นสามารถ...",
+        "id": "mulai bisa..."
       },
-      "example": "彼（かれ）は日本語（にほんご）だけでなく、英語（えいご）も話（はな）せます。"
+      "example": "みんなが安心していインターネットをつかえるようになります。"
     },
     {
-      "pattern": "〜ようにする",
-      "meaning": "努力做到…… / 尽量做到……",
+      "pattern": "〜てしまう",
+      "meaning": "……掉（表示完成或遗憾）",
       "meaning_i18n": {
-        "zh-CN": "努力做到…… / 尽量做到……",
-        "zh-TW": "努力做到…… / 儘量做到……",
-        "en": "to try to / make sure to do...",
-        "ja": "意識してそうなるように努力する",
-        "ko": "~하도록 하다 (effort/habit)",
-        "vi": "cố gắng làm gì...",
-        "th": "พยายามที่จะ...",
-        "id": "berusaha untuk / mengusahakan agar..."
+        "zh-CN": "……掉（表示完成或遗憾）",
+        "zh-TW": "……掉（表示完成或遺憾）",
+        "en": "to do something completely / unfortunately",
+        "ja": "動作の完了や残念な気持ちを表す",
+        "ko": "~해 버리다",
+        "vi": "làm mất / làm xong",
+        "th": "...เสียแล้ว / ...and...",
+        "id": "...saja / ...terlanjur"
       },
-      "example": "毎日（まいにち）野菜（やさい）を食（た）べるようにしています。"
+      "example": "その暗号がよまれてしまうおそれがあります。"
     }
   ],
   "quiz": [
     {
-      "question": "ガバメントハンターの仕事について、環境省はどのように説明しましたか。",
+      "question": "日本为什么要制作新的暗号？",
       "options": [
-        "クマを捕まえることだけが仕事です。",
-        "クマを捕まえることと、クマが町に来ないようにする対策の両方が大切です。",
-        "クマの写真を撮ることが一番大切です。",
-        "町の人にクマの危険さを教えることだけを行います。"
+        "因为旧暗号不好用",
+        "因为新型计算机可能会读取旧暗号",
+        "因为大家不想用互联网了",
+        "因为电脑太贵了"
       ],
       "answer_index": 1,
-      "explanation": "根据文章第4句“ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です”，政府猎人的任务不仅是捕获黑熊，预防黑熊来到城镇的对策也很重要。因此选项2正确。",
+      "explanation": "文章第二句提到“使用新型计算机，这些密码可能会被读取”，所以需要制作安全的新密码。",
       "explanation_i18n": {
-        "zh-CN": "根据文章第4句“ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です”，政府猎人的任务不仅是捕获黑熊，预防黑熊来到城镇的对策也很重要。因此选项2正确。",
-        "zh-TW": "根據文章第4句「ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です」，政府獵人的任務不僅是捕獲黑熊，預防黑熊來到城鎮的對策也很重要。因此選項2正確。",
-        "en": "According to the 4th sentence, government hunters need to not only capture bears but also implement prevention measures to keep bears away from towns. Option 2 is correct.",
-        "ja": "本文の4文目に「クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です」とあるため、選択肢2が正しいです。",
-        "ko": "본문의 4번째 문장에 '곰을 잡는 것뿐만 아니라 마을에 오지 않도록 하는 대책도 중요하다'고 적혀 있으므로 2번 선택지가 정답입니다.",
-        "vi": "Theo câu thứ 4, công việc không chỉ là bắt gấu mà biện pháp ngăn gấu đến thị trấn cũng rất quan trọng. Do đó đáp án 2 đúng.",
-        "th": "ตามประโยคที่ 4 ระบุว่านอกจากจับหมีแล้ว มาตรการป้องกันไม่ให้หมีเข้าเมืองก็สำคัญเช่นกัน ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
-        "id": "Berdasarkan kalimat ke-4, tugas pemburu pemerintah tidak hanya menangkap beruang tetapi juga melakukan pencegahan agar beruang tidak masuk kota. Pilihan 2 benar."
+        "zh-CN": "文章第二句提到“使用新型计算机，这些密码可能会被读取”，所以需要制作安全的新密码。",
+        "zh-TW": "文章第二句提到“使用新型電腦，這些密碼可能會被讀取”，所以需要製作安全的新密碼。",
+        "en": "The second sentence mentions that with new computers, encryption might be read, so new safe encryption is needed.",
+        "ja": "文章の2番目で、新しいコンピューターで暗号が読まれてしまうおそれがあると述べています。",
+        "ko": "본문 두 번째 문장에서 새로운 컴퓨터로 암호가 읽힐 위험이 있다고 언급하고 있습니다.",
+        "vi": "Câu thứ hai của bài viết đề cập rằng với máy tính mới, mã hóa có thể bị đọc, vì vậy cần mã hóa mới an toàn.",
+        "th": "ประโยคที่สองของบทความระบุว่าด้วยคอมพิวเตอร์ใหม่ การเข้ารหัสอาจถูกอ่านได้ จึงจำเป็นต้องมีการเข้ารหัสใหม่",
+        "id": "Kalimat kedua artikel menyebutkan bahwa dengan komputer baru, enkripsi dapat dibaca, sehingga diperlukan enkripsi baru yang aman."
       }
     }
   ],
-  "date": "2026-12-15",
-  "jp_text": "最近、日本のいろいろな場所でクマが出て、人がけがをする事故が増えています。そこで、町や市で働く「ガバメントハンター」という特別な専門家が必要になっています。環境省は、この仕事をする人について新しい考え方を発表しました。ガバメントハンターは、クマを捕まえることだけでなく、クマが町に来ないようにする対策も大切です。これからは、クマの行動をよく調べて、安全に生活できるように守ることが期待されています。各自治体は、このような専門家を増やして、安全な町を作ろうとしています。",
-  "cn_text": "最近，在日本的许多地方都出现了黑熊，导致有人受伤的事故正在增加。因此，在城镇和城市里工作的名为“政府猎人”的特殊专家变得十分必要。环境省针对从事这项工作的人提出了新的指示与要求。政府猎人不仅要捕获黑熊，防止黑熊进入城镇的防护对策也非常重要。今后人们期待他们能够仔细研究黑熊的行为，保护大家实现安全生活。各个地方政府正在试图增加这类专家，努力建设安全的城镇。",
-  "source_title": "クマ被害対策 環境省 ガバメントハンターの人材像を初めて示す",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261214de91270",
+  "date": "2026-12-16",
+  "jp_text": "いま、インターネットはたいせつな情報をまもっています。しかし、あたらしいコンピューターで、その暗号がよまれてしまうおそれがあります。そのため、日本はあんぜんなあたらしい暗号をつくることを決めました。みんなが安心していインターネットをつかえるようになります。",
+  "cn_text": "现在，互联网正在保护重要的信息。但是，使用新型计算机，这些密码可能会被读取。因此，日本决定制作安全的新密码。大家将能够安心地使用互联网。",
+  "source_title": "日本参加の国際団体 ブロックチェーンの次世代暗号移行加速へ",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261215de91549",
   "bili_safe": true,
-  "youtube_id": "jZXdvzLoyGc",
-  "bvid": "BV13fUczaEwz",
-  "audio_path": "audio/2026-12-15.mp3"
+  "youtube_id": "-QhO1juxuMg",
+  "bvid": null,
+  "audio_path": "audio/2026-12-16.mp3"
 }
