@@ -147,7 +147,7 @@ def rewrite_for_jlpt(topic: dict, date_str: str, target_level: str) -> dict:
 2. 难度规范（JLPT {target_level}）：{prof['guide']}
 3. 提供带 HTML <ruby> 标签的完整假名注音版本，格式如：<ruby>天気<rt>てんき</rt></ruby>。
 4. 提炼 6~8 个核心词汇（含读音、JLPT 等级与 8 国语言释义 meaning_i18n，词汇难度以 {target_level} 为主）和 2 个 {target_level} 核心语法点（含 pattern、8 国语言说明 meaning_i18n、例句）。
-5. 设计 1~2 道仿 JLPT {target_level} 阅读理解四选一选择题（quiz），含题干、选项、正确选项索引与 8 国语言解析 explanation_i18n。
+5. 设计 1~2 道仿 JLPT {target_level} 阅读理解四选一选择题（quiz），含题干、选项、正确选项索引与 8 国语言解析 explanation_i18n。【硬性要求】quiz 中的 "question" 和 "options" 必须 100% 使用纯日语编写（符合 JLPT 真题风格，严禁出现任何中文或英文句子！），仅 "explanation_i18n" 使用 8 国语言。
 6. 标题 title_i18n、导读 summary_i18n、每句 translations 必须完整覆盖全部 8 国语言键值（{langs_str}，不可留空），其中 ja 可提供やさしい日本語説明，同时保留 title (zh-CN)、summary (zh-CN)、每句 cn 字段兼容老系统。
 7. 严格输出 JSON（"level" 字段必须为 "{target_level}"）：
 {{
@@ -185,8 +185,8 @@ def rewrite_for_jlpt(topic: dict, date_str: str, target_level: str) -> dict:
   ],
   "quiz": [
     {{
-      "question": "本文の内容と合っているものはどれですか。",
-      "options": ["選択肢A", "選択肢B", "選択肢C", "選択肢D"],
+      "question": "本文の内容と合っているものはどれですか。（必ず自然な日本語のみで書くこと）",
+      "options": ["日本語の選択肢A", "日本語の選択肢B", "日本語の選択肢C", "日本語の選択肢D"],
       "answer_index": 0,
       "explanation": "中文解析说明正误理由。",
       "explanation_i18n": {{"zh-CN": "...", "zh-TW": "...", "en": "...", "ja": "...", "ko": "...", "vi": "...", "th": "...", "id": "..."}}
@@ -194,6 +194,26 @@ def rewrite_for_jlpt(topic: dict, date_str: str, target_level: str) -> dict:
   ]
 }}"""
     article = call_llm_json(system_prompt, json.dumps(topic, ensure_ascii=False))
+    # 防呆校验：确保 quiz 题干与选项 100% 为纯日语（防止部分模型误用中文出题）
+    zh_only_re = re.compile(r"[为因这们没么吗个让说读还进计网电过对从时种将把给被里后吗呢啊呀]")
+    kana_re = re.compile(r"[\u3040-\u30ff]")
+    def _quiz_needs_ja_fix(qs: list) -> bool:
+        for q in qs or []:
+            texts = [str(q.get("question", ""))] + [str(o) for o in (q.get("options") or [])]
+            for t in texts:
+                if not t or not kana_re.search(t) or zh_only_re.search(t):
+                    return True
+        return False
+    if _quiz_needs_ja_fix(article.get("quiz")):
+        print("检测到 quiz 含非日语文本，正在自动修正为纯日语题干与选项…")
+        fix_prompt = (
+            f"你是 JLPT {target_level} 出题老师。请将下面 quiz 数组中的每一道题的 question 和 options "
+            f"严格改写为 100% 自然纯日语（适合 JLPT {target_level}，严禁出现任何中文或英文），"
+            f"保持 answer_index 与 explanation / explanation_i18n 含义完全一致。只输出 JSON：{{\"quiz\": [...]}}。"
+        )
+        fixed = call_llm_json(fix_prompt, json.dumps({"jp_article": "".join(s["ja"] for s in article.get("sentences", [])), "quiz": article.get("quiz", [])}, ensure_ascii=False))
+        if isinstance(fixed.get("quiz"), list) and fixed["quiz"] and not _quiz_needs_ja_fix(fixed["quiz"]):
+            article["quiz"] = fixed["quiz"]
     article["level"] = target_level
     article["date"] = date_str
     article["jp_text"] = "".join(s["ja"] for s in article["sentences"])
