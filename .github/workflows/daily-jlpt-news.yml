@@ -164,6 +164,7 @@ jobs:
           rm -f cookies.json
 
       - name: 8. 归档历史记录与索引并提交部署
+        id: publish
         if: steps.guard.outputs.should_run == 'true'
         run: |
           python - << 'PY'
@@ -197,6 +198,32 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           mkdir -p data/audio
           git add data/latest.json data/index.json data/history/ data/audio/
-          git commit -m "chore(news): publish daily JLPT news $(date -u +%Y-%m-%d)" || exit 0
+          if git diff --cached --quiet; then
+            echo "No new or updated news URLs in this run; skipping commit/push and IndexNow."
+            echo "published=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "chore(news): publish daily JLPT news $(date -u +%Y-%m-%d)"
           git pull --rebase origin main || true
-          git push || (git pull --rebase origin main && git push)
+          if ! git push; then
+            git pull --rebase origin main
+            git push
+          fi
+          echo "published=true" >> "$GITHUB_OUTPUT"
+          echo "date=$(python3 -c 'import json; print(json.load(open("data/latest.json"))["date"])')" >> "$GITHUB_OUTPUT"
+
+      - name: 9. 推送 IndexNow（仅发布上线成功后）
+        if: success() && steps.guard.outputs.should_run == 'true' && steps.publish.outputs.published == 'true'
+        continue-on-error: true
+        env:
+          INDEXNOW_KEY: "88fef51472a3957ca61e517074b66544"
+        run: |
+          python3 scripts/indexnow_push.py \
+            --date "${{ steps.publish.outputs.date }}" \
+            --base-url "https://jlpt.toolyoyo.com" \
+            --host "jlpt.toolyoyo.com" \
+            --wait-seconds 360
+
+      - name: 9.1 IndexNow 无更新跳过提示
+        if: steps.guard.outputs.should_run == 'true' && steps.publish.outputs.published != 'true'
+        run: echo "No new or updated news URLs in this run; IndexNow submission skipped."
