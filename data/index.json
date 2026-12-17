@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "利用二氧化碳制造塑料的新技术",
+    "title_ja": "二酸化炭素からプラスチックを作る新しい技術が開発される",
+    "title_i18n": {
+      "zh-CN": "利用二氧化碳制造塑料的新技术",
+      "zh-TW": "利用二氧化碳製造塑膠的新技術",
+      "zh-EN": "New technology developed to make plastic from carbon dioxide",
+      "ja": "二酸化炭素からプラスチックを作る新しい技術が開発される",
+      "ko": "이산화탄소로 플라스틱을 만드는 신기술 개발",
+      "vi": "Phát triển công nghệ mới làm nhựa từ carbon dioxide",
+      "th": "เทคโนโลยีใหม่ในการผลิตพลาสติกจากคาร์บอนไดออกไซด์",
+      "id": "Teknologi baru untuk membuat plastik dari karbon dioksida"
+    },
+    "level": "N3",
+    "category": "科技生活",
+    "source_title": "二酸化炭素を使ってプラスチックをつくる新技術 理研など",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261218de93410",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-17",
     "title": "日本火星探査机MMX首次成功拍摄火星影像",
     "title_ja": "火星探査機「MMX」が撮影した初めての火星画像が公開",
