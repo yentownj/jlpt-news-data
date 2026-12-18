@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-19",
+    "title": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
+    "title_ja": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
+    "title_i18n": {
+      "zh-CN": "新海诚导演宣布将于明年上映新作动画电影《窗》",
+      "zh-TW": "新海誠導演宣佈將於明年上映新作動畫電影《窗》",
+      "en": "Director Makoto Shinkai announces new animated film 'Window' for next year release",
+      "ja": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
+      "ko": "신카이 마코토 감독이 신작 애니메이션 영화 '창문'을 내년 개봉한다고 발표",
+      "vi": "Đạo diễn Makoto Shinkai công bố phim hoạt hình mới 'Cửa sổ' sẽ ra mắt vào năm tới",
+      "th": "ผู้กำกับมา코โตะ ชินไค ประกาศภาพยนตร์อนิเมชันเรื่องใหม่ 'หน้าต่าง' เข้าฉายปีหน้า",
+      "id": "Sutradara Makoto Shinkai mengumumkan film animasi baru 'Jendela' rilis tahun depan"
+    },
+    "level": "N1",
+    "category": "文化娱乐",
+    "source_title": "新海誠監督の新作アニメ映画 タイトルは「窓」来年公開予定",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261217de93109",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-18",
     "title": "利用二氧化碳制造塑料的新技术",
     "title_ja": "二酸化炭素からプラスチックを作る新しい技術が開発される",
