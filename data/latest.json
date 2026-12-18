@@ -61,7 +61,7 @@
     },
     {
       "ja": "従来の方法に比べてコストを大幅に抑えることが可能になり、製造時の環境負担も減るおかげで注目を集めています。",
-      "ruby": "<ruby>従前<rt>じゅうぜん</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べてコストを<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>抑<rt>おさ</rt></ruby>えることが<ruby>可能<rt>かのう</rt></ruby>になり、<ruby>製造時<rt>せいぞうじ</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby><ruby>負担<rt>ふたん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>るおかげで<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
+      "ruby": "<ruby>従来<rt>じゅうらい</rt></ruby>の<ruby>方法<rt>ほうほう</rt></ruby>に<ruby>比<rt>くら</rt></ruby>べてコストを<ruby>大幅<rt>おおはば</rt></ruby>に<ruby>抑<rt>おさ</rt></ruby>えることが<ruby>可能<rt>かのう</rt></ruby>になり、<ruby>製造時<rt>せいぞうじ</rt></ruby>の<ruby>環境<rt>かんきょう</rt></ruby><ruby>負担<rt>ふたん</rt></ruby>も<ruby>減<rt>へ</rt></ruby>るおかげで<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めています。",
       "cn": "与以往的方法相比，它能够大幅降低成本，并且由于减少了制造时的环境负担而备受瞩目。",
       "translations": {
         "zh-CN": "与以往的方法相比，它能够大幅降低成本，并且由于减少了制造时的环境负担而备受瞩目。",
@@ -145,13 +145,13 @@
     },
     {
       "word": "従来",
-      "reading": "じゅうぜん",
+      "reading": "じゅうらい",
       "meaning": "以往、传统",
       "meaning_i18n": {
         "zh-CN": "以往、传统",
         "zh-TW": "以往、傳統",
         "en": "conventional / traditional",
-        "ja": "じゅうぜん",
+        "ja": "じゅうらい",
         "ko": "종전, 전통적",
         "vi": "truyền thống / trước đây",
         "th": "แต่เดิม / ดั้งเดิม",
