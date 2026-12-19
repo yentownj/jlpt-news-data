@@ -1,0 +1,259 @@
+{
+  "title": "关东地区迎来大雪天气",
+  "title_ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+  "title_i18n": {
+    "zh-CN": "关东地区迎来大雪天气",
+    "zh-TW": "關東地區迎來大雪天氣",
+    "en": "Heavy Snow Expected in Kanto Region",
+    "ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+    "ko": "간토 지방에 폭설 예상",
+    "vi": "Dự báo có tuyết rơi dày ở vùng Kanto",
+    "th": "คาดว่าจะมีหิมะตกหนักในภูมิภาคคันโต",
+    "id": "Salju Lebat Diperkirakan Turun di Wilayah Kanto"
+  },
+  "level": "N4",
+  "category": "科技生活",
+  "summary": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
+  "summary_i18n": {
+    "zh-CN": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
+    "zh-TW": "受低氣壓影響，關東甲信等地將迎來大雪，東京23區等平地也可能積雪，請注意交通安全。",
+    "en": "Due to low pressure, heavy snow is expected in Kanto and surrounding areas, with possible snow accumulation in Tokyo.",
+    "ja": "低気圧の影響で関東甲信などで大雪となり、東京でも積雪のおそれがあるため注意が必要です。",
+    "ko": "저기압의 영향으로 간토 지방 등에 폭설이 내리고 도쿄에도 눈이 쌓일 수 있어 주의가 필요합니다.",
+    "vi": "Do ảnh hưởng của áp thấp, tuyết rơi dày ở Kanto và có thể tích tụ ở Tokyo, cần chú ý an toàn giao thông.",
+    "th": "เนื่องจากหย่อมความกดอากาศต่ำ คาดว่าจะมีหิมะตกหนักในคันโต และอาจมีหิมะสะสมในโตเกียว",
+    "id": "Karena tekanan rendah, salju lebat diperkirakan turun di Kanto dan mungkin menumpuk di Tokyo."
+  },
+  "sentences": [
+    {
+      "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
+      "ruby": "あすから<ruby>関東<rt>かんとう</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。",
+      "cn": "从明天开始，关东地区的广阔范围内可能会下大雪。",
+      "translations": {
+        "zh-CN": "从明天开始，关东地区的广阔范围内可能会下大雪。",
+        "zh-TW": "從明天開始，關東地區的廣闊範圍内可能會下大雪。",
+        "en": "From tomorrow, heavy snow is likely to fall over a wide area of the Kanto region.",
+        "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
+        "ko": "내일부터 간토 지방의 넓은 범위에 폭설이 내릴 우려가 있습니다.",
+        "vi": "Từ ngày mai, có nguy cơ tuyết rơi dày trên diện rộng ở vùng Kanto.",
+        "th": "ตั้งแต่วันพรุ่งนี้ อาจมีหิมะตกหนักในพื้นที่กว้างของภูมิภาคคันโต",
+        "id": "Mulai besok, salju lebat kemungkinan akan turun di sebagian besar wilayah Kanto."
+      },
+      "start": 0.05,
+      "end": 6.042
+    },
+    {
+      "ja": "東京の都心でも雪が積もるかもしれません。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もるかもしれません。",
+      "cn": "连东京市中心也可能会积雪。",
+      "translations": {
+        "zh-CN": "连东京市中心也可能会积雪。",
+        "zh-TW": "連東京市中心也可能會積雪。",
+        "en": "Snow may accumulate even in central Tokyo.",
+        "ja": "東京の都心でも雪が積もるかもしれません。",
+        "ko": "도쿄 도심에도 눈이 쌓일 수 있습니다.",
+        "vi": "Tuyết có thể tích tụ ngay cả ở trung tâm Tokyo.",
+        "th": "หิมะอาจสะสมแม้กระทั่งในใจกลางเมืองโตเกียว",
+        "id": "Salju mungkin juga menumpuk di pusat kota Tokyo."
+      },
+      "start": 6.392,
+      "end": 10.947
+    },
+    {
+      "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>交通<rt>こうつう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れに<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+      "cn": "气象厅呼吁大家充分注意交通机关的混乱。",
+      "translations": {
+        "zh-CN": "气象厅呼吁大家充分注意交通机关的混乱。",
+        "zh-TW": "氣象廳呼籲大家充分注意交通機關的混亂。",
+        "en": "The Japan Meteorological Agency is urging people to be fully cautious of disruptions in transportation.",
+        "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
+        "ko": "기상청은 교통기관의 차질에 충분히 주의할 것을 당부하고 있습니다.",
+        "vi": "Cơ quan Khí tượng đang kêu gọi người dân chú ý đầy đủ đến việc gián đoạn giao thông.",
+        "th": "สำนักงานอุตุนิยมวิทยาขอให้ระมัดระวังการหยุดชะงักของการคมนาคมขนส่งอย่างเต็มที่",
+        "id": "Badan Meteorologi menyerukan agar berhati-hati terhadap gangguan transportasi."
+      },
+      "start": 11.297,
+      "end": 17.839
+    },
+    {
+      "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+      "ruby": "<ruby>外出<rt>がいしゅつ</rt></ruby>する<ruby>時<rt>とき</rt></ruby>は<ruby>足元<rt>あしもと</rt></ruby>にきをつけて、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>をもちましょう。",
+      "cn": "外出时请注意脚下安全，并打出充裕的时间。",
+      "translations": {
+        "zh-CN": "外出时请注意脚下安全，并打出充裕的时间。",
+        "zh-TW": "外出時請注意腳下安全，並打出充裕的時間。",
+        "en": "When going out, watch your step and allow plenty of time.",
+        "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+        "ko": "외출할 때는 발조심하고 시간적 여유를 가립시다.",
+        "vi": "Khi ra ngoài hãy chú ý bước đi và chuẩn bị thời gian dư dả.",
+        "th": "เวลาออกไปข้างนอกให้ระวังการเดินและเผื่อเวลาไว้ให้มาก",
+        "id": "Saat bepergian, berhati-hatilah dengan langkah Anda dan sediakan waktu luang."
+      },
+      "start": 18.189,
+      "end": 24.453
+    }
+  ],
+  "vocab": [
+    {
+      "word": "大雪",
+      "reading": "おおゆき",
+      "meaning": "大雪",
+      "meaning_i18n": {
+        "zh-CN": "大雪",
+        "zh-TW": "大雪",
+        "en": "heavy snow",
+        "ja": "おおゆき",
+        "ko": "폭설",
+        "vi": "tuyết lớn",
+        "th": "หิมะตกหนัก",
+        "id": "salju lebat"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "積もる",
+      "reading": "つもる",
+      "meaning": "积聚、积雪",
+      "meaning_i18n": {
+        "zh-CN": "积聚、积雪",
+        "zh-TW": "積聚、積雪",
+        "en": "to pile up / accumulate",
+        "ja": "つもる",
+        "ko": "쌓이다",
+        "vi": "chất đống / tích tụ",
+        "th": "สะสม / ทับถม",
+        "id": "menumpuk"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "交通機関",
+      "reading": "こうつうきかん",
+      "meaning": "交通机关",
+      "meaning_i18n": {
+        "zh-CN": "交通机关",
+        "zh-TW": "交通機關",
+        "en": "transportation facilities",
+        "ja": "こうつうきかん",
+        "ko": "교통기관",
+        "vi": "phương tiện giao thông",
+        "th": "การคมนาคมขนส่ง",
+        "id": "sarana transportasi"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "注意する",
+      "reading": "ちゅういする",
+      "meaning": "注意",
+      "meaning_i18n": {
+        "zh-CN": "注意",
+        "zh-TW": "注意",
+        "en": "to be careful",
+        "ja": "ちゅういする",
+        "ko": "주의하다",
+        "vi": "chú ý",
+        "th": "ระมัดระวัง",
+        "id": "berhati-hati"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "外出する",
+      "reading": "がいしゅつする",
+      "meaning": "外出",
+      "meaning_i18n": {
+        "zh-CN": "外出",
+        "zh-TW": "外出",
+        "en": "to go out",
+        "ja": "がいしゅつする",
+        "ko": "외출하다",
+        "vi": "đi ra ngoài",
+        "th": "ออกไปข้างนอก",
+        "id": "pergi keluar"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "余裕",
+      "reading": "よゆう",
+      "meaning": "充裕、余地",
+      "meaning_i18n": {
+        "zh-CN": "充裕、余地",
+        "zh-TW": "充裕、餘地",
+        "en": "margin / surplus",
+        "ja": "よゆう",
+        "ko": "여유",
+        "vi": "sự dư dả",
+        "th": "ความใจเย็น / ความพร้อม",
+        "id": "kelonggaran"
+      },
+      "level": "N4"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜かもしれません",
+      "meaning": "也许……，可能会……",
+      "meaning_i18n": {
+        "zh-CN": "也许……，可能会……",
+        "zh-TW": "也許……，可能會……",
+        "en": "might / may do...",
+        "ja": "〜という可能性を表す",
+        "ko": "~일지도 모른다",
+        "vi": "có lẽ là...",
+        "th": "อาจจะ...",
+        "id": "mungkin..."
+      },
+      "example": "あしたは雨が降るかもしれません。"
+    },
+    {
+      "pattern": "〜ように呼びかけています",
+      "meaning": "呼吁（大家）……",
+      "meaning_i18n": {
+        "zh-CN": "呼吁（大家）……",
+        "zh-TW": "呼籲（大家）……",
+        "en": "appealing / urging to do...",
+        "ja": "〜するように人々に求める",
+        "ko": "~하도록 호소하고 있다",
+        "vi": "kêu gọi hãy...",
+        "th": "เรียกร้องให้...",
+        "id": "menyerukan untuk..."
+      },
+      "example": "警察はドライバーに安全運転をするよう呼びかけています。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "明日の天気と交通について、正しいものはどれですか。",
+      "options": [
+        "関東地方で大雪になり、雪が積もるおそれがある。",
+        "東京の都心では絶対に雪が降らない。",
+        "交通機関には全く影響がない。",
+        "外出する時は急いで走ったほうがいい。"
+      ],
+      "answer_index": 0,
+      "explanation": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
+      "explanation_i18n": {
+        "zh-CN": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
+        "zh-TW": "根據文章內容，關東地方大雪且可能會積雪，因此選項A正確。",
+        "en": "According to the article, heavy snow is expected in the Kanto region with possible accumulation, making option A correct.",
+        "ja": "記事によると、関東地方で大雪になり雪が積もるおそれがあるため、選択肢Aが正しいです。",
+        "ko": "기사에 따르면 간토 지방에 폭설이 내려 눈이 쌓일 우려가 있으므로 A가 정답입니다.",
+        "vi": "Theo bài viết, vùng Kanto có tuyết rơi dày và có khả năng tích tụ, nên đáp án A là đúng.",
+        "th": "ตามบทความ ภูมิภาคคันโตจะมีหิมะตกหนักและอาจมีหิมะสะสม ดังนั้นตัวเลือก A จึงถูกต้อง",
+        "id": "Menurut artikel, salju lebat diperkirakan turun di Kanto dengan kemungkinan menumpuk, jadi opsi A benar."
+      }
+    }
+  ],
+  "date": "2026-12-20",
+  "jp_text": "あすから関東地方の広い範囲で大雪になるおそれがあります。東京の都心でも雪が積もるかもしれません。気象庁は交通機関の乱れに十分注意するよう呼びかけています。外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+  "cn_text": "从明天开始，关东地区的广阔范围内可能会下大雪。连东京市中心也可能会积雪。气象厅呼吁大家充分注意交通机关的混乱。外出时请注意脚下安全，并打出充裕的时间。",
+  "source_title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+  "bili_safe": true,
+  "youtube_id": "uFicIBOJk5U",
+  "bvid": "BV1MCUnz5EgE",
+  "audio_path": "audio/2026-12-20.mp3"
+}

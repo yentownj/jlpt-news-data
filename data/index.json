@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-20",
+    "title": "关东地区迎来大雪天气",
+    "title_ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+    "title_i18n": {
+      "zh-CN": "关东地区迎来大雪天气",
+      "zh-TW": "關東地區迎來大雪天氣",
+      "en": "Heavy Snow Expected in Kanto Region",
+      "ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+      "ko": "간토 지방에 폭설 예상",
+      "vi": "Dự báo có tuyết rơi dày ở vùng Kanto",
+      "th": "คาดว่าจะมีหิมะตกหนักในภูมิภาคคันโต",
+      "id": "Salju Lebat Diperkirakan Turun di Wilayah Kanto"
+    },
+    "level": "N4",
+    "category": "科技生活",
+    "source_title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-19",
     "title": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
     "title_ja": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
