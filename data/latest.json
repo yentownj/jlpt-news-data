@@ -1,276 +1,259 @@
 {
-  "title": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
-  "title_ja": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
+  "title": "关东地区迎来大雪天气",
+  "title_ja": "関東地方で大雪のおそれ、交通の乱れに注意",
   "title_i18n": {
-    "zh-CN": "新海诚导演宣布将于明年上映新作动画电影《窗》",
-    "zh-TW": "新海誠導演宣佈將於明年上映新作動畫電影《窗》",
-    "en": "Director Makoto Shinkai announces new animated film 'Window' for next year release",
-    "ja": "新海誠監督が新作アニメ映画「窓」を来年公開へ",
-    "ko": "신카이 마코토 감독이 신작 애니메이션 영화 '창문'을 내년 개봉한다고 발표",
-    "vi": "Đạo diễn Makoto Shinkai công bố phim hoạt hình mới 'Cửa sổ' sẽ ra mắt vào năm tới",
-    "th": "ผู้กำกับมา코โตะ ชินไค ประกาศภาพยนตร์อนิเมชันเรื่องใหม่ 'หน้าต่าง' เข้าฉายปีหน้า",
-    "id": "Sutradara Makoto Shinkai mengumumkan film animasi baru 'Jendela' rilis tahun depan"
+    "zh-CN": "关东地区迎来大雪天气",
+    "zh-TW": "關東地區迎來大雪天氣",
+    "en": "Heavy Snow Expected in Kanto Region",
+    "ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+    "ko": "간토 지방에 폭설 예상",
+    "vi": "Dự báo có tuyết rơi dày ở vùng Kanto",
+    "th": "คาดว่าจะมีหิมะตกหนักในภูมิภาคคันโต",
+    "id": "Salju Lebat Diperkirakan Turun di Wilayah Kanto"
   },
-  "level": "N1",
-  "category": "文化娱乐",
-  "summary": "知名动画导演新海诚正式公布了备受瞩目的新作动画电影《窗》，并计划于明年正式上映。",
+  "level": "N4",
+  "category": "科技生活",
+  "summary": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
   "summary_i18n": {
-    "zh-CN": "知名动画导演新海诚正式公布了备受瞩目的新作动画电影《窗》，并计划于明年正式上映。",
-    "zh-TW": "知名動畫導演新海誠正式公佈了備受矚目的新作動畫電影《窗》，並計劃於明年正式上映。",
-    "en": "Renowned animation director Makoto Shinkai has officially announced his highly anticipated new animated film 'Window', scheduled for release next year.",
-    "ja": "著名なアニメーション監督の新海誠氏が、注目を集める新作アニメ映画「窓」を来年公開すると正式に発表した。",
-    "ko": "저명한 애니메이션 감독 신카이 마코토가 주목받는 신작 애니메이션 영화 '창문'을 내년에 개봉한다고 공식 발표했다.",
-    "vi": "Đạo diễn hoạt hình nổi tiếng Makoto Shinkai đã chính thức công bố bộ phim hoạt hình mới rất được mong đợi 'Cửa sổ', dự kiến ra mắt vào năm sau.",
-    "th": "มา코โตะ ชินไค ผู้กำกับอนิเมชันชื่อดัง ประกาศเปิดตัวภาพยนตร์อนิเมชันเรื่องใหม่ 'หน้าต่าง' ที่ทุกคนตั้งตารอ โดยมีกำหนดเข้าฉายในปีหน้า",
-    "id": "Sutradara animasi terkenal Makoto Shinkai secara resmi mengumumkan film animasi baru yang sangat dinantikan 'Jendela', yang dijadwalkan rilis tahun depan."
+    "zh-CN": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
+    "zh-TW": "受低氣壓影響，關東甲信等地將迎來大雪，東京23區等平地也可能積雪，請注意交通安全。",
+    "en": "Due to low pressure, heavy snow is expected in Kanto and surrounding areas, with possible snow accumulation in Tokyo.",
+    "ja": "低気圧の影響で関東甲信などで大雪となり、東京でも積雪のおそれがあるため注意が必要です。",
+    "ko": "저기압의 영향으로 간토 지방 등에 폭설이 내리고 도쿄에도 눈이 쌓일 수 있어 주의가 필요합니다.",
+    "vi": "Do ảnh hưởng của áp thấp, tuyết rơi dày ở Kanto và có thể tích tụ ở Tokyo, cần chú ý an toàn giao thông.",
+    "th": "เนื่องจากหย่อมความกดอากาศต่ำ คาดว่าจะมีหิมะตกหนักในคันโต และอาจมีหิมะสะสมในโตเกียว",
+    "id": "Karena tekanan rendah, salju lebat diperkirakan turun di Kanto dan mungkin menumpuk di Tokyo."
   },
   "sentences": [
     {
-      "ja": "数々のヒット作を生み出してきた新海誠監督が、待望の新作アニメーション映画「窓」を来年公開する方針を明らかにした。",
-      "ruby": "<ruby>数々<rt>かずかず</rt></ruby>の<ruby>作<rt>さく</rt></ruby>を<ruby>生<rt>う</rt></ruby>み<ruby>出<rt>だ</rt></ruby>してきた<ruby>新海<rt>しんかい</rt></ruby><ruby>誠<rt>まこと</rt></ruby><ruby>監督<rt>かんとく</rt></ruby>が、<ruby>待望<rt>たいぼう</rt></ruby>の<ruby>新作<rt>しんさく</rt></ruby>アニメーション<ruby>映画<rt>えいが</rt></ruby>「<ruby>窓<rt>まど</rt></ruby>」を<ruby>来年<rt>らいねん</rt></ruby><ruby>公開<rt>こうかい</rt></ruby>する<ruby>方針<rt>ほうしん</rt></ruby>を<ruby>明<rt>あき</rt></ruby>らかにした。",
-      "cn": "曾创作出多部热门作品的新海诚导演明确表示，其备受期待的新作动画电影《窗》将于明年上映。",
+      "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
+      "ruby": "あすから<ruby>関東<rt>かんとう</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。",
+      "cn": "从明天开始，关东地区的广阔范围内可能会下大雪。",
       "translations": {
-        "zh-CN": "曾创作出多部热门作品的新海诚导演明确表示，其备受期待的新作动画电影《窗》将于明年上映。",
-        "zh-TW": "曾創作出多部熱門作品的新海誠導演明確表示，其備受期待的新作動畫電影《窗》將於明年上映。",
-        "en": "Director Makoto Shinkai, who has created numerous hit films, has revealed his policy to release the long-awaited new animated film 'Window' next year.",
-        "ja": "数々のヒット作を生み出してきた新海誠監督が、待望の新作アニメーション映画「窓」を来年公開する方針を明らかにした。",
-        "ko": "수많은 히트작을 탄생시켜 온 신카이 마코토 감독이 대망의 싧작 애니메이션 영화 '창문'을 내년에 개봉할 방침임을 밝혔다.",
-        "vi": "Đạo diễn Makoto Shinkai, người đã tạo ra vô số tác phẩm ăn khách, đã tiết lộ kế hoạch phát hành bộ phim hoạt hình được mong chờ 'Cửa sổ' vào năm sau.",
-        "th": "มา코โตะ ชินไค ผู้กำกับที่สร้างผลงานฮิตมาแล้วมากมาย ได้เปิดเผยแนวทางการฉายภาพยนตร์อนิเมชันเรื่องใหม่ที่ทุกคนรอคอย 'หน้าต่าง' ในปีหน้า",
-        "id": "Sutradara Makoto Shinkai, yang telah melahirkan banyak karya hit, telah mengungkapkan rencananya untuk merilis film animasi baru yang telah lama ditunggu-tunggu 'Jendela' tahun depan."
+        "zh-CN": "从明天开始，关东地区的广阔范围内可能会下大雪。",
+        "zh-TW": "從明天開始，關東地區的廣闊範圍内可能會下大雪。",
+        "en": "From tomorrow, heavy snow is likely to fall over a wide area of the Kanto region.",
+        "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
+        "ko": "내일부터 간토 지방의 넓은 범위에 폭설이 내릴 우려가 있습니다.",
+        "vi": "Từ ngày mai, có nguy cơ tuyết rơi dày trên diện rộng ở vùng Kanto.",
+        "th": "ตั้งแต่วันพรุ่งนี้ อาจมีหิมะตกหนักในพื้นที่กว้างของภูมิภาคคันโต",
+        "id": "Mulai besok, salju lebat kemungkinan akan turun di sebagian besar wilayah Kanto."
       },
-      "start": 0.0,
-      "end": 10.253
+      "start": 0.05,
+      "end": 6.042
     },
     {
-      "ja": "前作から数年の沈黙を経て発表された今作は、現代社会における人々の孤独と絆を深く見つめ直すヒューマンドラマであるという。",
-      "ruby": "<ruby>前作<rt>ぜんさく</rt></ruby>から<ruby>数年<rt>すうねん</rt></ruby>の<ruby>沈黙<rt>ちんもく</rt></ruby>を<ruby>経<rt>へ</rt></ruby>て<ruby>発表<rt>はっぴょう</rt></ruby>された<ruby>今作<rt>こんさく</rt></ruby>は、<ruby>現代<rt>げんだい</rt></ruby><ruby>社会<rt>しゃかい</rt></ruby>における<ruby>人々<rt>ひとびと</rt></ruby>の<ruby>孤独<rt>こどく</rt></ruby>と<ruby>絆<rt>きずな</rt></ruby>を<ruby>深<rt>ふか</rt></ruby>く<ruby>見<rt>み</rt></ruby>つめ<ruby>直<rt>なお</rt></ruby>すヒューマンドラマであるという。",
-      "cn": "据悉，这部在经历数年沉寂后公布的新作是一部深刻审视现代社会中人们的孤独与羁绊的人情剧。",
+      "ja": "東京の都心でも雪が積もるかもしれません。",
+      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もるかもしれません。",
+      "cn": "连东京市中心也可能会积雪。",
       "translations": {
-        "zh-CN": "据悉，这部在经历数年沉寂后公布的新作是一部深刻审视现代社会中人们的孤独与羁绊的人情剧。",
-        "zh-TW": "據悉，這部在經歷數年沉寂後公佈的新作是一部深刻審視現代社會中人們的孤獨與羈絆的人情劇。",
-        "en": "Announced after several years of silence since his previous work, this new film is said to be a human drama that deeply re-examines the loneliness and bonds of people in modern society.",
-        "ja": "前作から数年の沈黙を経て発表された今作は、現代社会における人々の孤独と絆を深く見つめ直すヒューマンドラマであるという。",
-        "ko": "전작 이후 수년 간의 침묵을 깨고 발표된 이번 작품은 현대 사회 속 사람들의 고독과 유대를 깊이 있게 재조명하는 휴먼 드라마라고 한다.",
-        "vi": "Được công bố sau vài năm vắng bóng kể từ tác phẩm trước, bộ phim mới này được cho là một bộ phim tâm lý sâu sắc nhìn nhận lại sự cô đơn và sợi dây liên kết của con người trong xã hội hiện đại.",
-        "th": "ประกาศออกมาหลังจากเงียบหายไปหลายปีจากผลงานชิ้นก่อน ผลงานใหม่นี้กล่าวกันว่าเป็นภาพยนตร์ดราม่ามนุษย์ที่สำรวจความโดดเดี่ยวและความผูกพันของผู้คนในสังคมยุคใหม่อย่างลึกซึ้ง",
-        "id": "Diumumkan setelah beberapa tahun vakum sejak karya sebelumnya, film baru ini dikatakan sebagai drama manusia yang secara mendalam mengkaji kembali kesepian dan ikatan orang-orang di masyarakat modern."
+        "zh-CN": "连东京市中心也可能会积雪。",
+        "zh-TW": "連東京市中心也可能會積雪。",
+        "en": "Snow may accumulate even in central Tokyo.",
+        "ja": "東京の都心でも雪が積もるかもしれません。",
+        "ko": "도쿄 도심에도 눈이 쌓일 수 있습니다.",
+        "vi": "Tuyết có thể tích tụ ngay cả ở trung tâm Tokyo.",
+        "th": "หิมะอาจสะสมแม้กระทั่งในใจกลางเมืองโตเกียว",
+        "id": "Salju mungkin juga menumpuk di pusat kota Tokyo."
       },
-      "start": 10.253,
-      "end": 21.055
+      "start": 6.392,
+      "end": 10.947
     },
     {
-      "ja": "物語の詳細はまだベールに包まれているものの、圧倒的な美しさを誇る背景描写と音楽の融合が早くも期待を集めている。",
-      "ruby": "<ruby>物語<rt>ものがたり</rt></ruby>の<ruby>詳細<rt>しょうさい</rt></ruby>はまだベールに<ruby>包<rt>つつ</rt></ruby>まれているものの、<ruby>圧倒的<rt>あっとくてき</rt></ruby>な<ruby>美<rt>うつく</rt></ruby>しさを<ruby>誇<rt>ほこ</rt></ruby>る<ruby>背景<rt>はいけい</rt></ruby><ruby>描写<rt>びょうしゃ</rt></ruby>と<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>融合<rt>ゆうごう</rt></ruby>が<ruby>早<rt>はや</rt></ruby>くも<ruby>期待<rt>きたい</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めている。",
-      "cn": "尽管故事的详细内容尚未揭晓，但其引以为傲的压倒性美感背景描写与音乐的融合已然备受瞩目。",
+      "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
+      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>交通<rt>こうつう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れに<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
+      "cn": "气象厅呼吁大家充分注意交通机关的混乱。",
       "translations": {
-        "zh-CN": "尽管故事的详细内容尚未揭晓，但其引以为傲的压倒性美感背景描写与音乐的融合已然备受瞩目。",
-        "zh-TW": "儘管故事的詳細內容尚未揭曉，但其引以為傲的壓倒性美感背景描写與音樂的融合已然備受矚目。",
-        "en": "Although the details of the story are still shrouded in veil, the fusion of breathtakingly beautiful background imagery and music is already gathering anticipation.",
-        "ja": "物語の詳細はまだベールに包まれているものの、圧倒的な美しさを誇る背景描写と音楽の融合が早くも期待を集めている。",
-        "ko": "이야기의 자세한 내용은 아직 베일에 싸여 있지만, 압도적인 아름다움을 자랑하는 배경 묘사와 음악의 융합이 벌써부터 기대를 모으고 있다.",
-        "vi": "Mặc dù chi tiết về câu chuyện vẫn còn bỏ ngỏ, sự kết hợp giữa phần miêu tả bối cảnh đẹp đến ngẹt thở và âm nhạc đã sớm thu hút sự kỳ vọng lớn.",
-        "th": "แม้ว่ารายละเอียดของเรื่องราวจะยังคงเป็นปริศนา แต่การผสมผสานระหว่างภาพฉากหลังที่สวยงามเกินบรรยายกับเสียงเพลงก็เริ่มได้รับความคาดหวังอย่างล้นหลามแล้ว",
-        "id": "Meskipun detail cerita masih diselimuti misteri, perpaduan antara penggambaran latar belakang yang sangat indah dan musik telah menarik banyakantisipasi sejak dini."
+        "zh-CN": "气象厅呼吁大家充分注意交通机关的混乱。",
+        "zh-TW": "氣象廳呼籲大家充分注意交通機關的混亂。",
+        "en": "The Japan Meteorological Agency is urging people to be fully cautious of disruptions in transportation.",
+        "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
+        "ko": "기상청은 교통기관의 차질에 충분히 주의할 것을 당부하고 있습니다.",
+        "vi": "Cơ quan Khí tượng đang kêu gọi người dân chú ý đầy đủ đến việc gián đoạn giao thông.",
+        "th": "สำนักงานอุตุนิยมวิทยาขอให้ระมัดระวังการหยุดชะงักของการคมนาคมขนส่งอย่างเต็มที่",
+        "id": "Badan Meteorologi menyerukan agar berhati-hati terhadap gangguan transportasi."
       },
-      "start": 21.055,
-      "end": 31.125
+      "start": 11.297,
+      "end": 17.839
     },
     {
-      "ja": "監督自身が「これまでの集大成でありながら、新たな挑戦に満ちた作品になる」と並々ならぬ意欲を示している。",
-      "ruby": "<ruby>監督<rt>かんとく</rt></ruby><ruby>自身<rt>じしん</rt></ruby>が「これまでの<ruby>集大成<rt>しゅうたいせい</rt></ruby>でありながら、<ruby>新<rt>あら</rt></ruby>たな<ruby>挑戦<rt>ちょうせん</rt></ruby>に<ruby>満<rt>み</rt></ruby>ちた<ruby>作品<rt>さくひん</rt></ruby>になる」と<ruby>並々<rt>なみなみ</rt></ruby>ならぬ<ruby>意欲<rt>いよく</rt></ruby>を<ruby>示<rt>しめ</rt></ruby>している。",
-      "cn": "导演本人表现出了极大的热情，称“这将是一部既是过往集大成之作，又充满全新挑战的作品”。",
+      "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+      "ruby": "<ruby>外出<rt>がいしゅつ</rt></ruby>する<ruby>時<rt>とき</rt></ruby>は<ruby>足元<rt>あしもと</rt></ruby>にきをつけて、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>をもちましょう。",
+      "cn": "外出时请注意脚下安全，并打出充裕的时间。",
       "translations": {
-        "zh-CN": "导演本人表现出了极大的热情，称“这将是一部既是过往集大成之作，又充满全新挑战的作品”。",
-        "zh-TW": "導演本人表現出了極大的熱情，稱「這將是一部既是過往集大成之作，又充滿全新挑戰的作品」。",
-        "en": "The director himself has shown extraordinary enthusiasm, stating that 'it will be a work that serves as a culmination of the past while being filled with new challenges.'",
-        "ja": "監督自身が「これまでの集大成でありながら、新たな挑戦に満ちた作品になる」と並々ならぬ意欲を示している。",
-        "ko": "감독 자신이 '지금까지의 집대성인 동시에 새로운 도전으로 가득 찬 작품이 될 것'이라며 남다른 의욕을 보이고 있다.",
-        "vi": "Bản thân đạo diễn đã thể hiện sự quyết tâm cao độ khi tuyên bố rằng 'đây sẽ là một tác phẩm vừa là sự đúc kết của quá khứ, vừa tràn ngập những thử thách mới.'",
-        "th": "ตัวผู้กำกับเองได้แสดงความมุ่งมั่นอย่างแรงกล้าโดยกล่าวว่า 'นี่จะเป็นผลงานที่เป็นการสรุปยอดฝีมือที่ผ่านมา ในขณะเดียวกันก็เต็มไปด้วยความท้าทายใหม่ๆ'",
-        "id": "Sang sutradara sendiri telah menunjukkan antusiasme yang luar biasa, menyatakan bahwa 'ini akan menjadi sebuah karya yang menjadi puncak dari masa lalu sekaligus dipenuhi dengan tantangan-tantangan baru.'"
+        "zh-CN": "外出时请注意脚下安全，并打出充裕的时间。",
+        "zh-TW": "外出時請注意腳下安全，並打出充裕的時間。",
+        "en": "When going out, watch your step and allow plenty of time.",
+        "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+        "ko": "외출할 때는 발조심하고 시간적 여유를 가립시다.",
+        "vi": "Khi ra ngoài hãy chú ý bước đi và chuẩn bị thời gian dư dả.",
+        "th": "เวลาออกไปข้างนอกให้ระวังการเดินและเผื่อเวลาไว้ให้มาก",
+        "id": "Saat bepergian, berhati-hatilah dengan langkah Anda dan sediakan waktu luang."
       },
-      "start": 31.125,
-      "end": 40.463
-    },
-    {
-      "ja": "近年の日本アニメーションが世界的な評価を獲得し続ける中、本作がどのような社会的現象を巻き起こすのか目が離せない。",
-      "ruby": "<ruby>近年<rt>きんねん</rt></ruby>の<ruby>日本<rt>にほん</rt></ruby>アニメーションが<ruby>世界的大<rt>せかいてきおお</rt></ruby>な<ruby>評価<rt>ひょうか</rt></ruby>を<ruby>獲得<rt>かくとく</rt></ruby>し<ruby>続<rt>つづ</rt></ruby>ける<ruby>中<rt>なか</rt></ruby>、<ruby>本作<rt>ほんさく</rt></ruby>がどのような<ruby>社会<rt>しゃかい</rt></ruby>的<rt>てき</rt><ruby>現象<rt>げんしょう</rt></ruby>を<ruby>巻<rt>ま</rt></ruby>き<ruby>起<rt>お</rt></ruby>こすのか<ruby>目<rt>め</rt></ruby>が<ruby>離<rt>はな</rt></ruby>せない。",
-      "cn": "在近年日本动画持续获得全球高度评价的背景下，这部新作究竟会掀起怎样的社会现象，着实令人拭目以待。",
-      "translations": {
-        "zh-CN": "在近年日本动画持续获得全球高度评价的背景下，这部新作究竟会掀起怎样的社会现象，着实令人拭目以待。",
-        "zh-TW": "在近年日本動畫持續獲得全球高度評價的背景下，這部新作究竟會掀起怎樣的社會現象，著實令人拭目以待。",
-        "en": "As Japanese animation continues to gain global acclaim in recent years, one cannot take their eyes off what kind of social phenomenon this new work will stir up.",
-        "ja": "近年の日本アニメーションが世界的な評価を獲得し続ける中、本作がどのような社会的現象を巻き起こすのか目が離せない。",
-        "ko": "최근 일본 애니메이션이 세계적인 평가를 계속해서 획득하고 있는 가운데, 이번 작품이 어떠한 사회적 현상을 일으킬지 눈을 뗄 수 없다.",
-        "vi": "Trong bối cảnh hoạt hình Nhật Bản tiếp tục giành được sự đánh giá cao trên toàn cầu những năm gần đây, không thể rời mắt khỏi việc tác phẩm này sẽ tạo ra hiện tượng xã hội nào.",
-        "th": "ท่ามกลางกระแสที่อนิเมชันญี่ปุ่นยังคงได้รับการยอมรับในระดับโลกอย่างต่อเนื่องในช่วงไม่กี่ปีที่ผ่านมา จึงไม่อ Puede ละสายตาได้เลยว่าผลงานชิ้นนี้จะสร้างปรากฏการณ์ทางสังคมเช่นไร",
-        "id": "Di tengah animasi Jepang yang terus mendapatkan pengakuan global dalam beberapa tahun terakhir, kita tidak bisa mengalihkan pandangan dari fenomena sosial seperti apa yang akan ditimbulkan oleh karya baru ini."
-      },
-      "start": 40.463,
-      "end": 50.716
+      "start": 18.189,
+      "end": 24.453
     }
   ],
   "vocab": [
     {
-      "word": "沈黙",
-      "reading": "ちんもく",
-      "meaning": "沈默、沉默期",
+      "word": "大雪",
+      "reading": "おおゆき",
+      "meaning": "大雪",
       "meaning_i18n": {
-        "zh-CN": "沈默、沉默期",
-        "zh-TW": "沈默、沈默期",
-        "en": "silence",
-        "ja": "沈黙",
-        "ko": "침묵",
-        "vi": "sự im lặng",
-        "th": "ความเงียบ",
-        "id": "kebungkaman"
+        "zh-CN": "大雪",
+        "zh-TW": "大雪",
+        "en": "heavy snow",
+        "ja": "おおゆき",
+        "ko": "폭설",
+        "vi": "tuyết lớn",
+        "th": "หิมะตกหนัก",
+        "id": "salju lebat"
       },
-      "level": "N1"
+      "level": "N4"
     },
     {
-      "word": "融合",
-      "reading": "ゆうごう",
-      "meaning": "融合",
+      "word": "積もる",
+      "reading": "つもる",
+      "meaning": "积聚、积雪",
       "meaning_i18n": {
-        "zh-CN": "融合",
-        "zh-TW": "融合",
-        "en": "fusion, integration",
-        "ja": "融合",
-        "ko": "융합",
-        "vi": "sự dung hợp",
-        "th": "การหลอมรวม",
-        "id": "fusi"
+        "zh-CN": "积聚、积雪",
+        "zh-TW": "積聚、積雪",
+        "en": "to pile up / accumulate",
+        "ja": "つもる",
+        "ko": "쌓이다",
+        "vi": "chất đống / tích tụ",
+        "th": "สะสม / ทับถม",
+        "id": "menumpuk"
       },
-      "level": "N1"
+      "level": "N4"
     },
     {
-      "word": "集大成",
-      "reading": "しゅうたいせい",
-      "meaning": "集大成、总结",
+      "word": "交通機関",
+      "reading": "こうつうきかん",
+      "meaning": "交通机关",
       "meaning_i18n": {
-        "zh-CN": "集大成、总结",
-        "zh-TW": "集大成、總結",
-        "en": "compilation, culmination",
-        "ja": "集大成",
-        "ko": "집대성",
-        "vi": "sự đúc kết",
-        "th": "การรวบรวมความสำเร็จ",
-        "id": "puncak pencapaian"
+        "zh-CN": "交通机关",
+        "zh-TW": "交通機關",
+        "en": "transportation facilities",
+        "ja": "こうつうきかん",
+        "ko": "교통기관",
+        "vi": "phương tiện giao thông",
+        "th": "การคมนาคมขนส่ง",
+        "id": "sarana transportasi"
       },
-      "level": "N1"
+      "level": "N4"
     },
     {
-      "word": "並々ならぬ",
-      "reading": "なみなみならぬ",
-      "meaning": "非同寻常的、非凡的",
+      "word": "注意する",
+      "reading": "ちゅういする",
+      "meaning": "注意",
       "meaning_i18n": {
-        "zh-CN": "非同寻常的、非凡的",
-        "zh-TW": "非同尋常的、非凡的",
-        "en": "extraordinary, unusual",
-        "ja": "並みではない、並外れた",
-        "ko": "보통이 아닌, 남다른",
-        "vi": "phi thường, không bình thường",
-        "th": "ไม่ธรรมดา, อย่างมาก",
-        "id": "luar biasa"
+        "zh-CN": "注意",
+        "zh-TW": "注意",
+        "en": "to be careful",
+        "ja": "ちゅういする",
+        "ko": "주의하다",
+        "vi": "chú ý",
+        "th": "ระมัดระวัง",
+        "id": "berhati-hati"
       },
-      "level": "N1"
+      "level": "N4"
     },
     {
-      "word": "ベールに包まれる",
-      "reading": "べーるにつまれる",
-      "meaning": "蒙上神秘面纱",
+      "word": "外出する",
+      "reading": "がいしゅつする",
+      "meaning": "外出",
       "meaning_i18n": {
-        "zh-CN": "蒙上神秘面纱",
-        "zh-TW": "蒙上神秘面紗",
-        "en": "be shrouded in mystery",
-        "ja": "秘密に包まれている",
-        "ko": "베일에 싸이다",
-        "vi": "được bao phủ trong màn bí mật",
-        "th": "ถูกปกคลุมไปด้วยความลับ",
-        "id": "diselimuti misteri"
+        "zh-CN": "外出",
+        "zh-TW": "外出",
+        "en": "to go out",
+        "ja": "がいしゅつする",
+        "ko": "외출하다",
+        "vi": "đi ra ngoài",
+        "th": "ออกไปข้างนอก",
+        "id": "pergi keluar"
       },
-      "level": "N1"
+      "level": "N4"
     },
     {
-      "word": "巻き起こす",
-      "reading": "まきおこす",
-      "meaning": "掀起、引起",
+      "word": "余裕",
+      "reading": "よゆう",
+      "meaning": "充裕、余地",
       "meaning_i18n": {
-        "zh-CN": "掀起、引起",
-        "zh-TW": "掀起、引起",
-        "en": "to stir up, to cause",
-        "ja": "起こす、引き起こす",
-        "ko": "일으키다",
-        "vi": "gây ra, khuấy động",
-        "th": "ก่อให้เกิด, จุดกระแส",
-        "id": "memicu"
+        "zh-CN": "充裕、余地",
+        "zh-TW": "充裕、餘地",
+        "en": "margin / surplus",
+        "ja": "よゆう",
+        "ko": "여유",
+        "vi": "sự dư dả",
+        "th": "ความใจเย็น / ความพร้อม",
+        "id": "kelonggaran"
       },
-      "level": "N1"
+      "level": "N4"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜をへて",
-      "meaning": "经过……、历经……",
+      "pattern": "〜かもしれません",
+      "meaning": "也许……，可能会……",
       "meaning_i18n": {
-        "zh-CN": "经过……、历经……",
-        "zh-TW": "經過……、歷經……",
-        "en": "through, after passing through",
-        "ja": "ある時間や過程を通過した後に",
-        "ko": "~를 거쳐서",
-        "vi": "trải qua...",
-        "th": "ผ่าน... (ช่วงเวลาหรือขั้นตอน)",
-        "id": "melalui..."
+        "zh-CN": "也许……，可能会……",
+        "zh-TW": "也許……，可能會……",
+        "en": "might / may do...",
+        "ja": "〜という可能性を表す",
+        "ko": "~일지도 모른다",
+        "vi": "có lẽ là...",
+        "th": "อาจจะ...",
+        "id": "mungkin..."
       },
-      "example": "数年の沈黙を経て、彼は再び表舞台に戻ってきた。"
+      "example": "あしたは雨が降るかもしれません。"
     },
     {
-      "pattern": "〜ながらも",
-      "meaning": "虽然……但是……、尽管……",
+      "pattern": "〜ように呼びかけています",
+      "meaning": "呼吁（大家）……",
       "meaning_i18n": {
-        "zh-CN": "虽然……但是……、尽管……",
-        "zh-TW": "雖然……但是……、儘管……",
-        "en": "although, while",
-        "ja": "〜であるけれども、〜のに",
-        "ko": "~이면서도, ~하지만",
-        "vi": "mặc dù... nhưng...",
-        "th": "แม้ว่า... แต่...",
-        "id": "meskipun... namun..."
+        "zh-CN": "呼吁（大家）……",
+        "zh-TW": "呼籲（大家）……",
+        "en": "appealing / urging to do...",
+        "ja": "〜するように人々に求める",
+        "ko": "~하도록 호소하고 있다",
+        "vi": "kêu gọi hãy...",
+        "th": "เรียกร้องให้...",
+        "id": "menyerukan untuk..."
       },
-      "example": "小さな会社ながらも、その技術力は世界的に高く評価されている。"
+      "example": "警察はドライバーに安全運転をするよう呼びかけています。"
     }
   ],
   "quiz": [
     {
-      "question": "新海誠監督の新作映画「窓」について本文で述べられている内容はどれですか。",
+      "question": "明日の天気と交通について、正しいものはどれですか。",
       "options": [
-        "物語の詳細はすでにすべて公開されており、ハッピーエンドになることが決まっている。",
-        "前作から数年の沈黙を経て発表され、来年公開される予定である。",
-        "背景描写や音楽の評価が低く、一般からの期待はあまり集まっていない。",
-        "監督自身がこれまでのアニメーション制作からの引退を表明している。"
+        "関東地方で大雪になり、雪が積もるおそれがある。",
+        "東京の都心では絶対に雪が降らない。",
+        "交通機関には全く影響がない。",
+        "外出する時は急いで走ったほうがいい。"
       ],
-      "answer_index": 1,
-      "explanation": "根据第二段「前作から数年の沈黙を経て発表された今作は…」以及第一段「来年公開する方針」可知，该片在经历数年沉寂后公布并计划明年上映，因此选项2正确。",
+      "answer_index": 0,
+      "explanation": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
       "explanation_i18n": {
-        "zh-CN": "根据第二段「前作から数年の沈黙を経て発表された今作は…」以及第一段「来年公開する方針」可知，该片在经历数年沉寂后公布并计划明年上映，因此选项2正确。",
-        "zh-TW": "根據第二段「前作から数年の沈黙を経て発表された今作は…」以及第一段「来年公開する方針」可知，該片在經歷數年沈寂後公佈並計劃明年上映，因此選項2正確。",
-        "en": "According to the text, the film was announced after several years of silence and is scheduled for release next year, making option 2 correct.",
-        "ja": "本文によれば、本作は数年の沈黙を経て発表され来年公開される予定であるため、選択肢2が正しい。",
-        "ko": "본문에 따르면 이번 작품은 수년간의 침묵을 거쳐 발표되었으며 내년 개봉될 예정이므로 2번이 정답이다.",
-        "vi": "Theo bài viết, bộ phim được công bố sau vài năm im ắng và dự kiến ra mắt vào năm sau, do đó đáp án 2 là chính xác.",
-        "th": "จากเนื้อหาในบทความ ภาพยนตร์เรื่องนี้ประกาศหลังจากเงียบหายไปหลายปีและมีกำหนดฉายในปีหน้า ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
-        "id": "Menurut teks, film tersebut diumumkan setelah beberapa tahun vakum dan dijadwalkan rilis tahun depan, sehingga opsi 2 benar."
+        "zh-CN": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
+        "zh-TW": "根據文章內容，關東地方大雪且可能會積雪，因此選項A正確。",
+        "en": "According to the article, heavy snow is expected in the Kanto region with possible accumulation, making option A correct.",
+        "ja": "記事によると、関東地方で大雪になり雪が積もるおそれがあるため、選択肢Aが正しいです。",
+        "ko": "기사에 따르면 간토 지방에 폭설이 내려 눈이 쌓일 우려가 있으므로 A가 정답입니다.",
+        "vi": "Theo bài viết, vùng Kanto có tuyết rơi dày và có khả năng tích tụ, nên đáp án A là đúng.",
+        "th": "ตามบทความ ภูมิภาคคันโตจะมีหิมะตกหนักและอาจมีหิมะสะสม ดังนั้นตัวเลือก A จึงถูกต้อง",
+        "id": "Menurut artikel, salju lebat diperkirakan turun di Kanto dengan kemungkinan menumpuk, jadi opsi A benar."
       }
     }
   ],
-  "date": "2026-12-19",
-  "jp_text": "数々のヒット作を生み出してきた新海誠監督が、待望の新作アニメーション映画「窓」を来年公開する方針を明らかにした。前作から数年の沈黙を経て発表された今作は、現代社会における人々の孤独と絆を深く見つめ直すヒューマンドラマであるという。物語の詳細はまだベールに包まれているものの、圧倒的な美しさを誇る背景描写と音楽の融合が早くも期待を集めている。監督自身が「これまでの集大成でありながら、新たな挑戦に満ちた作品になる」と並々ならぬ意欲を示している。近年の日本アニメーションが世界的な評価を獲得し続ける中、本作がどのような社会的現象を巻き起こすのか目が離せない。",
-  "cn_text": "曾创作出多部热门作品的新海诚导演明确表示，其备受期待的新作动画电影《窗》将于明年上映。据悉，这部在经历数年沉寂后公布的新作是一部深刻审视现代社会中人们的孤独与羁绊的人情剧。尽管故事的详细内容尚未揭晓，但其引以为傲的压倒性美感背景描写与音乐的融合已然备受瞩目。导演本人表现出了极大的热情，称“这将是一部既是过往集大成之作，又充满全新挑战的作品”。在近年日本动画持续获得全球高度评价的背景下，这部新作究竟会掀起怎样的社会现象，着实令人拭目以待。",
-  "source_title": "新海誠監督の新作アニメ映画 タイトルは「窓」来年公開予定",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261217de93109",
+  "date": "2026-12-20",
+  "jp_text": "あすから関東地方の広い範囲で大雪になるおそれがあります。東京の都心でも雪が積もるかもしれません。気象庁は交通機関の乱れに十分注意するよう呼びかけています。外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
+  "cn_text": "从明天开始，关东地区的广阔范围内可能会下大雪。连东京市中心也可能会积雪。气象厅呼吁大家充分注意交通机关的混乱。外出时请注意脚下安全，并打出充裕的时间。",
+  "source_title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
   "bili_safe": true,
-  "youtube_id": "6w0-FCGOU3A",
-  "bvid": "BV1mXUizpEEP",
-  "audio_path": "audio/2026-12-19.mp3"
+  "youtube_id": "uFicIBOJk5U",
+  "bvid": null,
+  "audio_path": "audio/2026-12-20.mp3"
 }
