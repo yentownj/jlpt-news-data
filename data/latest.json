@@ -1,259 +1,276 @@
 {
-  "title": "关东地区迎来大雪天气",
-  "title_ja": "関東地方で大雪のおそれ、交通の乱れに注意",
+  "title": "文科省科研费拟达历史新高 约3900亿日元",
+  "title_ja": "文科省、科研費を過去最高の約3900億円で調整へ",
   "title_i18n": {
-    "zh-CN": "关东地区迎来大雪天气",
-    "zh-TW": "關東地區迎來大雪天氣",
-    "en": "Heavy Snow Expected in Kanto Region",
-    "ja": "関東地方で大雪のおそれ、交通の乱れに注意",
-    "ko": "간토 지방에 폭설 예상",
-    "vi": "Dự báo có tuyết rơi dày ở vùng Kanto",
-    "th": "คาดว่าจะมีหิมะตกหนักในภูมิภาคคันโต",
-    "id": "Salju Lebat Diperkirakan Turun di Wilayah Kanto"
+    "zh-CN": "文科省科研费拟达历史新高 约3900亿日元",
+    "zh-TW": "文科省科研費擬達歷史新高 約3900億日圓",
+    "en": "MEXT aims for record high science research funds of about 390 billion yen",
+    "ja": "文科省、科研費を過去最高の約3900億円で調整へ",
+    "ko": "문부과학성, 과연비 역대 최고인 약 3900억 엔으로 조율",
+    "vi": "Bộ Giáo dục Nhật Bản dự kiến tăng quỹ nghiên cứu khoa học lên mức kỷ lục khoảng 390 tỷ yên",
+    "th": "กระทรวงศึกษาธิการญี่ปุ่นเตรียมงบวิจัยวิทยาศาสตร์สูงสุดเป็นประวัติการณ์ประมาณ 390,000 ล้านเยน",
+    "id": "Kementerian Pendidikan Jepang targetkan dana penelitian rekor tertinggi sekitar 390 miliar yen"
   },
-  "level": "N4",
-  "category": "科技生活",
-  "summary": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
+  "level": "N3",
+  "category": "社会经济",
+  "summary": "日本文部科学省为推进学术研究，拟在明年度预算案中将“科研费”提升至约3900亿日元的历史最高水平。",
   "summary_i18n": {
-    "zh-CN": "受低气压影响，关东甲信等地将迎来大雪，东京23区等平地也可能积雪，请注意交通安全。",
-    "zh-TW": "受低氣壓影響，關東甲信等地將迎來大雪，東京23區等平地也可能積雪，請注意交通安全。",
-    "en": "Due to low pressure, heavy snow is expected in Kanto and surrounding areas, with possible snow accumulation in Tokyo.",
-    "ja": "低気圧の影響で関東甲信などで大雪となり、東京でも積雪のおそれがあるため注意が必要です。",
-    "ko": "저기압의 영향으로 간토 지방 등에 폭설이 내리고 도쿄에도 눈이 쌓일 수 있어 주의가 필요합니다.",
-    "vi": "Do ảnh hưởng của áp thấp, tuyết rơi dày ở Kanto và có thể tích tụ ở Tokyo, cần chú ý an toàn giao thông.",
-    "th": "เนื่องจากหย่อมความกดอากาศต่ำ คาดว่าจะมีหิมะตกหนักในคันโต และอาจมีหิมะสะสมในโตเกียว",
-    "id": "Karena tekanan rendah, salju lebat diperkirakan turun di Kanto dan mungkin menumpuk di Tokyo."
+    "zh-CN": "日本文部科学省拟在明年度预算案中将“科研费”提升至约3900亿日元的历史最高水平。",
+    "zh-TW": "日本文部科學省擬在明年度預算案中將「科研費」提升至約3900億日圓的歷史最高水準。",
+    "en": "Japan's MEXT is coordinating to request a record high of about 390 billion yen for science research funds in the next fiscal year's budget.",
+    "ja": "文部科学省は来年度の予算案で、学術研究のための「科研費」を過去最高の約3900億円に増やす方針です。",
+    "ko": "일본 문부과학성은 학술 연구를 위한 '과연비'를 내년도 예산안에서 역대 최고인 약 3900억 엔으로 늘릴 방침입니다.",
+    "vi": "Bộ Giáo dục Nhật Bản có kế hoạch tăng quỹ nghiên cứu khoa học trong dự thảo ngân sách năm tới lên mức kỷ lục khoảng 390 tỷ yên.",
+    "th": "กระทรวงศึกษาธิการญี่ปุ่นมีแผนเพิ่มงบประมาณกองทุนวิจัยวิทยาศาสตร์ในปีงบประมาณหน้าสู่ระดับสูงสุดเป็นประวัติการณ์ประมาณ 390,000 ล้านเยน",
+    "id": "Kementerian Pendidikan Jepang berencana meningkatkan dana penelitian ilmiah ke rekor tertinggi sekitar 390 miliar yen dalam rancangan anggaran tahun depan."
   },
   "sentences": [
     {
-      "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
-      "ruby": "あすから<ruby>関東<rt>かんとう</rt></ruby><ruby>地方<rt>ちほう</rt></ruby>の<ruby>広<rt>ひろ</rt></ruby>い<ruby>範囲<rt>はんい</rt></ruby>で<ruby>大雪<rt>おおゆき</rt></ruby>になるおそれがあります。",
-      "cn": "从明天开始，关东地区的广阔范围内可能会下大雪。",
+      "ja": "文部科学省は、来年度の予算案において学術研究の資金を増やす方向で調整に入りました。",
+      "ruby": "<ruby>文部科学省<rt>もんぶかがくしょう</rt></ruby>は、<ruby>来年度<rt>らいねんど</rt></ruby>の<ruby>予算案<rt>よさんあん</rt></ruby>において<ruby>学術<rt>がくじゅつ</rt></ruby><ruby>研究<rt>けんきゅう</rt></ruby>の<ruby>資金<rt>しきん</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やす<ruby>方向<rt>ほうこう</rt></ruby>で<ruby>調整<rt>ちょうせい</rt></ruby>に<ruby>入<rt>はい</rt></ruby>りました。",
+      "cn": "日本文部科学省已进入协调阶段，拟在明年度预算案中增加学术研究资金。",
       "translations": {
-        "zh-CN": "从明天开始，关东地区的广阔范围内可能会下大雪。",
-        "zh-TW": "從明天開始，關東地區的廣闊範圍内可能會下大雪。",
-        "en": "From tomorrow, heavy snow is likely to fall over a wide area of the Kanto region.",
-        "ja": "あすから関東地方の広い範囲で大雪になるおそれがあります。",
-        "ko": "내일부터 간토 지방의 넓은 범위에 폭설이 내릴 우려가 있습니다.",
-        "vi": "Từ ngày mai, có nguy cơ tuyết rơi dày trên diện rộng ở vùng Kanto.",
-        "th": "ตั้งแต่วันพรุ่งนี้ อาจมีหิมะตกหนักในพื้นที่กว้างของภูมิภาคคันโต",
-        "id": "Mulai besok, salju lebat kemungkinan akan turun di sebagian besar wilayah Kanto."
+        "zh-CN": "日本文部科学省已进入协调阶段，拟在明年度预算案中增加学术研究资金。",
+        "zh-TW": "日本文部科學省已進入協調階段，擬在明年度預算案中增加學術研究資金。",
+        "en": "The Ministry of Education has begun coordination to increase funds for academic research in the next fiscal year's budget proposal.",
+        "ja": "文部科学省は、来年度の予算案において学術研究の資金を増やす方向で調整に入りました。",
+        "ko": "문부과학성은 내년도 예산안에서 학술 연구 자금을 늘리는 방향으로 조율에 들어갔습니다.",
+        "vi": "Bộ Giáo dục Nhật Bản đã bắt đầu phối hợp để tăng quỹ nghiên cứu học thuật trong dự thảo ngân sách năm tới.",
+        "th": "กระทรวงศึกษาธิการเริ่มดำเนินการประสานงานเพื่อเพิ่มงบประมาณสำหรับการวิจัยทางวิชาการในร่างงบประมาณปีหน้า",
+        "id": "Kementerian Pendidikan telah mulai melakukan koordinasi untuk meningkatkan dana penelitian akademis dalam usulan anggaran tahun depan."
       },
       "start": 0.05,
-      "end": 6.042
+      "end": 8.934
     },
     {
-      "ja": "東京の都心でも雪が積もるかもしれません。",
-      "ruby": "<ruby>東京<rt>とうきょう</rt></ruby>の<ruby>都心<rt>としん</rt></ruby>でも<ruby>雪<rt>ゆき</rt></ruby>が<ruby>積<rt>つ</rt></ruby>もるかもしれません。",
-      "cn": "连东京市中心也可能会积雪。",
+      "ja": "この資金は「科研費」と呼ばれ、大学などの優れた研究を支援するために使われます。",
+      "ruby": "この<ruby>資金<rt>しきん</rt></ruby>は「<ruby>科研費<rt>かけんひ</rt></ruby>」と<ruby>呼<rt>よ</rt></ruby>ばれ、<ruby>大学<rt>だいがく</rt></ruby>などの<ruby>優<rt>すぐ</rt></ruby>れた<ruby>研究<rt>けんきゅう</rt></ruby>を<ruby>支援<rt>しえん</rt></ruby>するために<ruby>使<rt>つか</rt></ruby>われます。",
+      "cn": "这笔资金被称为“科研费”，用于支持大学等机构的优秀研究。",
       "translations": {
-        "zh-CN": "连东京市中心也可能会积雪。",
-        "zh-TW": "連東京市中心也可能會積雪。",
-        "en": "Snow may accumulate even in central Tokyo.",
-        "ja": "東京の都心でも雪が積もるかもしれません。",
-        "ko": "도쿄 도심에도 눈이 쌓일 수 있습니다.",
-        "vi": "Tuyết có thể tích tụ ngay cả ở trung tâm Tokyo.",
-        "th": "หิมะอาจสะสมแม้กระทั่งในใจกลางเมืองโตเกียว",
-        "id": "Salju mungkin juga menumpuk di pusat kota Tokyo."
+        "zh-CN": "这笔资金被称为“科研费”，用于支持大学等机构的优秀研究。",
+        "zh-TW": "這筆資金被稱為「科研費」，用於支持大學等機構的優秀研究。",
+        "en": "This fund is called 'Kakenhi' and is used to support excellent research at universities and other institutions.",
+        "ja": "この資金は「科研費」と呼ばれ、大学などの優れた研究を支援するために使われます。",
+        "ko": "이 자금은 '과연비'라고 불리며 대학 등의 우수한 연구를 지원하는 데 사용됩니다.",
+        "vi": "Khoản quỹ này được gọi là 'Kakenhi' và được sử dụng để hỗ trợ các nghiên cứu xuất sắc tại các trường đại học và cơ sở khác.",
+        "th": "เงินทุนนี้เรียกว่า 'คะเกินฮิ' และถูกนำมาใช้เพื่อสนับสนุนงานวิจัยที่ยอดเยี่ยมในมหาวิทยาลัยและสถาบันอื่นๆ",
+        "id": "Dana ini disebut 'Kakenhi' dan digunakan untuk mendukung penelitian unggul di universitas dan lembaga lainnya."
       },
-      "start": 6.392,
-      "end": 10.947
+      "start": 9.284,
+      "end": 16.929
     },
     {
-      "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
-      "ruby": "<ruby>気象庁<rt>きしょうちょう</rt></ruby>は<ruby>交通<rt>こうつう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>の<ruby>乱<rt>みだ</rt></ruby>れに<ruby>十分<rt>じゅうぶん</rt></ruby><ruby>注意<rt>ちゅうい</rt></ruby>するよう<ruby>呼<rt>よ</rt></ruby>びかけています。",
-      "cn": "气象厅呼吁大家充分注意交通机关的混乱。",
+      "ja": "今回の予算案では、過去最高となるおよそ三千九百億円が計上される見込みです。",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby>の<ruby>予算案<rt>よさんあん</rt></ruby>では、<ruby>過去<rt>かこ</rt></ruby><ruby>最高<rt>さいこう</rt></ruby>となるおよそ<ruby>三千九百億円<rt>さんぜんきゅうひゃくおくえん</rt></ruby>が<ruby>計上<rt>けいじょう</rt></ruby>される<ruby>見込<rt>みこ</rt></ruby>みです。",
+      "cn": "在本次预算案中，预计将创下约3900亿日元的历史最高计入额。",
       "translations": {
-        "zh-CN": "气象厅呼吁大家充分注意交通机关的混乱。",
-        "zh-TW": "氣象廳呼籲大家充分注意交通機關的混亂。",
-        "en": "The Japan Meteorological Agency is urging people to be fully cautious of disruptions in transportation.",
-        "ja": "気象庁は交通機関の乱れに十分注意するよう呼びかけています。",
-        "ko": "기상청은 교통기관의 차질에 충분히 주의할 것을 당부하고 있습니다.",
-        "vi": "Cơ quan Khí tượng đang kêu gọi người dân chú ý đầy đủ đến việc gián đoạn giao thông.",
-        "th": "สำนักงานอุตุนิยมวิทยาขอให้ระมัดระวังการหยุดชะงักของการคมนาคมขนส่งอย่างเต็มที่",
-        "id": "Badan Meteorologi menyerukan agar berhati-hati terhadap gangguan transportasi."
+        "zh-CN": "在本次预算案中，预计将创下约3900亿日元的历史最高计入额。",
+        "zh-TW": "在本次預算案中，預計將創下約3900億日圓的歷史最高計入額。",
+        "en": "In this budget proposal, a record high of approximately 390 billion yen is expected to be allocated.",
+        "ja": "今回の予算案では、過去最高となるおよそ三千九百億円が計上される見込みです。",
+        "ko": "이번 예산안에서는 역대 최고인 약 3900억 엔이 계상될 전망입니다.",
+        "vi": "Trong dự thảo ngân sách lần này, dự kiến khoảng 390 tỷ yên sẽ được phân bổ, đạt mức cao nhất trong lịch sử.",
+        "th": "ในร่างงบประมาณครั้งนี้ คาดว่าจะมีการจัดสรรเงินประมาณ 390,000 ล้านเยน ซึ่งสูงสุดเป็นประวัติการณ์",
+        "id": "Dalam usulan anggaran ini, sekitar 390 miliar yen diperkirakan akan dialokasikan, menjadi rekor tertinggi."
       },
-      "start": 11.297,
-      "end": 17.839
+      "start": 17.279,
+      "end": 25.305
     },
     {
-      "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
-      "ruby": "<ruby>外出<rt>がいしゅつ</rt></ruby>する<ruby>時<rt>とき</rt></ruby>は<ruby>足元<rt>あしもと</rt></ruby>にきをつけて、<ruby>時間<rt>じかん</rt></ruby>に<ruby>余裕<rt>よゆう</rt></ruby>をもちましょう。",
-      "cn": "外出时请注意脚下安全，并打出充裕的时间。",
+      "ja": "物価の上昇や若い研究者を増やすことなどを目的に、金額が引き上げられました。",
+      "ruby": "<ruby>物価<rt>ぶっか</rt></ruby>の<ruby>上昇<rt>じょうしょう</rt></ruby>や<ruby>若<rt>わか</rt></ruby>い<ruby>研究者<rt>けんきゅうしゃ</rt></ruby>を<ruby>増<rt>ふ</rt></ruby>やすことなどを<ruby>目的<rt>もくてき</rt></ruby>に、<ruby>金額<rt>きんがく</rt></ruby>が<ruby>引<rt>ひ</rt></ruby>き<ruby>上<rt>あ</rt></ruby>げられました。",
+      "cn": "为了应对物价上涨并增加年轻研究人员等目的，经费金额得到了提升。",
       "translations": {
-        "zh-CN": "外出时请注意脚下安全，并打出充裕的时间。",
-        "zh-TW": "外出時請注意腳下安全，並打出充裕的時間。",
-        "en": "When going out, watch your step and allow plenty of time.",
-        "ja": "外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
-        "ko": "외출할 때는 발조심하고 시간적 여유를 가립시다.",
-        "vi": "Khi ra ngoài hãy chú ý bước đi và chuẩn bị thời gian dư dả.",
-        "th": "เวลาออกไปข้างนอกให้ระวังการเดินและเผื่อเวลาไว้ให้มาก",
-        "id": "Saat bepergian, berhati-hatilah dengan langkah Anda dan sediakan waktu luang."
+        "zh-CN": "为了应对物价上涨并增加年轻研究人员等目的，经费金额得到了提升。",
+        "zh-TW": "為了應對物價上漲並增加年輕研究人員等目的，經費金額得到了提升。",
+        "en": "The amount was raised for purposes such as dealing with rising prices and increasing young researchers.",
+        "ja": "物価の上昇や若い研究者を増やすことなどを目的に、金額が引き上げられました。",
+        "ko": "물가 상승과 젊은 연구자 증가 등을 목적으로 금액이 인상되었습니다.",
+        "vi": "Số tiền đã được tăng lên nhằm mục đích đối phó với vật giá leo thang và gia tăng số lượng các nhà nghiên cứu trẻ.",
+        "th": "จำนวนเงินถูกปรับเพิ่มขึ้นโดยมีวัตถุประสงค์เพื่อรับมือกับภาวะเงินเฟ้อและเพิ่มจำนวนนักวิจัยรุ่นใหม่",
+        "id": "Jumlah tersebut dinaikkan dengan tujuan mengatasi kenaikan harga dan meningkatkan jumlah peneliti muda."
       },
-      "start": 18.189,
-      "end": 24.453
+      "start": 25.655,
+      "end": 33.063
+    },
+    {
+      "ja": "国は、優れた研究環境を整えることによって、日本の技術力を高めたいと考えています。",
+      "ruby": "<ruby>国<rt>くに</rt></ruby>は、<ruby>優<rt>すぐ</rt></ruby>れた<ruby>研究<rt>けんきゅう</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>を<ruby>整<rt>ととの</rt></ruby>えることによって、<ruby>日本<rt>にほん</rt></ruby>の<ruby>技術力<rt>ぎじゅつりょく</rt></ruby>を<ruby>高<rt>たか</rt></ruby>めたいと<ruby>考<rt>かんが</rt></ruby>えています。",
+      "cn": "日本政府希望通过完善优良的研究环境，来进一步提升国家的科技实力。",
+      "translations": {
+        "zh-CN": "日本政府希望通过完善优良的研究环境，来进一步提升国家的科技实力。",
+        "zh-TW": "日本政府希望透過完善優良的研究環境，來進一步提升國家的科技實力。",
+        "en": "The government hopes to enhance Japan's technological capabilities by preparing a superior research environment.",
+        "ja": "国は、優れた研究環境を整えることによって、日本の技術力を高めたいと考えています。",
+        "ko": "정부는 우수한 연구 환경을 정비함으로써 일본의 기술력을 높이고자 합니다.",
+        "vi": "Chính phủ hy vọng sẽ nâng cao năng lực công nghệ của Nhật Bản bằng cách chuẩn bị một môi trường nghiên cứu ưu việt.",
+        "th": "รัฐบาลหวังว่าจะยกระดับความสามารถทางเทคโนโลยีของญี่ปุ่นด้วยการเตรียมสภาพแวดล้อมการวิจัยที่ยอดเยี่ยม",
+        "id": "Pemerintah berharap dapat meningkatkan kemampuan teknologi Jepang dengan mempersiapkan lingkungan penelitian yang unggul."
+      },
+      "start": 33.413,
+      "end": 41.966
     }
   ],
   "vocab": [
     {
-      "word": "大雪",
-      "reading": "おおゆき",
-      "meaning": "大雪",
+      "word": "予算案",
+      "reading": "よさんあん",
+      "meaning": "预算案",
       "meaning_i18n": {
-        "zh-CN": "大雪",
-        "zh-TW": "大雪",
-        "en": "heavy snow",
-        "ja": "おおゆき",
-        "ko": "폭설",
-        "vi": "tuyết lớn",
-        "th": "หิมะตกหนัก",
-        "id": "salju lebat"
+        "zh-CN": "预算案",
+        "zh-TW": "預算案",
+        "en": "budget proposal",
+        "ja": "よさんあん",
+        "ko": "예산안",
+        "vi": "dự thảo ngân sách",
+        "th": "ร่างงบประมาณ",
+        "id": "usulan anggaran"
       },
-      "level": "N4"
+      "level": "N3"
     },
     {
-      "word": "積もる",
-      "reading": "つもる",
-      "meaning": "积聚、积雪",
+      "word": "学術",
+      "reading": "がくじゅつ",
+      "meaning": "学术",
       "meaning_i18n": {
-        "zh-CN": "积聚、积雪",
-        "zh-TW": "積聚、積雪",
-        "en": "to pile up / accumulate",
-        "ja": "つもる",
-        "ko": "쌓이다",
-        "vi": "chất đống / tích tụ",
-        "th": "สะสม / ทับถม",
-        "id": "menumpuk"
+        "zh-CN": "学术",
+        "zh-TW": "學術",
+        "en": "science / academic",
+        "ja": "がくじゅつ",
+        "ko": "학술",
+        "vi": "học thuật",
+        "th": "วิชาการ",
+        "id": "akademik"
       },
-      "level": "N4"
+      "level": "N3"
     },
     {
-      "word": "交通機関",
-      "reading": "こうつうきかん",
-      "meaning": "交通机关",
+      "word": "支援",
+      "reading": "しえん",
+      "meaning": "支援、支持",
       "meaning_i18n": {
-        "zh-CN": "交通机关",
-        "zh-TW": "交通機關",
-        "en": "transportation facilities",
-        "ja": "こうつうきかん",
-        "ko": "교통기관",
-        "vi": "phương tiện giao thông",
-        "th": "การคมนาคมขนส่ง",
-        "id": "sarana transportasi"
+        "zh-CN": "支援、支持",
+        "zh-TW": "支援、支持",
+        "en": "support",
+        "ja": "しえん",
+        "ko": "지원",
+        "vi": "hỗ trợ",
+        "th": "สนับสนุน",
+        "id": "dukungan"
       },
-      "level": "N4"
+      "level": "N3"
     },
     {
-      "word": "注意する",
-      "reading": "ちゅういする",
-      "meaning": "注意",
+      "word": "計上",
+      "reading": "けいじょう",
+      "meaning": "计入、列入预算",
       "meaning_i18n": {
-        "zh-CN": "注意",
-        "zh-TW": "注意",
-        "en": "to be careful",
-        "ja": "ちゅういする",
-        "ko": "주의하다",
-        "vi": "chú ý",
-        "th": "ระมัดระวัง",
-        "id": "berhati-hati"
+        "zh-CN": "计入、列入预算",
+        "zh-TW": "計入、列入預算",
+        "en": "appropriation / budget entry",
+        "ja": "けいじょう",
+        "ko": "계상",
+        "vi": "tính vào / lập dự toán",
+        "th": "การบันทึกบัญชีงบประมาณ",
+        "id": "pencatatan anggaran"
       },
-      "level": "N4"
+      "level": "N3"
     },
     {
-      "word": "外出する",
-      "reading": "がいしゅつする",
-      "meaning": "外出",
+      "word": "引き上げる",
+      "reading": "ひきあげる",
+      "meaning": "提高、提拔",
       "meaning_i18n": {
-        "zh-CN": "外出",
-        "zh-TW": "外出",
-        "en": "to go out",
-        "ja": "がいしゅつする",
-        "ko": "외출하다",
-        "vi": "đi ra ngoài",
-        "th": "ออกไปข้างนอก",
-        "id": "pergi keluar"
+        "zh-CN": "提高、提拔",
+        "zh-TW": "提高、提拔",
+        "en": "to raise / increase",
+        "ja": "ひきあげる",
+        "ko": "인상하다",
+        "vi": "nâng lên",
+        "th": "ขึ้น (ราคา/เงิน)",
+        "id": "menaikkan"
       },
-      "level": "N4"
+      "level": "N3"
     },
     {
-      "word": "余裕",
-      "reading": "よゆう",
-      "meaning": "充裕、余地",
+      "word": "技術力",
+      "reading": "ぎじゅつりょく",
+      "meaning": "技术实力",
       "meaning_i18n": {
-        "zh-CN": "充裕、余地",
-        "zh-TW": "充裕、餘地",
-        "en": "margin / surplus",
-        "ja": "よゆう",
-        "ko": "여유",
-        "vi": "sự dư dả",
-        "th": "ความใจเย็น / ความพร้อม",
-        "id": "kelonggaran"
+        "zh-CN": "技术实力",
+        "zh-TW": "技術實力",
+        "en": "technological capability",
+        "ja": "ぎじゅつりょく",
+        "ko": "기술력",
+        "vi": "năng lực công nghệ",
+        "th": "ความสามารถทางเทคโนโลยี",
+        "id": "kemampuan teknologi"
       },
-      "level": "N4"
+      "level": "N3"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜かもしれません",
-      "meaning": "也许……，可能会……",
+      "pattern": "〜によって",
+      "meaning": "由于……；通过……；根据……",
       "meaning_i18n": {
-        "zh-CN": "也许……，可能会……",
-        "zh-TW": "也許……，可能會……",
-        "en": "might / may do...",
-        "ja": "〜という可能性を表す",
-        "ko": "~일지도 모른다",
-        "vi": "có lẽ là...",
-        "th": "อาจจะ...",
-        "id": "mungkin..."
+        "zh-CN": "由于……；通过……",
+        "zh-TW": "由於……；透過……",
+        "en": "by means of / due to",
+        "ja": "手段や原因を表す",
+        "ko": "~에 의해 / ~때문에",
+        "vi": "bởi / do / thông qua",
+        "th": "โดย / เนื่องจาก",
+        "id": "oleh / karena / dengan"
       },
-      "example": "あしたは雨が降るかもしれません。"
+      "example": "優れた研究環境を整えることによって、日本の技術力を高めたいと考えています。"
     },
     {
-      "pattern": "〜ように呼びかけています",
-      "meaning": "呼吁（大家）……",
+      "pattern": "〜ようにする",
+      "meaning": "设法做到……；努力使……",
       "meaning_i18n": {
-        "zh-CN": "呼吁（大家）……",
-        "zh-TW": "呼籲（大家）……",
-        "en": "appealing / urging to do...",
-        "ja": "〜するように人々に求める",
-        "ko": "~하도록 호소하고 있다",
-        "vi": "kêu gọi hãy...",
-        "th": "เรียกร้องให้...",
-        "id": "menyerukan untuk..."
+        "zh-CN": "设法做到……；努力使……",
+        "zh-TW": "設法做到……；努力使……",
+        "en": "to make sure to do / try to...",
+        "ja": "ある動作を実現するために努力する",
+        "ko": "~하도록 하다",
+        "vi": "cố gắng làm gì đó",
+        "th": "ทำให้... / พยายาม...",
+        "id": "berusaha untuk..."
       },
-      "example": "警察はドライバーに安全運転をするよう呼びかけています。"
+      "example": "若い研究者を増やすことができるように、予算を引き上げました。"
     }
   ],
   "quiz": [
     {
-      "question": "明日の天気と交通について、正しいものはどれですか。",
+      "question": "文科省が来年度の予算案で科研費を増やす理由として、合っているものはどれですか。",
       "options": [
-        "関東地方で大雪になり、雪が積もるおそれがある。",
-        "東京の都心では絶対に雪が降らない。",
-        "交通機関には全く影響がない。",
-        "外出する時は急いで走ったほうがいい。"
+        "大学の建物を新しく作り直すためである",
+        "物価の上昇や若い研究者を増やすためである",
+        "海外から多くの留学生を呼び寄せるためである",
+        "すべての授業をオンライン化するためである"
       ],
-      "answer_index": 0,
-      "explanation": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
+      "answer_index": 1,
+      "explanation": "文章第四句提到“物価の上昇や若い研究者を増やすことなどを目的に、金額が引き上げられました”，因此选项B是正确的。",
       "explanation_i18n": {
-        "zh-CN": "根据文章内容，关东地方大雪且可能会积雪，因此选项A正确。",
-        "zh-TW": "根據文章內容，關東地方大雪且可能會積雪，因此選項A正確。",
-        "en": "According to the article, heavy snow is expected in the Kanto region with possible accumulation, making option A correct.",
-        "ja": "記事によると、関東地方で大雪になり雪が積もるおそれがあるため、選択肢Aが正しいです。",
-        "ko": "기사에 따르면 간토 지방에 폭설이 내려 눈이 쌓일 우려가 있으므로 A가 정답입니다.",
-        "vi": "Theo bài viết, vùng Kanto có tuyết rơi dày và có khả năng tích tụ, nên đáp án A là đúng.",
-        "th": "ตามบทความ ภูมิภาคคันโตจะมีหิมะตกหนักและอาจมีหิมะสะสม ดังนั้นตัวเลือก A จึงถูกต้อง",
-        "id": "Menurut artikel, salju lebat diperkirakan turun di Kanto dengan kemungkinan menumpuk, jadi opsi A benar."
+        "zh-CN": "文章第四句提到“为了应对物价上涨并增加年轻研究人员等目的，经费金额得到了提升”，因此选项B是正确的。",
+        "zh-TW": "文章第四句提到「為了應對物價上漲並增加年輕研究人員等目的，經費金額得到了提升」，因此選項B是正確的。",
+        "en": "The fourth sentence states that the amount was raised to address rising prices and increase young researchers, making option B correct.",
+        "ja": "本文の第4文に「物価の上昇や若い研究者を増やすことなどを目的に、金額が引き上げられました」と書かれているため、選択肢Bが正解です。",
+        "ko": "본문의 네 번째 문장에서 물가 상승과 젊은 연구자 증가 등을 목적으로 금액이 인상되었다고 언급하고 있으므로 B가 정답입니다.",
+        "vi": "Câu thứ tư của bài viết nêu rõ số tiền đã được tăng lên nhằm đối phó với vật giá leo thang và gia tăng nhà nghiên cứu trẻ, do đó đáp án B là đúng.",
+        "th": "ประโยคที่ 4 ของบทความระบุว่าจำนวนเงินถูกปรับเพิ่มขึ้นเพื่อรับมือกับภาวะเงินเฟ้อและเพิ่มจำนวนนักวิจัยรุ่นใหม่ ดังนั้นตัวเลือก B จึงถูกต้อง",
+        "id": "Kalimat keempat menyatakan bahwa jumlah tersebut dinaikkan untuk mengatasi kenaikan harga dan menambah peneliti muda, sehingga opsi B benar."
       }
     }
   ],
-  "date": "2026-12-20",
-  "jp_text": "あすから関東地方の広い範囲で大雪になるおそれがあります。東京の都心でも雪が積もるかもしれません。気象庁は交通機関の乱れに十分注意するよう呼びかけています。外出する時は足元に気をつけて、時間に余裕を持ちましょう。",
-  "cn_text": "从明天开始，关东地区的广阔范围内可能会下大雪。连东京市中心也可能会积雪。气象厅呼吁大家充分注意交通机关的混乱。外出时请注意脚下安全，并打出充裕的时间。",
-  "source_title": "東日本で大雪 東京23区など関東南部も積雪か 交通影響に注意",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261219de94382",
+  "date": "2026-12-21",
+  "jp_text": "文部科学省は、来年度の予算案において学術研究の資金を増やす方向で調整に入りました。この資金は「科研費」と呼ばれ、大学などの優れた研究を支援するために使われます。今回の予算案では、過去最高となるおよそ三千九百億円が計上される見込みです。物価の上昇や若い研究者を増やすことなどを目的に、金額が引き上げられました。国は、優れた研究環境を整えることによって、日本の技術力を高めたいと考えています。",
+  "cn_text": "日本文部科学省已进入协调阶段，拟在明年度预算案中增加学术研究资金。这笔资金被称为“科研费”，用于支持大学等机构的优秀研究。在本次预算案中，预计将创下约3900亿日元的历史最高计入额。为了应对物价上涨并增加年轻研究人员等目的，经费金额得到了提升。日本政府希望通过完善优良的研究环境，来进一步提升国家的科技实力。",
+  "source_title": "文科省 科研費 過去最高の約3900億円計上で調整 来年度予算案",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261216de92713",
   "bili_safe": true,
-  "youtube_id": "uFicIBOJk5U",
-  "bvid": "BV1MCUnz5EgE",
-  "audio_path": "audio/2026-12-20.mp3"
+  "youtube_id": "VhCV8UR5m0o",
+  "bvid": null,
+  "audio_path": "audio/2026-12-21.mp3"
 }
