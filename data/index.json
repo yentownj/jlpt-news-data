@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "日本月球探测器SLIM发现月球内部岩石",
+    "title_ja": "日本の月探査機「SLIM」が月の内部の岩石を発見",
+    "title_i18n": {
+      "zh-CN": "日本月球探测器SLIM发现月球内部岩石",
+      "zh-TW": "日本月球探測器SLIM發現月球內部岩石",
+      "en": "Japan's SLIM lunar probe discovers rocks from inside the Moon",
+      "ja": "日本の月探査機「SLIM」が月の内部の岩石を発見",
+      "ko": "일본 달 탐사선 'SLIM'이 달 내부의 암석을 발견",
+      "vi": "Tàu thám hiểm mặt trăng SLIM của Nhật Bản phát hiện đá từ bên trong mặt trăng",
+      "th": "ยานสำรวจดวงจันทร์ SLIM ของญี่ปุ่นค้นพบหินจากภายในดวงจันทร์",
+      "id": "Wahana antariksa bulan SLIM Jepang menemukan batuan dari dalam bulan"
+    },
+    "level": "N4",
+    "category": "科技科学",
+    "source_title": "日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261221de95411",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-21",
     "title": "文科省科研费拟达历史新高 约3900亿日元",
     "title_ja": "文科省、科研費を過去最高の約3900億円で調整へ",
