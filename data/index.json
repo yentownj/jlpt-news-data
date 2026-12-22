@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "古埃及拉美西斯二世家族棺木被发现",
+    "title_ja": "古代エジプトのひつぎがみつかりました",
+    "title_i18n": {
+      "zh-CN": "古埃及拉美西斯二世家族棺木被发现",
+      "zh-TW": "古埃及拉美西斯二世家族棺木被發現",
+      "en": "Coffin of Ancient Egypt Ramses II family discovered",
+      "ja": "古代エジプトのひつぎがみつかりました",
+      "ko": "고대 이집트 람세스 2세 가문의 관 발견",
+      "vi": "Phát hiện quan tài gia tộc Ramesses II Ai Cập cổ đại",
+      "th": "พบโลงศพตระกูลราเมซิสที่ 2 แห่งอียิปต์โบราณ",
+      "id": "Peti mati keluarga Ramses II Mesir Kuno ditemukan"
+    },
+    "level": "N5",
+    "category": "科技生活",
+    "source_title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-22",
     "title": "日本月球探测器SLIM发现月球内部岩石",
     "title_ja": "日本の月探査機「SLIM」が月の内部の岩石を発見",

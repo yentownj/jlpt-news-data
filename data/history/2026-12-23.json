@@ -1,0 +1,243 @@
+{
+  "title": "古埃及拉美西斯二世家族棺木被发现",
+  "title_ja": "古代エジプトのひつぎがみつかりました",
+  "title_i18n": {
+    "zh-CN": "古埃及拉美西斯二世家族棺木被发现",
+    "zh-TW": "古埃及拉美西斯二世家族棺木被發現",
+    "en": "Coffin of Ancient Egypt Ramses II family discovered",
+    "ja": "古代エジプトのひつぎがみつかりました",
+    "ko": "고대 이집트 람세스 2세 가문의 관 발견",
+    "vi": "Phát hiện quan tài gia tộc Ramesses II Ai Cập cổ đại",
+    "th": "พบโลงศพตระกูลราเมซิสที่ 2 แห่งอียิปต์โบราณ",
+    "id": "Peti mati keluarga Ramses II Mesir Kuno ditemukan"
+  },
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
+  "summary_i18n": {
+    "zh-CN": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
+    "zh-TW": "考古學家在埃及首都附近發現了距今3000多年的拉美西斯二世家族棺木，引發廣泛關注。",
+    "en": "Archaeologists discovered a coffin from the Ramses II family over 3,000 years old near Cairo.",
+    "ja": "エジプトの首都の近くで、3000年以上前の古いひつぎが見つかりました。",
+    "ko": "고고학자들이 이집트 수도 근처에서 3000년이 넘은 람세스 2세 가문의 관을 발견했습니다.",
+    "vi": "Các nhà khảo cổ đã phát hiện quan tài của gia tộc Ramesses II hơn 3.000 năm tuổi gần thủ đô Ai Cập.",
+    "th": "นักโบราณคดีพบโลงศพของครอบครัวราเมซิสที่ 2 อายุมากกว่า 3,000 ปีใกล้เมืองหลวงของอียิปต์",
+    "id": "Arkeolog menemukan peti mati keluarga Ramses II yang berusia lebih dari 3.000 tahun di dekat ibu kota Mesir."
+  },
+  "sentences": [
+    {
+      "ja": "エジプトのちかくで、古いひつぎが見つかりました。",
+      "ruby": "<ruby>エジプト<rt>えじぷと</rt></ruby>のちかくで、<ruby>古<rt>ふる</rt></ruby>いひつぎが<ruby>見<rt>み</rt></ruby>つかりました。",
+      "cn": "在埃及附近发现了一口古老的棺木。",
+      "translations": {
+        "zh-CN": "在埃及附近发现了一口古老的棺木。",
+        "zh-TW": "在埃及附近發現了一口古老的棺木。",
+        "en": "An old coffin was found near Egypt.",
+        "ja": "エジプトのちかくで、古いひつぎが見つかりました。",
+        "ko": "이집트 근처에서 오래된 관이 발견되었습니다.",
+        "vi": "Một chiếc quan tài cũ đã được tìm thấy gần Ai Cập.",
+        "th": "พบโลงศพเก่าแก่ใกล้กับอียิปต์",
+        "id": "Sebuah peti mati tua ditemukan di dekat Mesir."
+      },
+      "start": 0.05,
+      "end": 5.015
+    },
+    {
+      "ja": "これは三千年以上まえのものです。",
+      "ruby": "これは<ruby>三千<rt>さんぜん</rt></ruby><ruby>年以上<rt>ねんいじょう</rt></ruby>まえのものです。",
+      "cn": "这是三千多年前的东西。",
+      "translations": {
+        "zh-CN": "这是三千多年前的东西。",
+        "zh-TW": "這是三千多年前的東西。",
+        "en": "This is more than 3,000 years old.",
+        "ja": "これは三千年以上まえのものです。",
+        "ko": "이것은 3000년 이상 된 것입니다.",
+        "vi": "Đây là vật có từ hơn 3.000 năm trước.",
+        "th": "นี่คือสิ่งของที่มีอายุมากกว่า 3,000 ปี",
+        "id": "Ini berasal dari lebih dari 3.000 tahun yang lalu."
+      },
+      "start": 5.365,
+      "end": 9.262
+    },
+    {
+      "ja": "ゆうめいな王さまの一族のひつぎです。",
+      "ruby": "ゆうめいな<ruby>王<rt>おう</rt></ruby>さまの<ruby>一族<rt>いちぞく</rt></ruby>のひつぎです。",
+      "cn": "这是著名国王家族的棺木。",
+      "translations": {
+        "zh-CN": "这是著名国王家族的棺木。",
+        "zh-TW": "這是著名國王家族的棺木。",
+        "en": "It is a coffin of a famous king's family.",
+        "ja": "ゆうめいな王さまの一族のひつぎです。",
+        "ko": "유명한 왕의 일가 친척의 관입니다.",
+        "vi": "Đó là quan tài của gia tộc một vị vua nổi tiếng.",
+        "th": "นี่คือโลงศพของครอบครัวกษัตริย์ที่มีชื่อเสียง",
+        "id": "Ini adalah peti mati dari keluarga seorang raja terkenal."
+      },
+      "start": 9.612,
+      "end": 13.729
+    },
+    {
+      "ja": "たくさんの人がこのニュースに注目しています。",
+      "ruby": "たくさんのひとがこのニュースに<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
+      "cn": "许多人都在关注这条新闻。",
+      "translations": {
+        "zh-CN": "许多人都在关注这条新闻。",
+        "zh-TW": "許多人都在關注這條新聞。",
+        "en": "Many people are paying attention to this news.",
+        "ja": "たくさんの人がこのニュースに注目しています。",
+        "ko": "많은 사람들이 이 뉴스에 주목하고 있습니다.",
+        "vi": "Nhiều người đang chú ý đến tin tức này.",
+        "th": "ผู้คนจำนวนมากกำลังให้ความสนใจกับข่าวนี้",
+        "id": "Banyak orang memperhatikan berita ini."
+      },
+      "start": 14.079,
+      "end": 18.859
+    }
+  ],
+  "vocab": [
+    {
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": "旧的",
+      "meaning_i18n": {
+        "zh-CN": "旧的",
+        "zh-TW": "舊的",
+        "en": "old",
+        "ja": "古い",
+        "ko": "오래된",
+        "vi": "cũ",
+        "th": "เก่า",
+        "id": "tua"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "王",
+      "reading": "おう",
+      "meaning": "国王",
+      "meaning_i18n": {
+        "zh-CN": "国王",
+        "zh-TW": "國王",
+        "en": "king",
+        "ja": "王",
+        "ko": "왕",
+        "vi": "vua",
+        "th": "กษัตริย์",
+        "id": "raja"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "見つかる",
+      "reading": "みつかる",
+      "meaning": "被发现",
+      "meaning_i18n": {
+        "zh-CN": "被发现",
+        "zh-TW": "被發現",
+        "en": "to be found",
+        "ja": "見つかる",
+        "ko": "발견되다",
+        "vi": "được tìm thấy",
+        "th": "ถูกพบ",
+        "id": "ditemukan"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "人",
+      "reading": "ひと",
+      "meaning": "人",
+      "meaning_i18n": {
+        "zh-CN": "人",
+        "zh-TW": "人",
+        "en": "person",
+        "ja": "人",
+        "ko": "사람",
+        "vi": "người",
+        "th": "คน",
+        "id": "orang"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "ニュース",
+      "reading": "にゅーす",
+      "meaning": "新闻",
+      "meaning_i18n": {
+        "zh-CN": "新闻",
+        "zh-TW": "新聞",
+        "en": "news",
+        "ja": "ニュース",
+        "ko": "뉴스",
+        "vi": "tin tức",
+        "th": "ข่าว",
+        "id": "berita"
+      },
+      "level": "N5"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜て形 ＋ います",
+      "meaning": "正在做…… / 状态持续",
+      "meaning_i18n": {
+        "zh-CN": "正在做…… / 状态持续",
+        "zh-TW": "正在做…… / 狀態持續",
+        "en": "action in progress / state",
+        "ja": "動作の継続や状態を表す",
+        "ko": "~하고 있다",
+        "vi": "đang làm gì...",
+        "th": "กำลังทำ...",
+        "id": "sedang melakukan..."
+      },
+      "example": "たくさんの人がこのニュースに注目しています。"
+    },
+    {
+      "pattern": "〜の（名词修饰）",
+      "meaning": "……的（连接名词）",
+      "meaning_i18n": {
+        "zh-CN": "……的（连接名词）",
+        "zh-TW": "……的（連接名詞）",
+        "en": "possessive or modifying particle",
+        "ja": "名詞と名詞をつなぐ",
+        "ko": "~의",
+        "vi": "của / liên kết danh từ",
+        "th": "ของ",
+        "id": "milik / penghubung nomina"
+      },
+      "example": "ゆうめいな王さまの一族のひつぎです。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "このニュースについて、ただしいものはどれですか。",
+      "options": [
+        "新しいひつぎが見つかりました。",
+        "三千年以上まえのひつぎが見つかりました。",
+        "王さまの家は見つかりませんでした。",
+        "誰もこのニュースを見ていません。"
+      ],
+      "answer_index": 1,
+      "explanation": "文章中提到ひつぎ是三千年以上まえ的东西，因此选项2正确。",
+      "explanation_i18n": {
+        "zh-CN": "文章中明确指出该棺木是三千多年前的，因此选项2正确。",
+        "zh-TW": "文章中明確指出該棺木是三千多年前的，因此選項2正確。",
+        "en": "The article states that the coffin is more than 3,000 years old, so option 2 is correct.",
+        "ja": "本文には三千年以上前のひつぎが見つかったと書かれているため、2番が正しいです。",
+        "ko": "본문에서 3000년이 넘은 관이 발견되었다고 언급하고 있으므로 2번이 정답입니다.",
+        "vi": "Bài viết nêu rõ quan tài có từ hơn 3.000 năm trước, vì vậy đáp án 2 là đúng.",
+        "th": "บทความระบุว่าโลงศพมีอายุมากกว่า 3,000 ปี ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
+        "id": "Artikel menyatakan bahwa peti mati tersebut berusia lebih dari 3.000 tahun, jadi opsi 2 benar."
+      }
+    }
+  ],
+  "date": "2026-12-23",
+  "jp_text": "エジプトのちかくで、古いひつぎが見つかりました。これは三千年以上まえのものです。ゆうめいな王さまの一族のひつぎです。たくさんの人がこのニュースに注目しています。",
+  "cn_text": "在埃及附近发现了一口古老的棺木。这是三千多年前的东西。这是著名国王家族的棺木。许多人都在关注这条新闻。",
+  "source_title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+  "bili_safe": true,
+  "youtube_id": "69-PM_5ASu4",
+  "bvid": "BV1pAUUzLEMd",
+  "audio_path": "audio/2026-12-23.mp3"
+}
