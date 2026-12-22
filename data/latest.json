@@ -1,275 +1,243 @@
 {
-  "title": "日本月球探测器SLIM发现月球内部岩石",
-  "title_ja": "日本の月探査機「SLIM」が月の内部の岩石を発見",
+  "title": "古埃及拉美西斯二世家族棺木被发现",
+  "title_ja": "古代エジプトのひつぎがみつかりました",
   "title_i18n": {
-    "zh-CN": "日本月球探测器SLIM发现月球内部岩石",
-    "zh-TW": "日本月球探測器SLIM發現月球內部岩石",
-    "en": "Japan's SLIM lunar probe discovers rocks from inside the Moon",
-    "ja": "日本の月探査機「SLIM」が月の内部の岩石を発見",
-    "ko": "일본 달 탐사선 'SLIM'이 달 내부의 암석을 발견",
-    "vi": "Tàu thám hiểm mặt trăng SLIM của Nhật Bản phát hiện đá từ bên trong mặt trăng",
-    "th": "ยานสำรวจดวงจันทร์ SLIM ของญี่ปุ่นค้นพบหินจากภายในดวงจันทร์",
-    "id": "Wahana antariksa bulan SLIM Jepang menemukan batuan dari dalam bulan"
+    "zh-CN": "古埃及拉美西斯二世家族棺木被发现",
+    "zh-TW": "古埃及拉美西斯二世家族棺木被發現",
+    "en": "Coffin of Ancient Egypt Ramses II family discovered",
+    "ja": "古代エジプトのひつぎがみつかりました",
+    "ko": "고대 이집트 람세스 2세 가문의 관 발견",
+    "vi": "Phát hiện quan tài gia tộc Ramesses II Ai Cập cổ đại",
+    "th": "พบโลงศพตระกูลราเมซิสที่ 2 แห่งอียิปต์โบราณ",
+    "id": "Peti mati keluarga Ramses II Mesir Kuno ditemukan"
   },
-  "level": "N4",
-  "category": "科技科学",
-  "summary": "日本研究团队通过分析月面探测器SLIM的数据，在月球表面发现了来自地下マントル（地幔）的岩石，这对研究月球起源有重要意义。",
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
   "summary_i18n": {
-    "zh-CN": "日本研究团队通过分析月面探测器SLIM的数据，在月球表面发现了来自地下地幔的岩石，这对研究月球起源有重要意义。",
-    "zh-TW": "日本研究團隊透過分析月面探測器SLIM的數據，在月球表面發現了來自地下地幔的岩石，這對研究月球起源有重要意義。",
-    "en": "A Japanese research group discovered rocks originating from the lunar mantle by analyzing data from the SLIM lunar probe.",
-    "ja": "日本の研究グループが月探査機「SLIM」のデータを分析し、月のマントルに由来する岩石を発見しました。",
-    "ko": "일본 연구 그룹이 달 탐사선 'SLIM'의 데이터를 분석하여 달 맨틀에서 유래한 암석을 발견했습니다.",
-    "vi": "Nhóm nghiên cứu Nhật Bản đã phát hiện ra các loại đá có nguồn gốc từ lớp manti mặt trăng bằng cách phân tích dữ liệu từ tàu thám hiểm SLIM.",
-    "th": "กลุ่มนักวิจัยญี่ปุ่นค้นพบหินที่มีต้นกำเนิดจากชั้นเนื้อโลกของดวงจันทร์จากการวิเคราะห์ข้อมูลของยานสำรวจ SLIM",
-    "id": "Kelompok peneliti Jepang menemukan batuan yang berasalจาก mantel bulan dengan menganalisis data dari wahana SLIM."
+    "zh-CN": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
+    "zh-TW": "考古學家在埃及首都附近發現了距今3000多年的拉美西斯二世家族棺木，引發廣泛關注。",
+    "en": "Archaeologists discovered a coffin from the Ramses II family over 3,000 years old near Cairo.",
+    "ja": "エジプトの首都の近くで、3000年以上前の古いひつぎが見つかりました。",
+    "ko": "고고학자들이 이집트 수도 근처에서 3000년이 넘은 람세스 2세 가문의 관을 발견했습니다.",
+    "vi": "Các nhà khảo cổ đã phát hiện quan tài của gia tộc Ramesses II hơn 3.000 năm tuổi gần thủ đô Ai Cập.",
+    "th": "นักโบราณคดีพบโลงศพของครอบครัวราเมซิสที่ 2 อายุมากกว่า 3,000 ปีใกล้เมืองหลวงของอียิปต์",
+    "id": "Arkeolog menemukan peti mati keluarga Ramses II yang berusia lebih dari 3.000 tahun di dekat ibu kota Mesir."
   },
   "sentences": [
     {
-      "ja": "日本の月探査機「SLIM」は、去年の月に着陸することに成功しました。",
-      "ruby": "日本<ruby>月<rt>つき</rt></ruby><ruby>探査機<rt>たんさき</rt></ruby>「SLIM」は、<ruby>去年<rt>きょねん</rt></ruby><ruby>月<rt>つき</rt></ruby>に<ruby>着陸<rt>ちゃくりく</rt></ruby>することに<ruby>成功<rt>せいこう</rt></ruby>しました。",
-      "cn": "日本的月球探测器“SLIM”去年成功在月球上着陆。",
+      "ja": "エジプトのちかくで、古いひつぎが見つかりました。",
+      "ruby": "<ruby>エジプト<rt>えじぷと</rt></ruby>のちかくで、<ruby>古<rt>ふる</rt></ruby>いひつぎが<ruby>見<rt>み</rt></ruby>つかりました。",
+      "cn": "在埃及附近发现了一口古老的棺木。",
       "translations": {
-        "zh-CN": "日本的月球探测器“SLIM”去年成功在月球上着陆。",
-        "zh-TW": "日本的月球探測器「SLIM」去年成功在月球上著陸。",
-        "en": "Japan's lunar probe \"SLIM\" successfully landed on the moon last year.",
-        "ja": "日本の月探査機「SLIM」は、去年の月に着陸することに成功しました。",
-        "ko": "일본의 달 탐사선 'SLIM'은 지난해 달에 착륙하는 데 성공했습니다.",
-        "vi": "Tàu thám hiểm mặt trăng \"SLIM\" của Nhật Bản đã hạ cánh thành công xuống mặt trăng vào năm ngoái.",
-        "th": "ยานสำรวจดวงจันทร์ \"SLIM\" ของญี่ปุ่นประสบความสำเร็จในการลงจอดบนดวงจันทร์เมื่อปีที่แล้ว",
-        "id": "Wahana antariksa bulan Jepang \"SLIM\" berhasil mendarat di bulan tahun lalu."
+        "zh-CN": "在埃及附近发现了一口古老的棺木。",
+        "zh-TW": "在埃及附近發現了一口古老的棺木。",
+        "en": "An old coffin was found near Egypt.",
+        "ja": "エジプトのちかくで、古いひつぎが見つかりました。",
+        "ko": "이집트 근처에서 오래된 관이 발견되었습니다.",
+        "vi": "Một chiếc quan tài cũ đã được tìm thấy gần Ai Cập.",
+        "th": "พบโลงศพเก่าแก่ใกล้กับอียิปต์",
+        "id": "Sebuah peti mati tua ditemukan di dekat Mesir."
       },
       "start": 0.05,
-      "end": 7.083
+      "end": 5.015
     },
     {
-      "ja": "研究グループがそのデータを詳しく調べました。",
-      "ruby": "<ruby>研究<rt>けんきゅう</rt></ruby>グループがそのデータを<ruby>詳<rt>くわ</rt></ruby>しく<ruby>調<rt>しら</rt></ruby>べました。",
-      "cn": "研究小组仔细调查了这些数据。",
+      "ja": "これは三千年以上まえのものです。",
+      "ruby": "これは<ruby>三千<rt>さんぜん</rt></ruby><ruby>年以上<rt>ねんいじょう</rt></ruby>まえのものです。",
+      "cn": "这是三千多年前的东西。",
       "translations": {
-        "zh-CN": "研究小组仔细调查了这些数据。",
-        "zh-TW": "研究小組仔細調查了這些數據。",
-        "en": "The research group examined the data in detail.",
-        "ja": "研究グループがそのデータを詳しく調べました。",
-        "ko": "연구 그룹이 그 데이터를 자세히 조사했습니다.",
-        "vi": "Nhóm nghiên cứu đã kiểm tra chi tiết dữ liệu đó.",
-        "th": "กลุ่มนักวิจัยได้ตรวจสอบข้อมูลนั้นอย่างละเอียด",
-        "id": "Kelompok peneliti memeriksa data tersebut secara rinci."
+        "zh-CN": "这是三千多年前的东西。",
+        "zh-TW": "這是三千多年前的東西。",
+        "en": "This is more than 3,000 years old.",
+        "ja": "これは三千年以上まえのものです。",
+        "ko": "이것은 3000년 이상 된 것입니다.",
+        "vi": "Đây là vật có từ hơn 3.000 năm trước.",
+        "th": "นี่คือสิ่งของที่มีอายุมากกว่า 3,000 ปี",
+        "id": "Ini berasal dari lebih dari 3.000 tahun yang lalu."
       },
-      "start": 7.433,
-      "end": 12.183
+      "start": 5.365,
+      "end": 9.262
     },
     {
-      "ja": "その結果、月の地下にあるマントルからできた岩石が見つかりました。",
-      "ruby": "その<ruby>結果<rt>けっか</rt></ruby>、<ruby>月<rt>つき</rt></ruby>の<ruby>地下<rt>ちか</rt></ruby>にあるマントルからできた<ruby>岩石<rt>がんせき</rt></ruby>が<ruby>見<rt>み</rt></ruby>つかりました。",
-      "cn": "结果，发现了来自月球地下地幔的岩石。",
+      "ja": "ゆうめいな王さまの一族のひつぎです。",
+      "ruby": "ゆうめいな<ruby>王<rt>おう</rt></ruby>さまの<ruby>一族<rt>いちぞく</rt></ruby>のひつぎです。",
+      "cn": "这是著名国王家族的棺木。",
       "translations": {
-        "zh-CN": "结果，发现了来自月球地下地幔的岩石。",
-        "zh-TW": "結果，發現了來自月球地下地幔的岩石。",
-        "en": "As a result, rocks made from the mantle beneath the moon's surface were found.",
-        "ja": "その結果、月の地下にあるマントルからできた岩石が見つかりました。",
-        "ko": "그 결과, 달 지하에 있는 맨틀에서 만들어진 암석이 발견되었습니다.",
-        "vi": "Kết quả là, người ta đã tìm thấy những tảng đá được tạo ra từ lớp manti bên dưới bề mặt mặt trăng.",
-        "th": "ผลลัพธ์คือ พบหินที่ก่อตัวขึ้นจากชั้นเนื้อโลกใต้พื้นผิวดวงจันทร์",
-        "id": "Hasilnya, ditemukan batuan yang tercipta dari mantel di bawah permukaan bulan."
+        "zh-CN": "这是著名国王家族的棺木。",
+        "zh-TW": "這是著名國王家族的棺木。",
+        "en": "It is a coffin of a famous king's family.",
+        "ja": "ゆうめいな王さまの一族のひつぎです。",
+        "ko": "유명한 왕의 일가 친척의 관입니다.",
+        "vi": "Đó là quan tài của gia tộc một vị vua nổi tiếng.",
+        "th": "นี่คือโลงศพของครอบครัวกษัตริย์ที่มีชื่อเสียง",
+        "id": "Ini adalah peti mati dari keluarga seorang raja terkenal."
       },
-      "start": 12.533,
-      "end": 18.908
+      "start": 9.612,
+      "end": 13.729
     },
     {
-      "ja": "この発見によって、月の成り立ちがわかるようになります。",
-      "ruby": "この<ruby>発見<rt>はっけん</rt></ruby>によって、<ruby>月<rt>つき</rt></ruby>の<ruby>成<rt>なり</rt></ruby>り<ruby>立<rt>た</rt></ruby>ちがわかるようになります。",
-      "cn": "通过这一发现，人们将能够了解月球的起源。",
+      "ja": "たくさんの人がこのニュースに注目しています。",
+      "ruby": "たくさんのひとがこのニュースに<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
+      "cn": "许多人都在关注这条新闻。",
       "translations": {
-        "zh-CN": "通过这一发现，人们将能够了解月球的起源。",
-        "zh-TW": "透過這一發現，人們將能夠了解月球的起源。",
-        "en": "Through this discovery, we will come to understand how the moon was formed.",
-        "ja": "この発見によって、月の成り立ちがわかるようになります。",
-        "ko": "이 발견을 통해 달이 어떻게 만들어졌는지 알 수 있게 됩니다.",
-        "vi": "Thông qua phát hiện này, chúng ta sẽ có thể hiểu được nguồn gốc hình thành của mặt trăng.",
-        "th": "จากการค้นพบนี้ ทำให้เราสามารถเข้าใจถึงกำเนิดของดวงจันทร์ได้",
-        "id": "Melalui penemuan ini, kita akan dapat memahami bagaimana bulan terbentuk."
+        "zh-CN": "许多人都在关注这条新闻。",
+        "zh-TW": "許多人都在關注這條新聞。",
+        "en": "Many people are paying attention to this news.",
+        "ja": "たくさんの人がこのニュースに注目しています。",
+        "ko": "많은 사람들이 이 뉴스에 주목하고 있습니다.",
+        "vi": "Nhiều người đang chú ý đến tin tức này.",
+        "th": "ผู้คนจำนวนมากกำลังให้ความสนใจกับข่าวนี้",
+        "id": "Banyak orang memperhatikan berita ini."
       },
-      "start": 19.258,
-      "end": 24.481
+      "start": 14.079,
+      "end": 18.859
     }
   ],
   "vocab": [
     {
-      "word": "探査機",
-      "reading": "たんさき",
-      "meaning": "探测器",
+      "word": "古い",
+      "reading": "ふるい",
+      "meaning": "旧的",
       "meaning_i18n": {
-        "zh-CN": "探测器",
-        "zh-TW": "探測器",
-        "en": "exploration probe",
-        "ja": "たんさき",
-        "ko": "탐사기",
-        "vi": "tàu thám hiểm",
-        "th": "ยานสำรวจ",
-        "id": "wahana eksplorasi"
+        "zh-CN": "旧的",
+        "zh-TW": "舊的",
+        "en": "old",
+        "ja": "古い",
+        "ko": "오래된",
+        "vi": "cũ",
+        "th": "เก่า",
+        "id": "tua"
       },
-      "level": "N3"
+      "level": "N5"
     },
     {
-      "word": "着陸",
-      "reading": "ちゃくりく",
-      "meaning": "着陆",
+      "word": "王",
+      "reading": "おう",
+      "meaning": "国王",
       "meaning_i18n": {
-        "zh-CN": "着陆",
-        "zh-TW": "著陸",
-        "en": "landing",
-        "ja": "ちゃくりく",
-        "ko": "착륙",
-        "vi": "hạ cánh",
-        "th": "การลงจอด",
-        "id": "pendaratan"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "成功",
-      "reading": "せいこう",
-      "meaning": "成功",
-      "meaning_i18n": {
-        "zh-CN": "成功",
-        "zh-TW": "成功",
-        "en": "success",
-        "ja": "せいこう",
-        "ko": "성공",
-        "vi": "thành công",
-        "th": "ความสำเร็จ",
-        "id": "sukses"
+        "zh-CN": "国王",
+        "zh-TW": "國王",
+        "en": "king",
+        "ja": "王",
+        "ko": "왕",
+        "vi": "vua",
+        "th": "กษัตริย์",
+        "id": "raja"
       },
       "level": "N4"
     },
     {
-      "word": "調べる",
-      "reading": "しらべる",
-      "meaning": "调查",
+      "word": "見つかる",
+      "reading": "みつかる",
+      "meaning": "被发现",
       "meaning_i18n": {
-        "zh-CN": "调查",
-        "zh-TW": "調查",
-        "en": "to investigate / examine",
-        "ja": "しらべる",
-        "ko": "조사하다",
-        "vi": "điều tra",
-        "th": "ตรวจสอบ",
-        "id": "memeriksa"
+        "zh-CN": "被发现",
+        "zh-TW": "被發現",
+        "en": "to be found",
+        "ja": "見つかる",
+        "ko": "발견되다",
+        "vi": "được tìm thấy",
+        "th": "ถูกพบ",
+        "id": "ditemukan"
       },
       "level": "N4"
     },
     {
-      "word": "結果",
-      "reading": "けっか",
-      "meaning": "结果",
+      "word": "人",
+      "reading": "ひと",
+      "meaning": "人",
       "meaning_i18n": {
-        "zh-CN": "结果",
-        "zh-TW": "結果",
-        "en": "result",
-        "ja": "けっか",
-        "ko": "결과",
-        "vi": "kết quả",
-        "th": "ผลลัพธ์",
-        "id": "hasil"
+        "zh-CN": "人",
+        "zh-TW": "人",
+        "en": "person",
+        "ja": "人",
+        "ko": "사람",
+        "vi": "người",
+        "th": "คน",
+        "id": "orang"
       },
-      "level": "N3"
+      "level": "N5"
     },
     {
-      "word": "岩石",
-      "reading": "がんせき",
-      "meaning": "岩石",
+      "word": "ニュース",
+      "reading": "にゅーす",
+      "meaning": "新闻",
       "meaning_i18n": {
-        "zh-CN": "岩石",
-        "zh-TW": "岩石",
-        "en": "rock",
-        "ja": "がんせき",
-        "ko": "암석",
-        "vi": "đá",
-        "th": "หิน",
-        "id": "batuan"
+        "zh-CN": "新闻",
+        "zh-TW": "新聞",
+        "en": "news",
+        "ja": "ニュース",
+        "ko": "뉴스",
+        "vi": "tin tức",
+        "th": "ข่าว",
+        "id": "berita"
       },
-      "level": "N3"
-    },
-    {
-      "word": "発見",
-      "reading": "はっけん",
-      "meaning": "发现",
-      "meaning_i18n": {
-        "zh-CN": "发现",
-        "zh-TW": "發現",
-        "en": "discovery",
-        "ja": "はっけん",
-        "ko": "발견",
-        "vi": "phát hiện",
-        "th": "การค้นพบ",
-        "id": "penemuan"
-      },
-      "level": "N3"
+      "level": "N5"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜ようになる",
-      "meaning": "变得……",
+      "pattern": "〜て形 ＋ います",
+      "meaning": "正在做…… / 状态持续",
       "meaning_i18n": {
-        "zh-CN": "变得……",
-        "zh-TW": "變得……",
-        "en": "to come to do / become capable of...",
-        "ja": "〜という状態に変わる",
-        "ko": "~하게 되다",
-        "vi": "trở nên...",
-        "th": "กลายเป็น...",
-        "id": "mulai menjadi..."
+        "zh-CN": "正在做…… / 状态持续",
+        "zh-TW": "正在做…… / 狀態持續",
+        "en": "action in progress / state",
+        "ja": "動作の継続や状態を表す",
+        "ko": "~하고 있다",
+        "vi": "đang làm gì...",
+        "th": "กำลังทำ...",
+        "id": "sedang melakukan..."
       },
-      "example": "この発見によって、月の成り立ちがわかるようになります。"
+      "example": "たくさんの人がこのニュースに注目しています。"
     },
     {
-      "pattern": "〜することに成功する",
-      "meaning": "成功做……",
+      "pattern": "〜の（名词修饰）",
+      "meaning": "……的（连接名词）",
       "meaning_i18n": {
-        "zh-CN": "成功做……",
-        "zh-TW": "成功做……",
-        "en": "to succeed in doing...",
-        "ja": "〜という動作をうまくやり遂げる",
-        "ko": "~하는 것에 성공하다",
-        "vi": "thành công trong việc...",
-        "th": "ประสบความสำเร็จในการ...",
-        "id": "berhasil melakukan..."
+        "zh-CN": "……的（连接名词）",
+        "zh-TW": "……的（連接名詞）",
+        "en": "possessive or modifying particle",
+        "ja": "名詞と名詞をつなぐ",
+        "ko": "~의",
+        "vi": "của / liên kết danh từ",
+        "th": "ของ",
+        "id": "milik / penghubung nomina"
       },
-      "example": "日本の月探査機「SLIM」は、去年の月に着陸することに成功しました。"
+      "example": "ゆうめいな王さまの一族のひつぎです。"
     }
   ],
   "quiz": [
     {
-      "question": "「SLIM」のデータを調べた結果、何が見つかりましたか。",
+      "question": "このニュースについて、ただしいものはどれですか。",
       "options": [
-        "月の地下のマントルからできた岩石",
-        "新しい月面車とたくさんの水",
-        "月の表面にある新しい生き物",
-        "地球へ戻るための特別な機械"
+        "新しいひつぎが見つかりました。",
+        "三千年以上まえのひつぎが見つかりました。",
+        "王さまの家は見つかりませんでした。",
+        "誰もこのニュースを見ていません。"
       ],
-      "answer_index": 0,
-      "explanation": "文章中提到“その結果、月の地下にあるマントルからできた岩石が見つかりました”，因此正确答案是第一项。",
+      "answer_index": 1,
+      "explanation": "文章中提到ひつぎ是三千年以上まえ的东西，因此选项2正确。",
       "explanation_i18n": {
-        "zh-CN": "文章中提到“结果，发现了来自月球地下地幔的岩石”，因此正确选项是第一项。",
-        "zh-TW": "文章中提到「結果，發現了來自月球地下地幔的岩石」，因此正確選項是第一項。",
-        "en": "The article states that rocks made from the mantle beneath the moon's surface were found, making the first option correct.",
-        "ja": "記事には「月の地下にあるマントルからできた岩石が見つかりました」と書いてあるので、最初の選択肢が正解です。",
-        "ko": "기사에는 '달 지하에 있는 맨틀에서 만들어진 암석이 발견되었습니다'라고 적혀 있으므로 첫 번째 선지가 정답입니다.",
-        "vi": "Bài báo nêu rằng đã tìm thấy những tảng đá từ lớp manti dưới lòng đất của mặt trăng, vì vậy lựa chọn đầu tiên là chính xác.",
-        "th": "บทความระบุว่าพบหินที่สร้างจากชั้นเนื้อโลกใต้พื้นผิวดวงจันทร์ ดังนั้นตัวเลือกแรกจึงถูกต้อง",
-        "id": "Artikel tersebut menyatakan bahwa batuan yang berasal dari mantel di bawah permukaan bulan telah ditemukan, menjadikan pilihan pertama sebagai jawaban yang benar."
+        "zh-CN": "文章中明确指出该棺木是三千多年前的，因此选项2正确。",
+        "zh-TW": "文章中明確指出該棺木是三千多年前的，因此選項2正確。",
+        "en": "The article states that the coffin is more than 3,000 years old, so option 2 is correct.",
+        "ja": "本文には三千年以上前のひつぎが見つかったと書かれているため、2番が正しいです。",
+        "ko": "본문에서 3000년이 넘은 관이 발견되었다고 언급하고 있으므로 2번이 정답입니다.",
+        "vi": "Bài viết nêu rõ quan tài có từ hơn 3.000 năm trước, vì vậy đáp án 2 là đúng.",
+        "th": "บทความระบุว่าโลงศพมีอายุมากกว่า 3,000 ปี ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
+        "id": "Artikel menyatakan bahwa peti mati tersebut berusia lebih dari 3.000 tahun, jadi opsi 2 benar."
       }
     }
   ],
-  "date": "2026-12-22",
-  "jp_text": "日本の月探査機「SLIM」は、去年の月に着陸することに成功しました。研究グループがそのデータを詳しく調べました。その結果、月の地下にあるマントルからできた岩石が見つかりました。この発見によって、月の成り立ちがわかるようになります。",
-  "cn_text": "日本的月球探测器“SLIM”去年成功在月球上着陆。研究小组仔细调查了这些数据。结果，发现了来自月球地下地幔的岩石。通过这一发现，人们将能够了解月球的起源。",
-  "source_title": "日本の月探査機SLIMの観測成果 地下のマントル由来の岩石発見",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261221de95411",
+  "date": "2026-12-23",
+  "jp_text": "エジプトのちかくで、古いひつぎが見つかりました。これは三千年以上まえのものです。ゆうめいな王さまの一族のひつぎです。たくさんの人がこのニュースに注目しています。",
+  "cn_text": "在埃及附近发现了一口古老的棺木。这是三千多年前的东西。这是著名国王家族的棺木。许多人都在关注这条新闻。",
+  "source_title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
   "bili_safe": true,
-  "youtube_id": "OQwV2b6W89g",
-  "bvid": "BV1oHSPz7EWb",
-  "audio_path": "audio/2026-12-22.mp3"
+  "youtube_id": "69-PM_5ASu4",
+  "bvid": null,
+  "audio_path": "audio/2026-12-23.mp3"
 }
