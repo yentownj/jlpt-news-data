@@ -1,243 +1,293 @@
 {
-  "title": "古埃及拉美西斯二世家族棺木被发现",
-  "title_ja": "古代エジプトのひつぎがみつかりました",
+  "title": "2026年最受瞩目的热门歌曲揭晓",
+  "title_ja": "2026年の年間音楽ランキングが発表され、米津玄師さんの楽曲が首位を獲得",
   "title_i18n": {
-    "zh-CN": "古埃及拉美西斯二世家族棺木被发现",
-    "zh-TW": "古埃及拉美西斯二世家族棺木被發現",
-    "en": "Coffin of Ancient Egypt Ramses II family discovered",
-    "ja": "古代エジプトのひつぎがみつかりました",
-    "ko": "고대 이집트 람세스 2세 가문의 관 발견",
-    "vi": "Phát hiện quan tài gia tộc Ramesses II Ai Cập cổ đại",
-    "th": "พบโลงศพตระกูลราเมซิสที่ 2 แห่งอียิปต์โบราณ",
-    "id": "Peti mati keluarga Ramses II Mesir Kuno ditemukan"
+    "zh-CN": "2026年最受瞩目的热门歌曲揭晓",
+    "zh-TW": "2026年最受矚目的熱門歌曲揭曉",
+    "en": "Announcement of the Most Popular Song of 2026",
+    "ja": "2026年の年間音楽ランキングが発表され、米津玄師さんの楽曲が首位を獲得",
+    "ko": "2026년 가장 주목받은 히트곡 발표",
+    "vi": "Công bố bài hát nổi bật nhất năm 2026",
+    "th": "ประกาศเพลงฮิตยอดนิยมประจำปี 2026",
+    "id": "Pengumuman Lagu Terpopuler Tahun 2026"
   },
-  "level": "N5",
-  "category": "科技生活",
-  "summary": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
+  "level": "N2",
+  "category": "文化娱乐",
+  "summary": "2026年度音乐排行榜正式揭晓，米津玄师的歌曲荣登榜首。",
   "summary_i18n": {
-    "zh-CN": "考古学家在埃及首都附近发现了距今3000多年的拉美西斯二世家族棺木，引发广泛关注。",
-    "zh-TW": "考古學家在埃及首都附近發現了距今3000多年的拉美西斯二世家族棺木，引發廣泛關注。",
-    "en": "Archaeologists discovered a coffin from the Ramses II family over 3,000 years old near Cairo.",
-    "ja": "エジプトの首都の近くで、3000年以上前の古いひつぎが見つかりました。",
-    "ko": "고고학자들이 이집트 수도 근처에서 3000년이 넘은 람세스 2세 가문의 관을 발견했습니다.",
-    "vi": "Các nhà khảo cổ đã phát hiện quan tài của gia tộc Ramesses II hơn 3.000 năm tuổi gần thủ đô Ai Cập.",
-    "th": "นักโบราณคดีพบโลงศพของครอบครัวราเมซิสที่ 2 อายุมากกว่า 3,000 ปีใกล้เมืองหลวงของอียิปต์",
-    "id": "Arkeolog menemukan peti mati keluarga Ramses II yang berusia lebih dari 3.000 tahun di dekat ibu kota Mesir."
+    "zh-CN": "2026年度音乐排行榜正式揭晓，米津玄师的歌曲荣登榜首。",
+    "zh-TW": "2026年度音樂排行榜正式揭曉，米津玄師的歌曲榮登榜首。",
+    "en": "The annual music rankings for 2026 have been officially announced, with Kenshi Yonezu's song taking the top spot.",
+    "ja": "2026年度の音楽ランキングが正式に発表され、米津玄師さんの楽曲が1位を獲得しました。",
+    "ko": "2026년도 음악 순위가 공식 발표되었으며 요네즈 켄시의 곡이 1위를 차지했습니다.",
+    "vi": "Bảng xếp hạng âm nhạc năm 2026 đã chính thức được công bố, ca khúc của Kenshi Yonezu giành vị trí dẫn đầu.",
+    "th": "การจัดอันดับเพลงประจำปี 2026 ได้ประกาศอย่างเป็นทางการแล้ว โดยเพลงของ Kenshi Yonezu คว้าอันดับหนึ่งไปครอง",
+    "id": "Peringkat musik tahunan 2026 telah resmi diumumkan, dengan lagu karya Kenshi Yonezu meraih posisi pertama."
   },
   "sentences": [
     {
-      "ja": "エジプトの首都カイロのちかくで、古いひつぎが見つかりました。",
-      "ruby": "<ruby>エジプト<rt>えじぷと</rt></ruby>の<ruby>首都<rt>しゅと</rt></ruby>カイロのちかくで、<ruby>古<rt>ふる</rt></ruby>いひつぎが<ruby>見<rt>み</rt></ruby>つかりました。",
-      "cn": "在埃及首都开罗附近发现了一口古老的棺木。",
+      "ja": "年末を迎え、今年最も人々に愛された音楽の年間ランキングが盛大に発表されました。",
+      "ruby": "年<ruby>末<rt>まつ</rt></ruby>を<ruby>迎<rt>むか</rt></ruby>え、<ruby>今年<rt>ことし</rt></ruby><ruby>最<rt>もっと</rt></ruby>も<ruby>人<rt>ひと</rt></ruby>々に<ruby>愛<rt>あい</rt></ruby>された<ruby>音楽<rt>おんがく</rt></ruby>の<ruby>年間<rt>ねんかん</rt></ruby>ランキングが<ruby>盛大<rt>せいだい</rt></ruby>に<ruby>発表<rt>はっぴょう</rt></ruby>されました。",
+      "cn": "迎来岁末之际，今年最受人们喜爱的年度音乐排行榜盛大发布。",
       "translations": {
-        "zh-CN": "在埃及首都开罗附近发现了一口古老的棺木。",
-        "zh-TW": "在埃及首都開羅附近發現了一口古老的棺木。",
-        "en": "An old coffin was found near Cairo, the capital of Egypt.",
-        "ja": "エジプトの首都カイロのちかくで、古いひつぎが見つかりました。",
-        "ko": "이집트의 수도 카이로 근처에서 오래된 관이 발견되었습니다.",
-        "vi": "Một chiếc quan tài cũ đã được tìm thấy gần Cairo, thủ đô của Ai Cập.",
-        "th": "พบโลงศพเก่าแก่ใกล้ไคโร เมืองหลวงของอียิปต์",
-        "id": "Sebuah peti mati tua ditemukan di dekat Kairo, ibu kota Mesir."
+        "zh-CN": "迎来岁末之际，今年最受人们喜爱的年度音乐排行榜盛大发布。",
+        "zh-TW": "迎來歲末之際，今年最受人們喜愛的年度音樂排行榜盛大發布。",
+        "en": "As the year-end approaches, the annual music rankings of the most beloved songs this year have been grandly announced.",
+        "ja": "年末を迎え、今年最も人々に愛された音楽の年間ランキングが盛大に発表されました。",
+        "ko": "연말을 맞아 올해 가장 사랑받은 음악 연말 순위가 성대하게 발표되었습니다.",
+        "vi": "Khi năm sắp khép lại, bảng xếp hạng âm nhạc thường niên được yêu thích nhất trong năm đã được công bố trọng thể.",
+        "th": "เมื่อใกล้สิ้นปี การจัดอันดับเพลงประจำปีที่ผู้คนชื่นชอบมากที่สุดในปีนี้ได้ถูกประกาศอย่างยิ่งใหญ่",
+        "id": "Menjelang akhir tahun, peringkat musik tahunan yang paling dicintai tahun ini telah diumumkan secara megah."
       },
       "start": 0.05,
-      "end": 5.015
+      "end": 8.013
     },
     {
-      "ja": "これは三千年以上まえのものです。",
-      "ruby": "これは<ruby>三千<rt>さんぜん</rt></ruby><ruby>年以上<rt>ねんいじょう</rt></ruby>まえのものです。",
-      "cn": "这是三千多年前的东西。",
+      "ja": "様々なネット配信サービスにおける再生回数を集計した結果、大きな注目を集めました。",
+      "ruby": "様<ruby>様<rt>さまざま</rt></ruby>なネット<ruby>配信<rt>はいしん</rt></ruby>サービスにおける<ruby>再生<rt>さいせい</rt></ruby><ruby>回数<rt>かいすう</rt></ruby>を<ruby>集計<rt>しゅうけい</rt></ruby>した<ruby>結果<rt>けっか</rt></ruby>、<ruby>大<rt>おお</rt></ruby>きな<ruby>注目<rt>ちゅうもく</rt></ruby>を<ruby>集<rt>あつ</rt></ruby>めました。",
+      "cn": "经过对各大网络流媒体服务播放次数的统计，结果引发了广泛关注。",
       "translations": {
-        "zh-CN": "这是三千多年前的东西。",
-        "zh-TW": "這是三千多年前的東西。",
-        "en": "This is more than 3,000 years old.",
-        "ja": "これは三千年以上まえのものです。",
-        "ko": "이것은 3000년 이상 된 것입니다.",
-        "vi": "Đây là vật có từ hơn 3.000 năm trước.",
-        "th": "นี่คือสิ่งของที่มีอายุมากกว่า 3,000 ปี",
-        "id": "Ini berasal dari lebih dari 3.000 tahun yang lalu."
+        "zh-CN": "经过对各大网络流媒体服务播放次数的统计，结果引发了广泛关注。",
+        "zh-TW": "經過對各大網路串流服務播放次數的統計，結果引發了廣泛關注。",
+        "en": "Based on the aggregation of play counts across various streaming services, the results attracted significant attention.",
+        "ja": "様々なネット配信サービスにおける再生回数を集計した結果、大きな注目を集めました。",
+        "ko": "다양한 인터넷 스트리밍 서비스에서의 재생 횟수를 집계한 결과, 큰 주목을 모았습니다.",
+        "vi": "Kết quả tổng hợp số lần phát trên các dịch vụ phát trực tuyến khác nhau đã thu hút sự chú ý lớn.",
+        "th": "จากการรวบรวมจำนวนการเล่นจากบริการสตรีมมิ่งออนไลน์ต่างๆ ผลลัพธ์ที่ได้ดึงดูดความสนใจอย่างมาก",
+        "id": "Berdasarkan penghitungan jumlah pemutaran di berbagai layanan streaming online, hasilnya menarik perhatian besar."
       },
-      "start": 5.365,
-      "end": 9.262
+      "start": 8.363,
+      "end": 16.363
     },
     {
-      "ja": "ゆうめいな王さまの一族のひつぎです。",
-      "ruby": "ゆうめいな<ruby>王<rt>おう</rt></ruby>さまの<ruby>一族<rt>いちぞく</rt></ruby>のひつぎです。",
-      "cn": "这是著名国王家族的棺木。",
+      "ja": "数々の名曲が競い合う中、米津玄師さんの「IRIS OUT」が見事に1位に輝きました。",
+      "ruby": "数<ruby>々<rt>かずかず</rt></ruby>の<ruby>名曲<rt>めいきょく</rt></ruby>が<ruby>競<rt>きそ</rt></ruby>い<ruby>合<rt>あ</rt></ruby>う<ruby>中<rt>なか</rt></ruby>、<ruby>米津<rt>よねづ</rt></ruby><ruby>玄<rt>げん</rt></ruby><ruby>師<rt>し</rt></ruby>さんの「IRIS OUT」が<ruby>見事<rt>みごと</rt></ruby>に1<ruby>位<rt>い</rt></ruby>に<ruby>輝<rt>かがや</rt></ruby>きました。",
+      "cn": "在众多名曲的激烈竞争中，米津玄师的《IRIS OUT》华丽夺得榜首。",
       "translations": {
-        "zh-CN": "这是著名国王家族的棺木。",
-        "zh-TW": "這是著名國王家族的棺木。",
-        "en": "It is a coffin of a famous king's family.",
-        "ja": "ゆうめいな王さまの一族のひつぎです。",
-        "ko": "유명한 왕의 일가 친척의 관입니다.",
-        "vi": "Đó là quan tài của gia tộc một vị vua nổi tiếng.",
-        "th": "นี่คือโลงศพของครอบครัวกษัตริย์ที่มีชื่อเสียง",
-        "id": "Ini adalah peti mati dari keluarga seorang raja terkenal."
+        "zh-CN": "在众多名曲的激烈竞争中，米津玄师的《IRIS OUT》华丽夺得榜首。",
+        "zh-TW": "在眾多名曲的激烈競爭中，米津玄師的《IRIS OUT》華麗奪得榜首。",
+        "en": "Amidst the competition of numerous masterpieces, Kenshi Yonezu's 'IRIS OUT' brilliantly claimed the number one spot.",
+        "ja": "数々の名曲が競い合う中、米津玄師さんの「IRIS OUT」が見事に1位に輝きました。",
+        "ko": "수많은 명곡들이 경쟁하는 가운데, 요네즈 켄시의 'IRIS OUT'이 당당히 1위를 차지했습니다.",
+        "vi": "Giữa sự cạnh tranh của vô số kiệt tác, ca khúc 'IRIS OUT' của Kenshi Yonezu đã xuất sắc giành vị trí quán quân.",
+        "th": "ท่ามกลางการแข่งขันของบทเพลงชั้นยอดมากมาย เพลง 'IRIS OUT' ของ Kenshi Yonezu คว้าอันดับหนึ่งไปอย่างงดงาม",
+        "id": "Di tengah persaingan berbagai mahakarya, lagu 'IRIS OUT' karya Kenshi Yonezu dengan gemilang meraih posisi pertama."
       },
-      "start": 9.612,
-      "end": 13.729
+      "start": 16.712,
+      "end": 24.55
     },
     {
-      "ja": "たくさんの人がこのニュースに注目しています。",
-      "ruby": "たくさんのひとがこのニュースに<ruby>注目<rt>ちゅうもく</rt></ruby>しています。",
-      "cn": "许多人都在关注这条新闻。",
+      "ja": "この楽曲は独特なメロディと深い歌詞で、多くのリスナーの心をしっかりと掴みました。",
+      "ruby": "この<ruby>楽曲<rt>がっきょく</rt></ruby>は<ruby>独特<rt>どくとく</rt></ruby>なメロディと<ruby>深<rt>ふか</rt></ruby>い<ruby>歌詞<rt>かし</rt></ruby>で、<ruby>多<rt>おお</rt></ruby>くのリスナーの<ruby>心<rt>こころ</rt></ruby>をしっかりと<ruby>掴<rt>つか</rt></ruby>みました。",
+      "cn": "这首歌曲以其独特的旋律和深刻的歌词，牢牢抓住了广大听众的心。",
       "translations": {
-        "zh-CN": "许多人都在关注这条新闻。",
-        "zh-TW": "許多人都在關注這條新聞。",
-        "en": "Many people are paying attention to this news.",
-        "ja": "たくさんの人がこのニュースに注目しています。",
-        "ko": "많은 사람들이 이 뉴스에 주목하고 있습니다.",
-        "vi": "Nhiều người đang chú ý đến tin tức này.",
-        "th": "ผู้คนจำนวนมากกำลังให้ความสนใจกับข่าวนี้",
-        "id": "Banyak orang memperhatikan berita ini."
+        "zh-CN": "这首歌曲以其独特的旋律和深刻的歌词，牢牢抓住了广大听众的心。",
+        "zh-TW": "這首歌曲以其獨特的旋律和深刻的歌詞，牢牢抓住了廣大聽眾的心。",
+        "en": "This song firmly captured the hearts of many listeners with its unique melody and deep lyrics.",
+        "ja": "この楽曲は独特なメロディと深い歌詞で、多くのリスナーの心をしっかりと掴みました。",
+        "ko": "이 곡은 독특한 멜로디와 깊이 있는 가사로 많은 청취자들의 마음을 확실히 사로잡았습니다.",
+        "vi": "Ca khúc này đã nắm giữ trọn vẹn trái tim của nhiều thính giả nhờ giai điệu độc đáo và ca từ sâu sắc.",
+        "th": "เพลงนี้ได้กุมหัวใจของผู้ฟังจำนวนมากด้วยทำนองที่เป็นเอกลักษณ์และเนื้อร้องที่ลึกซึ้ง",
+        "id": "Lagu ini dengan kuat memikat hati banyak pendengar melalui melodi yang unik dan lirik yang mendalam."
       },
-      "start": 14.079,
-      "end": 18.859
+      "start": 24.9,
+      "end": 32.163
+    },
+    {
+      "ja": "日々の生活の中でこの曲を聴く人が増え、社会的なブームへと発展していきました。",
+      "ruby": "<ruby>日日<rt>ひび</rt></ruby>の<ruby>生活<rt>せいかつ</rt></ruby>の<ruby>中<rt>なか</rt></ruby>でこの<ruby>曲<rt>きょく</rt></ruby>を<ruby>聴<rt>き</rt></ruby>く<ruby>人<rt>ひと</rt></ruby>が<ruby>増<rt>ふ</rt></ruby>え、<ruby>社会<rt>しゃかい</rt></ruby><ruby>的<rt>てき</rt></ruby>なブームへと<ruby>発展<rt>はってん</rt></ruby>していきました。",
+      "cn": "日常生活中聆听这首歌的人越来越多，并逐渐发展成为一种社会热潮。",
+      "translations": {
+        "zh-CN": "日常生活中聆听这首歌的人越来越多，并逐渐发展成为一种社会热潮。",
+        "zh-TW": "日常生活中聆聽這首歌的人越來越多，並逐漸發展成為一種社會熱潮。",
+        "en": "The number of people listening to this song in their daily lives increased, developing into a social phenomenon.",
+        "ja": "日々の生活の中でこの曲を聴く人が増え、社会的なブームへと発展していきました。",
+        "ko": "일상생활 속에서 이 곡을 듣는 사람들이 늘어나며 사회적 열풍으로 발전해 나갔습니다.",
+        "vi": "Số lượng người nghe bài hát này trong cuộc sống hàng ngày ngày càng tăng, phát triển thành một hiện tượng xã hội.",
+        "th": "ผู้คนที่ฟังเพลงนี้ในชีวิตประจำวันมีจำนวนเพิ่มขึ้น และพัฒนาจนกลายเป็นกระแสสังคม",
+        "id": "Jumlah orang yang mendengarkan lagu ini dalam kehidupan sehari-hari semakin bertambah, berkembang menjadi fenomena sosial."
+      },
+      "start": 32.513,
+      "end": 39.7
+    },
+    {
+      "ja": "アーティスト本人も、今回の受賞に対してファンへ感謝の気持ちを伝えています。",
+      "ruby": "アーティスト<ruby>本人<rt>ほんにん</rt></ruby>も、<ruby>今回<rt>こんかい</rt></ruby>の<ruby>受賞<rt>じゅしょう</rt></ruby>に<ruby>対<rt>たい</rt></ruby>してファンへ<ruby>感謝<rt>かんしゃ</rt></ruby>の<ruby>気持<rt>きも</rt></ruby>ちを<ruby>伝<rt>つた</rt></ruby>えています。",
+      "cn": "艺人本人也针对此次获奖向粉丝表达了感谢之情。",
+      "translations": {
+        "zh-CN": "艺人本人也针对此次获奖向粉丝表达了感谢之情。",
+        "zh-TW": "藝人本人也針對此次獲獎向粉絲表達了感謝之情。",
+        "en": "The artist himself has also expressed his gratitude to the fans for this award.",
+        "ja": "アーティスト本人も、今回の受賞に対してファンへ感謝の気持ちを伝えています。",
+        "ko": "아티스트 본인도 이번 수상에 대해 팬들에게 감사의 마음을 전하고 있습니다.",
+        "vi": "Chính nghệ sĩ cũng đã gửi lời cảm ơn đến người hâm mộ vì giải thưởng lần này.",
+        "th": "ศิลปินเองก็ได้ส่งความรู้สึกขอบคุณไปยังแฟนๆ สำหรับรางวัลในครั้งนี้ด้วย",
+        "id": "Sang seniman sendiri juga telah menyampaikan rasa terima kasih kepada para penggemar atas penghargaan ini."
+      },
+      "start": 40.05,
+      "end": 46.725
     }
   ],
   "vocab": [
     {
-      "word": "古い",
-      "reading": "ふるい",
-      "meaning": "旧的",
+      "word": "楽曲",
+      "reading": "がっきょく",
+      "meaning": "乐曲，歌曲",
       "meaning_i18n": {
-        "zh-CN": "旧的",
-        "zh-TW": "舊的",
-        "en": "old",
-        "ja": "古い",
-        "ko": "오래된",
-        "vi": "cũ",
-        "th": "เก่า",
-        "id": "tua"
+        "zh-CN": "乐曲，歌曲",
+        "zh-TW": "樂曲，歌曲",
+        "en": "musical composition, song",
+        "ja": "音楽の作品、曲",
+        "ko": "악곡, 곡",
+        "vi": "bản nhạc, bài hát",
+        "th": "บทเพลง, เพลง",
+        "id": "komposisi musik, lagu"
       },
-      "level": "N5"
+      "level": "N2"
     },
     {
-      "word": "王",
-      "reading": "おう",
-      "meaning": "国王",
+      "word": "集計",
+      "reading": "しゅうけい",
+      "meaning": "统计，合计",
       "meaning_i18n": {
-        "zh-CN": "国王",
-        "zh-TW": "國王",
-        "en": "king",
-        "ja": "王",
-        "ko": "왕",
-        "vi": "vua",
-        "th": "กษัตริย์",
-        "id": "raja"
+        "zh-CN": "统计，合计",
+        "zh-TW": "統計，合計",
+        "en": "totaling, aggregation",
+        "ja": "データをまとめて計算すること",
+        "ko": "집계",
+        "vi": "tổng hợp, thống kê",
+        "th": "การรวบรวมและสรุปยอด",
+        "id": "penjumlahan, rekapitulasi"
       },
-      "level": "N4"
+      "level": "N2"
     },
     {
-      "word": "見つかる",
-      "reading": "みつかる",
-      "meaning": "被发现",
+      "word": "競い合う",
+      "reading": "きそいあう",
+      "meaning": "竞争，竞赛",
       "meaning_i18n": {
-        "zh-CN": "被发现",
-        "zh-TW": "被發現",
-        "en": "to be found",
-        "ja": "見つかる",
-        "ko": "발견되다",
-        "vi": "được tìm thấy",
-        "th": "ถูกพบ",
-        "id": "ditemukan"
+        "zh-CN": "竞争，竞赛",
+        "zh-TW": "競爭，競賽",
+        "en": "to compete with each other",
+        "ja": "互いに優劣を争う",
+        "ko": "경쟁하다",
+        "vi": "cạnh tranh lẫn nhau",
+        "th": "แข่งขันกัน",
+        "id": "saling bersaing"
       },
-      "level": "N4"
+      "level": "N2"
     },
     {
-      "word": "人",
-      "reading": "ひと",
-      "meaning": "人",
+      "word": "掴む",
+      "reading": "つかむ",
+      "meaning": "抓住，掌握，赢得",
       "meaning_i18n": {
-        "zh-CN": "人",
-        "zh-TW": "人",
-        "en": "person",
-        "ja": "人",
-        "ko": "사람",
-        "vi": "người",
-        "th": "คน",
-        "id": "orang"
+        "zh-CN": "抓住，掌握，赢得",
+        "zh-TW": "抓住，掌握，贏得",
+        "en": "to catch, to grab, to capture",
+        "ja": "手でしっかりと握る、心をとらえる",
+        "ko": "잡다, 사로잡다",
+        "vi": "nắm, bắt, chiếm được",
+        "th": "คว้า, จับ, ครองใจ",
+        "id": "menangkap, meraih, memikat"
       },
-      "level": "N5"
+      "level": "N3"
     },
     {
-      "word": "ニュース",
-      "reading": "にゅーす",
-      "meaning": "新闻",
+      "word": "発展",
+      "reading": "はってん",
+      "meaning": "发展，扩充",
       "meaning_i18n": {
-        "zh-CN": "新闻",
-        "zh-TW": "新聞",
-        "en": "news",
-        "ja": "ニュース",
-        "ko": "뉴스",
-        "vi": "tin tức",
-        "th": "ข่าว",
-        "id": "berita"
+        "zh-CN": "发展，扩充",
+        "zh-TW": "發展，擴充",
+        "en": "development, expansion",
+        "ja": "物事の勢いが広がって盛んになること",
+        "ko": "발전",
+        "vi": "phát triển",
+        "th": "การพัฒนา, ความเจริญ",
+        "id": "perkembangan, ekspansi"
       },
-      "level": "N5"
+      "level": "N3"
+    },
+    {
+      "word": "受賞",
+      "reading": "じゅしょう",
+      "meaning": "获奖",
+      "meaning_i18n": {
+        "zh-CN": "获奖",
+        "zh-TW": "獲獎",
+        "en": "winning a prize",
+        "ja": "賞を受けること",
+        "ko": "수상",
+        "vi": "nhận giải thưởng",
+        "th": "การได้รับรางวัล",
+        "id": "memenangkan penghargaan"
+      },
+      "level": "N2"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜て形 ＋ います",
-      "meaning": "正在做…… / 状态持续",
+      "pattern": "〜における",
+      "meaning": "在……中，于……（表示时间、地点、领域等）",
       "meaning_i18n": {
-        "zh-CN": "正在做…… / 状态持续",
-        "zh-TW": "正在做…… / 狀態持續",
-        "en": "action in progress / state",
-        "ja": "動作の継続や状態を表す",
-        "ko": "~하고 있다",
-        "vi": "đang làm gì...",
-        "th": "กำลังทำ...",
-        "id": "sedang melakukan..."
+        "zh-CN": "在……中，于……",
+        "zh-TW": "在……中，於……",
+        "en": "in, at, regarding (place, time, field)",
+        "ja": "時間や場所、場面などを表す",
+        "ko": "~에서의, ~에 있어서의",
+        "vi": "tại, ở, trong (địa điểm, thời gian, lĩnh vực)",
+        "th": "ใน, ณ, เกี่ยวกับ (สถานที่, เวลา, ขอบเขต)",
+        "id": "di, pada, dalam (tempat, waktu, bidang)"
       },
-      "example": "たくさんの人がこのニュースに注目しています。"
+      "example": "様々なネット配信サービスにおける再生回数を集計した。"
     },
     {
-      "pattern": "〜の（名词修饰）",
-      "meaning": "……的（连接名词）",
+      "pattern": "〜中（なか / ちゅう）",
+      "meaning": "在……之中，正当……的时候",
       "meaning_i18n": {
-        "zh-CN": "……的（连接名词）",
-        "zh-TW": "……的（連接名詞）",
-        "en": "possessive or modifying particle",
-        "ja": "名詞と名詞をつなぐ",
-        "ko": "~의",
-        "vi": "của / liên kết danh từ",
-        "th": "ของ",
-        "id": "milik / penghubung nomina"
+        "zh-CN": "在……之中",
+        "zh-TW": "在……之中",
+        "en": "in the middle of, amidst",
+        "ja": "ある状態や状況が続いている最中であること",
+        "ko": "~중에, ~하는 가운데",
+        "vi": "trong lúc, giữa lúc",
+        "th": "ท่ามกลาง, ในระหว่างที่",
+        "id": "di tengah-tengah, dalam proses"
       },
-      "example": "ゆうめいな王さまの一族のひつぎです。"
+      "example": "数々の名曲が競い合う中、米津玄師さんの楽曲が1位に輝いた。"
     }
   ],
   "quiz": [
     {
-      "question": "このニュースについて、ただしいものはどれですか。",
+      "question": "本日の記事によると、2026年に最も再生回数が多かった楽曲について正しいものはどれですか。",
       "options": [
-        "新しいひつぎが見つかりました。",
-        "三千年以上まえのひつぎが見つかりました。",
-        "王さまの家は見つかりませんでした。",
-        "誰もこのニュースを見ていません。"
+        "米津玄師さんの「IRIS OUT」がネット配信の再生回数で1位になった。",
+        "米津玄師さんの楽曲ではなく、海外アーティストの曲が首位を獲得した。",
+        "テレビの音楽番組での投票結果によってのみ1位が決定された。",
+        "今年後半から全く話題にならず、年末に突然ランキングから消えた。"
       ],
-      "answer_index": 1,
-      "explanation": "文章中提到ひつぎ是三千年以上まえ的东西，因此选项2正确。",
+      "answer_index": 0,
+      "explanation": "文章明确指出，根据各大网络流媒体服务播放次数的统计，米津玄师的《IRIS OUT》荣登榜首，因此选项1正确。",
       "explanation_i18n": {
-        "zh-CN": "文章中明确指出该棺木是三千多年前的，因此选项2正确。",
-        "zh-TW": "文章中明確指出該棺木是三千多年前的，因此選項2正確。",
-        "en": "The article states that the coffin is more than 3,000 years old, so option 2 is correct.",
-        "ja": "本文には三千年以上前のひつぎが見つかったと書かれているため、2番が正しいです。",
-        "ko": "본문에서 3000년이 넘은 관이 발견되었다고 언급하고 있으므로 2번이 정답입니다.",
-        "vi": "Bài viết nêu rõ quan tài có từ hơn 3.000 năm trước, vì vậy đáp án 2 là đúng.",
-        "th": "บทความระบุว่าโลงศพมีอายุมากกว่า 3,000 ปี ดังนั้นตัวเลือกที่ 2 จึงถูกต้อง",
-        "id": "Artikel menyatakan bahwa peti mati tersebut berusia lebih dari 3.000 tahun, jadi opsi 2 benar."
+        "zh-CN": "文章明确指出，根据各大网络流媒体服务播放次数的统计，米津玄师的《IRIS OUT》荣登榜首，因此选项1正确。",
+        "zh-TW": "文章明確指出，根據各大網路串流服務播放次數的統計，米津玄師的《IRIS OUT》榮登榜首，因此選項1正確。",
+        "en": "The article clearly states that Kenshi Yonezu's 'IRIS OUT' took the top spot based on play counts across streaming services, making option 1 correct.",
+        "ja": "記事では、ネット配信サービスの再生回数集計結果として、米津玄師さんの「IRIS OUT」が1位になったと述べられています。",
+        "ko": "기사에서는 인터넷 스트리밍 서비스 재생 횟수 집계 결과 요네즈 켄시의 'IRIS OUT'이 1위를 차지했다고 언급하고 있습니다.",
+        "vi": "Bài báo nêu rõ rằng dựa trên số lần phát trên các dịch vụ trực tuyến, 'IRIS OUT' của Kenshi Yonezu đã giành vị trí số một.",
+        "th": "บทความระบุชัดเจนว่าจากผลการนับจำนวนการเล่นผ่านบริการสตรีมมิ่ง เพลง 'IRIS OUT' ของ Kenshi Yonezu ได้อันดับหนึ่ง",
+        "id": "Artikel dengan jelas menyatakan bahwa berdasarkan jumlah pemutaran layanan streaming, lagu 'IRIS OUT' karya Kenshi Yonezu meraih posisi pertama."
       }
     }
   ],
-  "date": "2026-12-23",
-  "jp_text": "エジプトの首都カイロのちかくで、古いひつぎが見つかりました。これは三千年以上まえのものです。ゆうめいな王さまの一族のひつぎです。たくさんの人がこのニュースに注目しています。",
-  "cn_text": "在埃及首都开罗附近发现了一口古老的棺木。这是三千多年前的东西。这是著名国王家族的棺木。许多人都在关注这条新闻。",
-  "source_title": "古代エジプト ラムセス2世の一族の“ひつぎ”発見",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261222de95746",
+  "date": "2026-12-24",
+  "jp_text": "年末を迎え、今年最も人々に愛された音楽の年間ランキングが盛大に発表されました。様々なネット配信サービスにおける再生回数を集計した結果、大きな注目を集めました。数々の名曲が競い合う中、米津玄師さんの「IRIS OUT」が見事に1位に輝きました。この楽曲は独特なメロディと深い歌詞で、多くのリスナーの心をしっかりと掴みました。日々の生活の中でこの曲を聴く人が増え、社会的なブームへと発展していきました。アーティスト本人も、今回の受賞に対してファンへ感謝の気持ちを伝えています。",
+  "cn_text": "迎来岁末之际，今年最受人们喜爱的年度音乐排行榜盛大发布。经过对各大网络流媒体服务播放次数的统计，结果引发了广泛关注。在众多名曲的激烈竞争中，米津玄师的《IRIS OUT》华丽夺得榜首。这首歌曲以其独特的旋律和深刻的歌词，牢牢抓住了广大听众的心。日常生活中聆听这首歌的人越来越多，并逐渐发展成为一种社会热潮。艺人本人也针对此次获奖向粉丝表达了感谢之情。",
+  "source_title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96581",
   "bili_safe": true,
-  "youtube_id": "69-PM_5ASu4",
-  "bvid": "BV1pAUUzLEMd",
-  "audio_path": "audio/2026-12-23.mp3"
+  "youtube_id": "sscCIekkgSQ",
+  "bvid": null,
+  "audio_path": "audio/2026-12-24.mp3"
 }
