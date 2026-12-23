@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-24",
+    "title": "2026年最受瞩目的热门歌曲揭晓",
+    "title_ja": "2026年の年間音楽ランキングが発表され、米津玄師さんの楽曲が首位を獲得",
+    "title_i18n": {
+      "zh-CN": "2026年最受瞩目的热门歌曲揭晓",
+      "zh-TW": "2026年最受矚目的熱門歌曲揭曉",
+      "en": "Announcement of the Most Popular Song of 2026",
+      "ja": "2026年の年間音楽ランキングが発表され、米津玄師さんの楽曲が首位を獲得",
+      "ko": "2026년 가장 주목받은 히트곡 발표",
+      "vi": "Công bố bài hát nổi bật nhất năm 2026",
+      "th": "ประกาศเพลงฮิตยอดนิยมประจำปี 2026",
+      "id": "Pengumuman Lagu Terpopuler Tahun 2026"
+    },
+    "level": "N2",
+    "category": "文化娱乐",
+    "source_title": "2026年最も聴かれた楽曲は米津玄師さんの「IRIS OUT」",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96581",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-23",
     "title": "古埃及拉美西斯二世家族棺木被发现",
     "title_ja": "古代エジプトのひつぎがみつかりました",
