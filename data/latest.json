@@ -1,276 +1,293 @@
 {
-  "title": "日本宇宙飞行员诹访理谈首次太空飞行抱负",
-  "title_ja": "宇宙飛行士の諏訪理さん 初飛行への意気込みを語る",
+  "title": "日本书道正式申遗成功列入无形文化遗产",
+  "title_ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
   "title_i18n": {
-    "zh-CN": "日本宇宙飞行员诹访理谈首次太空飞行抱负",
-    "zh-TW": "日本宇宙飛行員諏訪理談首次太空飛行抱負",
-    "en": "Japanese astronaut Makoto Suwa shares aspirations for his first space flight",
-    "ja": "宇宙飛行士の諏訪理さん 初飛行への意気込みを語る",
-    "ko": "일본 우주비행사 스와 마코토, 첫 우주 비행 포부 밝혀",
-    "vi": "Phi hành gia Nhật Bản Makoto Suwa chia sẻ nguyện vọng cho chuyến bay vũ trụ đầu tiên",
-    "th": "นักบินอวกาศชาวญี่ปุ่น มาโกโตะ สุวะ เผยความมุ่งมั่นในการบินสู่อวกาศครั้งแรก",
-    "id": "Astronaut Jepang Makoto Suwa membagikan aspirasinya untuk penerbangan luar angkasa pertamanya"
+    "zh-CN": "日本书道正式申遗成功列入无形文化遗产",
+    "zh-TW": "日本書道正式申遺成功列入無形文化遺產",
+    "en": "Japanese Calligraphy Officially Registered as UNESCO Intangible Cultural Heritage",
+    "ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
+    "ko": "일본의 '서도'가 유네스코 무형문화유산으로 공식 등재",
+    "vi": "Nghệ thuật thư pháp Nhật Bản chính thức được công nhận là Di sản văn hóa phi vật thể của UNESCO",
+    "th": "ศิลปะการเขียนพู่กันญี่ปุ่นได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก",
+    "id": "Seni Kaligrafi Jepang Resmi Ditetapkan sebagai Warisan Budaya Takbenda UNESCO"
   },
-  "level": "N3",
-  "category": "科技生活",
-  "summary": "即将搭乘美国民间宇宙飞船进行首次太空飞行的日本宇宙飞行员诹访理，在东京都内的活动中表达了对飞行的期待与决心。",
+  "level": "N1",
+  "category": "文化艺术",
+  "summary": "承载日本传统审美的“书道”正式入选联合国教科文组织无形文化遗产，引发社会对传统文化传承与创新的热烈讨论。",
   "summary_i18n": {
-    "zh-CN": "即将搭乘美国民间宇宙飞船进行首次太空飞行的日本宇宙飞行员诹访理，在东京都内的活动中表达了对飞行的期待与决心。",
-    "zh-TW": "即將搭乘美國民間宇宙飛船進行首次太空飞行的日本宇宙飛行員諏訪理，在東京都內的活動中表達了對飛行的期待與決心。",
-    "en": "Makoto Suwa, the Japanese astronaut who will make his first space flight aboard a U.S. commercial spacecraft, expressed his enthusiasm and determination at an event in Tokyo.",
-    "ja": "アメリカの民間宇宙船で初めての宇宙飛行を控える宇宙飛行士の諏訪理さんが、都内のイベントでフライトに向けた期待と決意を語りました。",
-    "ko": "미국의 민간 우주선을 타고 첫 우주 비행을 앞둔 우주비행사 스와 마코토가 도쿄 행사에서 비행에 대한 기대와 결의를 밝혔습니다.",
-    "vi": "Phi hành gia Makoto Suwa, người sắp có chuyến bay vũ trụ đầu tiên trên tàu vũ trụ tư nhân của Mỹ, đã bày tỏ sự hào hứng và quyết tâm tại một sự kiện ở Tokyo.",
-    "th": "มาโกโตะ สุวะ นักบินอวกาศชาวญี่ปุ่นที่จะเดินทางขึ้นสู่อวกาศครั้งแรกด้วยยานอวกาศเอกชนของสหรัฐฯ ได้แสดงความกระตือรือร้นและIความมุ่งมั่นในงานอีเวนต์ที่โตเกียว",
-    "id": "Makoto Suwa, astronaut Jepang yang akan melakukan penerbangan luar angkasa pertamanya dengan pesawat ruang angkasa komersial AS, mengungkapkan antusiasme dan tekadnya di sebuah acara di Tokyo."
+    "zh-CN": "承载日本传统审美的“书道”正式入选联合国教科文组织无形文化遗产，引发社会对传统文化传承与创新的热烈讨论。",
+    "zh-TW": "承載日本傳統審美的「書道」正式入選聯合國教科文組織無形文化遺產，引發社會對傳統文化傳承與創新的熱烈討論。",
+    "en": "Japanese calligraphy, embodying traditional aesthetics, has been officially inscribed on the UNESCO Intangible Cultural Heritage list, sparking widespread discussion on cultural transmission and innovation.",
+    "ja": "日本の伝統的な美意識を体現する「書道」がユネスコ無形文化遺産に登録され、伝統文化の継承と革新を巡る議論が活発化している。",
+    "ko": "일본의 전통적 미의식을 담은 '서도'가 유네스코 무형문화유산으로 등재되면서 전통문화의 계승과 혁신에 대한 논의가 활발해지고 있다.",
+    "vi": "Nghệ thuật thư pháp Nhật Bản, thể hiện thẩm mỹ truyền thống, đã chính thức được ghi danh vào danh sách Di sản văn hóa phi vật thể của UNESCO, khơi dậy nhiều cuộc thảo luận về việc kế thừa và đổi mới văn hóa.",
+    "th": "ศิลปะการเขียนพู่กันญี่ปุ่นซึ่งสะท้อนถึงสุนทรียศาสตร์ดั้งเดิมได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก จุดประกายการถกเถียงเกี่ยวกับการสืบสานและนวัตกรรมทางวัฒนธรรม",
+    "id": "Kaligrafi Jepang yang mewujudkan estetika tradisional resmi terdaftar sebagai Warisan Budaya Takbenda UNESCO, memicu diskusi luas tentang pewarisan dan inovasi budaya."
   },
   "sentences": [
     {
-      "ja": "二〇二七年三月以降に初めての宇宙飛行を控えている、宇宙飛行士の諏訪理さんが都内のイベントに登場しました。",
-      "ruby": "<ruby>二<rt>に</rt></ruby><ruby>千<rt>せん</rt></ruby><ruby>二<rt>に</rt></ruby><ruby>十<rt>じゅう</rt></ruby><ruby>七<rt>なな</rt></ruby><ruby>年<rt>ねん</rt></ruby><ruby>三<rt>さん</rt></ruby><ruby>月<rt>がつ</rt></ruby><ruby>以<rt>い</rt></ruby><ruby>降<rt>こう</rt></ruby>に<ruby>初<rt>はじ</rt></ruby>めての<ruby>宇<rt>う</rt></ruby><ruby>宙<rt>ちゅう</rt></ruby><ruby>飛<rt>ひ</rt></ruby><ruby>行<rt>こう</rt></ruby>を<ruby>控<rt>ひか</rt></ruby>えている、<ruby>宇<rt>う</rt></ruby><ruby>宙<rt>ちゅう</rt></ruby><ruby>飛<rt>ひ</rt></ruby><ruby>行<rt>こう</rt></ruby><ruby>士<rt>し</rt></ruby>の<ruby>諏訪<rt>すわ</rt></ruby><ruby>理<rt>り</rt></ruby>さんが<ruby>都内<rt>とない</rt></ruby>のイベントに<ruby>登<rt>とう</rt></ruby><ruby>場<rt>じょう</rt></ruby>しました。",
-      "cn": "即将于2027年3月以后迎来首次太空飞行的宇宙飞行员诹访理先生出席了在都内举办的活动。",
+      "ja": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。",
+      "ruby": "日本<rt>にほん</rt>の<rt>でんとう</rt>文化<rt>ぶんか</rt>である「<rt>しょどう</rt>」が、ユネスコの<rt>むけい</rt>文化<rt>いさん</rt>に<rt>せいしき</rt>に<rt>とうろく</rt>される<rt>みとおし</rt>となった。",
+      "cn": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。",
       "translations": {
-        "zh-CN": "即将于2027年3月以后迎来首次太空飞行的宇宙飞行员诹访理先生出席了在都内举办的活动。",
-        "zh-TW": "即將於2027年3月以後迎來首次太空飛行的宇宙飛行員諏訪理先生出席了在都內舉辦的活動。",
-        "en": "Astronaut Makoto Suwa, who is scheduled to make his first space flight after March 2027, appeared at an event in Tokyo.",
-        "ja": "2027年3月以降に初めての宇宙飛行を控えている、宇宙飛行士の諏訪理さんが都内のイベントに登場しました。",
-        "ko": "2027년 3월 이후 첫 우주 비행을 앞두고 있는 우주비행사 스와 마코토 씨가 도내 행사에 등장했습니다.",
-        "vi": "Phi hành gia Makoto Suwa, người chuẩn bị có chuyến bay vũ trụ đầu tiên sau tháng 3 năm 2027, đã xuất hiện tại một sự kiện ở Tokyo.",
-        "th": "มาโกโตะ สุวะ นักบินอวกาศที่มีกำหนดบินสู่อวกาศครั้งแรกหลังเดือนมีนาคม 2027 ได้ปรากฏตัวในงานอีเวนต์ที่โตเกียว",
-        "id": "Astronaut Makoto Suwa, yang dijadwalkan melakukan penerbangan luar angkasa pertamanya setelah Maret 2027, muncul di sebuah acara di Tokyo."
+        "zh-CN": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。",
+        "zh-TW": "作為日本傳統文化的「書道」預計將被正式登錄為聯合國教科文組織無形文化遺產。",
+        "en": "Japanese calligraphy, a traditional culture, is projected to be officially inscribed as a UNESCO Intangible Cultural Heritage.",
+        "ja": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。",
+        "ko": "일본의 전통문화인 '서도'가 유네스코 무형문화유산으로 정식 등재될 전망이다.",
+        "vi": "Nghệ thuật thư pháp Nhật Bản, một nét văn hóa truyền thống, dự kiến sẽ chính thức được ghi danh vào danh sách Di sản văn hóa phi vật thể của UNESCO.",
+        "th": "ศิลปะการเขียนพู่กันญี่ปุ่นซึ่งเป็นวัฒนธรรมดั้งเดิมคาดว่าจะได้รับการขึ้นทะเบียนอย่างเป็นทางการเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก",
+        "id": "Kaligrafi Jepang sebagai budaya tradisional diperkirakan akan resmi terdaftar sebagai Warisan Budaya Takbenda UNESCO."
       },
       "start": 0.05,
-      "end": 10.171
+      "end": 7.56
     },
     {
-      "ja": "彼はアメリカの民間宇宙船を利用して宇宙へ行く予定で、現在も厳しい訓練を続けています。",
-      "ruby": "かれはアメリカの<ruby>民<rt>みん</rt></ruby><ruby>間<rt>かん</rt></ruby><ruby>宇<rt>う</rt></ruby><ruby>宙<rt>ちゅう</rt></ruby><ruby>船<rt>せん</rt></ruby>を<ruby>利<rt>り</rt></ruby><ruby>用<rt>よう</rt></ruby>して<ruby>宇<rt>う</rt></ruby><ruby>宙<rt>ちゅう</rt></ruby>へいく<ruby>予<rt>よ</rt></ruby><ruby>定<rt>てい</rt></ruby>で、<ruby>現<rt>げん</rt></ruby><ruby>在<rt>ざい</rt></ruby>も<ruby>厳<rt>きび</rt></ruby>しい<ruby>訓<rt>くん</rt></ruby><ruby>練<rt>れん</rt></ruby>を<ruby>続<rt>つづ</rt></ruby>けています。",
-      "cn": "他计划利用美国的民间宇宙飞船前往太空，目前也仍在继续进行严苛的训练。",
+      "ja": "筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。",
+      "ruby": "筆<rt>ふで</rt>と<rt>すみ</rt>を<rt>もち</rt>い<rt>て</rt>文字<rt>もじ</rt>を<rt>しるす</rt>という<rt>こうい</rt>は、<rt>たん</rt>なる<rt>ひっき</rt>の<rt>いき</rt>を<rt>こ</rt>え、<rt>せいしんせい</rt>を<rt>ひょうげん</rt>する<rt>げいじゅつ</rt>として<rt>たかく</rt>きょうか<rt>か</rt>されている。",
+      "cn": "使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。",
       "translations": {
-        "zh-CN": "他计划利用美国的民间宇宙飞船前往太空，目前也仍在继续进行严苛的训练。",
-        "zh-TW": "他計劃利用美國的民間宇宙飛船前往太空，目前也仍在繼續進行嚴苛的訓練。",
-        "en": "He plans to go into space using an American commercial spacecraft and is currently continuing rigorous training.",
-        "ja": "彼はアメリカの民間宇宙船を利用して宇宙へ行く予定で、現在も厳しい訓練を続けています。",
-        "ko": "그는 미국의 민간 우주선을 이용해 우주로 갈 예정이며, 현재도 엄격한 훈련을 계속하고 있습니다.",
-        "vi": "Anh ấy dự định bay vào vũ trụ bằng tàu vũ trụ thương mại của Mỹ và hiện vẫn đang tiếp tục quá trình huấn luyện khắc nghiệt.",
-        "th": "เขามแผนที่จะเดินทางสู่อวกาศโดยใช้ยานอวกาศเชิงพาณิชย์ของสหรัฐฯ และยังคงฝึกฝนอย่างเข้มงวดในปัจจุบัน",
-        "id": "Ia berencana pergi ke luar angkasa menggunakan pesawat ruang angkasa komersial AS dan saat ini terus melanjutkan pelatihan yang ketat."
+        "zh-CN": "使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。",
+        "zh-TW": "使用毛筆與墨汁書寫文字的行為，早已超越了單純書写的範疇，作為表現精神性的藝術獲得了高度評價。",
+        "en": "The act of writing characters using a brush and ink transcends mere writing and is highly evaluated as an art expressing spirituality.",
+        "ja": "筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。",
+        "ko": "붓과 먹을 이용해 글자를 적는 행위는 단순한 필기의 영역을 넘어 정신성을 표현하는 예술로서 높이 평가받고 있다.",
+        "vi": "Hành động viết chữ bằng bút lông và mực đã vượt ra ngoài phạm vi ghi chép đơn thuần và được đánh giá cao như một loại nghệ thuật thể hiện tính tinh thần.",
+        "th": "การกระทำของการเขียนตัวอักษรโดยใช้พู่กันและหมึกก้าวข้ามขอบเขตของการเขียนธรรมดาไปแล้ว และได้รับการยกย่องอย่างสูงว่าเป็นศิลปะที่แสดงออกถึงจิตวิญญาณ",
+        "id": "Tindakan menulis aksara menggunakan kuas dan tinta telah melampaui batas penulisan semata dan dinilai tinggi sebagai seni yang mengekspresikan spiritualitas."
       },
-      "start": 10.521,
-      "end": 19.337
+      "start": 7.91,
+      "end": 18.171
     },
     {
-      "ja": "イベントの中で、彼は初フライトに対する大きな期待と強い意気込みを言葉にしました。",
-      "ruby": "イベントの<ruby>中<rt>なか</rt></ruby>で、かれは<ruby>初<rt>はつ</rt></ruby>フライトに<ruby>対<rt>たい</rt></ruby>する<ruby>大<rt>おお</rt></ruby>きな<ruby>期<rt>き</rt></ruby><ruby>待<rt>たい</rt></ruby>と<ruby>強<rt>つよ</rt></ruby>い<ruby>意<rt>い</rt></ruby><ruby>気<rt>き</rt></ruby><ruby>込<rt>こ</rt></ruby>みを<ruby>言葉<rt>ことば</rt></ruby>にしました。",
-      "cn": "在活动中，他用语言表达了对首次飞行的巨大期待和强烈的决心。",
+      "ja": "近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。",
+      "ruby": "きんねん、デジタル<rt>か</rt>の<rt>なみ</rt>に<rt>ともな</rt>い<rt>てがき</rt>の<rt>きかい</rt>が<rt>げんしょう</rt>せざるをえない<rt>じょうきょう</rt>かにおいて、<rt>こんかい</rt>の<rt>とうろく</rt>は<rt>せかいてき</rt>な<rt>かんしん</rt>を<rt>よびおこ</rt>している。",
+      "cn": "近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。",
       "translations": {
-        "zh-CN": "在活动中，他用语言表达了对首次飞行的巨大期待和强烈的决心。",
-        "zh-TW": "在活動中，他用言語表達了對首次飛行的巨大期待和強烈的決心。",
-        "en": "During the event, he expressed his great expectations and strong determination for his first flight.",
-        "ja": "イベントの中で、彼は初フライトに対する大きな期待と強い意気込みを言葉にしました。",
-        "ko": "행사에서 그는 첫 비행에 대한 큰 기대와 강한 포부를 말로 표현했습니다.",
-        "vi": "Tại sự kiện, anh ấy đã bày tỏ sự kỳ vọng lớn và quyết tâm mạnh mẽ cho chuyến bay đầu tiên của mình.",
-        "th": "ในระหว่างงาน เขาได้กล่าวถึงความคาดหวังอันยิ่งใหญ่และความมุ่งมั่นอันแรงกล้าสำหรับการบินครั้งแรก",
-        "id": "Selama acara tersebut, ia mengungkapkan harapan besar dan tekad kuat untuk penerbangan pertamanya."
+        "zh-CN": "近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。",
+        "zh-TW": "近年來，伴隨數位化浪潮不得不減少手寫機會的情況下，此次登記在世界範圍內引起了強烈關注。",
+        "en": "In recent years, amidst a situation where handwriting opportunities have inevitably decreased due to the wave of digitization, this registration has sparked global interest.",
+        "ja": "近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。",
+        "ko": "최근 디지털화의 물결에 따라 손으로 글을 쓸 기회가 줄어들 수밖에 없는 상황 속에서 이번 등재는 전 세계적인 관심을 불러일으키고 있다.",
+        "vi": "Trong những năm gần đây, giữa bối cảnh cơ hội viết tay buộc phải giảm sút do làn sóng số hóa, việc đăng ký lần này đã thu hút sự quan tâm trên toàn cầu.",
+        "th": "ในช่วง 1 ปีที่ผ่านมาท่ามกลางสถานการณ์ที่โอกาสในการเขียนด้วยมือลดลงอย่างเลี่ยงไม่ได้เนื่องจากคลื่นแห่งดิจิทัล การขึ้นทะเบียนครั้งนี้ได้ปลุกเร้าความสนใจระดับโลก",
+        "id": "Dalam beberapa tahun terakhir, di tengah situasi di mana kesempatan menulis tangan terpaksa berkurang akibat gelombang digitalisasi, pendaftaran ini telah memicu perhatian global."
       },
-      "start": 19.687,
-      "end": 27.463
+      "start": 18.521,
+      "end": 29.283
     },
     {
-      "ja": "多くの人々に支えられていることに感謝しながら、無事に任務を成功させたいと語りました。",
-      "ruby": "<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>々に<ruby>支<rt>ささ</rt></ruby>えられていることに<ruby>感<rt>かん</rt></ruby><ruby>謝<rt>しゃ</rt></ruby>しながら、<ruby>無<rt>ぶ</rt></ruby><ruby>事<rt>じ</rt></ruby>に<ruby>任<rt>にん</rt></ruby><ruby>務<rt>む</rt></ruby>を<ruby>成<rt>せい</rt></ruby><ruby>功<rt>こう</rt></ruby>させたいと<ruby>語<rt>かた</rt></ruby>りました。",
-      "cn": "他表示，在感谢许多人支持的同时，希望能顺利完成任务。",
+      "ja": "この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。",
+      "ruby": "この<rt>ぶんか</rt>いさん<rt>にんてい</rt>を<rt>き</rt>に、<rt>こくない</rt>における<rt>もじ</rt>ぶんか<rt>じゅうようせい</rt>を<rt>さいにんしき</rt>する<rt>うごき</rt>が<rt>つよまり</rt>つつある。",
+      "cn": "以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。",
       "translations": {
-        "zh-CN": "他表示，在感谢许多人支持的同时，希望能顺利完成任务。",
-        "zh-TW": "他表示，在感謝許多人支持的同時，希望能順利完成任務。",
-        "en": "He stated that while being grateful for the support of many people, he wants to successfully complete his mission safely.",
-        "ja": "多くの人々に支えられていることに感謝しながら、無事に任務を成功させたいと語りました。",
-        "ko": "많은 사람들의 지원에 감사하면서 무사히 임무를 성공시키고 싶다고 말했습니다.",
-        "vi": "Anh ấy chia sẻ rằng trong khi biết ơn sự hỗ trợ của nhiều người, anh muốn hoàn thành thành công nhiệm vụ một cách suôn sẻ.",
-        "th": "เขากล่าวว่าในขณะที่รู้สึกขอบคุณสำหรับการสนับสนุนจากหลายๆ คน เขาต้องการทำภารกิจให้สำเร็จลุล่วงไปด้วยดี",
-        "id": "Ia menyatakan bahwa sambil berterima kasih atas dukungan banyak orang, ia ingin berhasil menyelesaikan Misi dengan aman."
+        "zh-CN": "以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。",
+        "zh-TW": "以此文化遺產認定為契機，國內重新認識文字文化重要性的動向正在不斷增強。",
+        "en": "Taking the opportunity of this cultural heritage recognition, the movement to re-recognize the importance of written culture within the country is intensifying.",
+        "ja": "この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。",
+        "ko": "이번 문화유산 인정을 계기로 국내에서 문자 문화의 중요성을 재인식하는 움직임이 강화되고 있다.",
+        "vi": "Nhân cơ hội công nhận di sản văn hóa này, phong trào tái nhận thức tầm quan trọng của văn hóa chữ viết trong nước đang dần mạnh mẽ lên.",
+        "th": "ถือโอกาสจากการรับรองมรดกทางวัฒนธรรมนี้ ความเคลื่อนไหวในการตระหนักถึงความสำคัญของวัฒนธรรมตัวอักษรภายในประเทศกำลังทวีความรุนแรงยิ่งขึ้น",
+        "id": "Memanfaatkan momentum pengakuan warisan budaya ini, gerakan untuk mengakui kembali pentingnya budaya tulisan di dalam negeri semakin menguat."
       },
-      "start": 27.813,
-      "end": 35.642
+      "start": 29.633,
+      "end": 37.86
     },
     {
-      "ja": "彼の挑戦は、これからの日本の宇宙開発にとっても大きな一歩になると期待されています。",
-      "ruby": "かれの<ruby>挑<rt>ちょう</rt></ruby><ruby>戦<rt>せん</rt></ruby>は、これからの<ruby>日本<rt>にほん</rt></ruby>の<ruby>宇<rt>う</rt></ruby><ruby>宙<rt>ちゅう</rt></ruby><ruby>開<rt>かい</rt></ruby><ruby>発<rt>はつ</rt></ruby>にとっても<ruby>大<rt>おお</rt></ruby>きな<ruby>一歩<rt>いっぽ</rt></ruby>になると<ruby>期<rt>き</rt></ruby><ruby>待<rt>たい</rt></ruby>されています。",
-      "cn": "人们期待他的挑战也将成为今后日本宇宙开发的重要一步。",
+      "ja": "教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。",
+      "ruby": "きょういく<rt>げんば</rt>においても、<rt>たん</rt>なる<rt>ぎじゅつ</rt>の<rt>しゅうとく</rt>に<rt>とどまら</rt>ず、<rt>でんとうてき</rt>な<rt>かんせい</rt>を<rt>はぐくむ</rt>きょういくとしての<rt>かち</rt>がいっそう<rt>みなおさ</rt>れている。",
+      "cn": "在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。",
       "translations": {
-        "zh-CN": "人们期待他的挑战也将成为今后日本宇宙开发的重要一步。",
-        "zh-TW": "人們期待他的挑戰也將成為今后日本宇宙開發的重要一步。",
-        "en": "It is expected that his challenge will be a major step forward for Japan's future space development.",
-        "ja": "彼の挑戦は、これからの日本の宇宙開発にとっても大きな一歩になると期待されています。",
-        "ko": "그의 도전은 앞으로의 일본 우주 개발에 있어서도 큰 한 걸음이 될 것으로 기대되고 있습니다.",
-        "vi": "Thử thách của anh ấy được kỳ vọng sẽ là một bước tiến lớn đối với sự phát triển vũ trụ của Nhật Bản trong tương lai.",
-        "th": "มีความคาดหวังว่าความท้าทายของเขาจะเป็นก้าวสำคัญสำหรับการพัฒนาอวกาศของญี่ปุ่นในอนาคต",
-        "id": "Diharapkan bahwa tantangannya akan menjadi langkah maju yang besar bagi pengembangan luar angkasa Jepang di masa depan."
+        "zh-CN": "在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。",
+        "zh-TW": "在教育一線，書道不僅局限于單純技術的掌握，作為培育傳統感性的教育價值也正受到進一步的重新審視。",
+        "en": "In educational settings, beyond merely acquiring technical skills, its value as education fostering traditional sensitivity is being increasingly re-evaluated.",
+        "ja": "教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。",
+        "ko": "교육 현장에서도 단순한 기술 습득에 그치지 않고 전통적 감성을 기르는 교육으로서의 가치가 한층 재조명되고 있다.",
+        "vi": "Tại các cơ sở giáo dục, không chỉ dừng lại ở việc tiếp thu kỹ thuật đơn thuần, giá trị của nó như một nền giáo dục nuôi dưỡng cảm1 tính truyền thống đang được đánh giá lại sâu sắc hơn.",
+        "th": "ในสถานที่จัดการศึกษา ไม่เพียงแต่จำกัดแค่การเรียนรู้ทักษะเท่านั้น แต่คุณค่าในฐานะการศึกษาที่หล่อหลอมความรู้สึกทางประเพณีกลับมาได้รับการทบทวนใหม่อย่างยิ่ง",
+        "id": "Di lingkungan pendidikan, tidak hanya berhenti pada perolehan keterampilan semata, nilai pendidikan yang menumbuhkan kepekaan tradisional semakin ditinjau kembali."
       },
-      "start": 35.992,
-      "end": 44.097
+      "start": 38.21,
+      "end": 48.138
+    },
+    {
+      "ja": "今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+      "ruby": "こんごは、<rt>せだい</rt>や<rt>こっきょう</rt>を<rt>こえ</rt>た<rt>たよう</rt>な<rt>こうりゅう</rt>を<rt>つうじ</rt>て、<rt>しょどう</rt>ぶんか<rt>じぞくかのう</rt>な<rt>はってん</rt>へと<rt>つなげ</rt>ていくことが<rt>求め</rt>られる。",
+      "cn": "今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+      "translations": {
+        "zh-CN": "今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+        "zh-TW": "今後，我們需要透過跨越世代和國界的多元交流，將其引導至書道文化的可持續發展軌道上來。",
+        "en": "Going forward, it is required to connect this to the sustainable development of calligraphy culture through diverse exchanges transcending generations and borders.",
+        "ja": "今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+        "ko": "앞으로 세대와 국경을 뛰어넘는 다양한 교류를 통해 서도 문화의 지속 가능한 발전으로 이어 나가는 것이 요구된다.",
+        "vi": "Trong thời gian tới, việc kết nối thông qua các buổi giao lưu đa dạng vượt qua các thế hệ và biên giới để hướng tới sự phát triển bền vững của nghệ thuật thư pháp là điều cần thiết.",
+        "th": "จากนี้ไป จำเป็นต้องเชื่อมโยงไปสู่การพัฒนาที่ยั่งยืนของวัฒนธรรมการเขียนพู่กันผ่านการแลกเปลี่ยนที่หลากหลายข้ามรุ่นและพรมแดน",
+        "id": "Ke depan, diperlukan untuk menghubungkannya dengan pembangunan berkelanjutan budaya kaligrafi melalui berbagai pertukaran lintas generasi dan batas negara."
+      },
+      "start": 48.488,
+      "end": 57.81
     }
   ],
   "vocab": [
     {
-      "word": "宇宙飛行士",
-      "reading": "うちゅうひこうし",
-      "meaning": "宇宙飞行员",
+      "word": "見通し",
+      "reading": "みとおし",
+      "meaning": "预料、预测",
       "meaning_i18n": {
-        "zh-CN": "宇宙飞行员",
-        "zh-TW": "宇宙飛行員",
-        "en": "astronaut",
-        "ja": "宇宙飛行士",
-        "ko": "우주비행사",
-        "vi": "phi hành gia",
-        "th": "นักบินอวกาศ",
-        "id": "astronaut"
+        "zh-CN": "预料、预测",
+        "zh-TW": "預料、預測",
+        "en": "prospect, outlook",
+        "ja": "先が見えること、予測",
+        "ko": "전망, 예측",
+        "vi": "triển vọng, dự báo",
+        "th": "แนวโน้ม, การคาดการณ์",
+        "id": "prospek, perkiraan"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "控える",
-      "reading": "ひかえる",
-      "meaning": "临近、即将面临",
+      "word": "精神性",
+      "reading": "せいしんせい",
+      "meaning": "精神性",
       "meaning_i18n": {
-        "zh-CN": "临近、即将面临",
-        "zh-TW": "臨近、即將面臨",
-        "en": "to be soon, to be in store for",
-        "ja": "間近に迫る、予定する",
-        "ko": "앞두다",
-        "vi": "sắp đến, chuẩn bị",
-        "th": "กำลังจะมาถึง",
-        "id": "mendekati, bersiap"
+        "zh-CN": "精神性",
+        "zh-TW": "精神性",
+        "en": "spirituality",
+        "ja": "精神的な性質",
+        "ko": "정신성",
+        "vi": "tính thần thánh, tính tinh thần",
+        "th": "ความเป็นจิตวิญญาณ",
+        "id": "spiritualitas"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "民間",
-      "reading": "みんかん",
-      "meaning": "民间",
+      "word": "〜ざるを得ない",
+      "reading": "ざるをえない",
+      "meaning": "不得不……",
       "meaning_i18n": {
-        "zh-CN": "民间",
-        "zh-TW": "民間",
-        "en": "private, civilian",
-        "ja": "民間",
-        "ko": "민간",
-        "vi": "tư nhân, dân sự",
-        "th": "เอกชน,พลเรือน",
-        "id": "swasta"
+        "zh-CN": "不得不……",
+        "zh-TW": "不得不……",
+        "en": "cannot help doing / forced to do",
+        "ja": "したくないが、しなければならない",
+        "ko": "~할 수밖에 없다",
+        "vi": "đành phải...",
+        "th": "อดไม่ได้ที่จะ... / จำต้อง...",
+        "id": "mau tak mau harus..."
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "訓練",
-      "reading": "くんれん",
-      "meaning": "训练",
+      "word": "再認識",
+      "reading": "さいにんしき",
+      "meaning": "重新认识",
       "meaning_i18n": {
-        "zh-CN": "训练",
-        "zh-TW": "訓練",
-        "en": "training",
-        "ja": "訓練",
-        "ko": "훈련",
-        "vi": "huấn luyện",
-        "th": "การฝึกฝน",
-        "id": "pelatihan"
+        "zh-CN": "重新认识",
+        "zh-TW": "重新認識",
+        "en": "re-recognition, re-acknowledgment",
+        "ja": "もう一度認識し直すこと",
+        "ko": "재인식",
+        "vi": "tái nhận thức",
+        "th": "การตระหนักรู้อีกครั้ง",
+        "id": "pengakuan ulang"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "意気込み",
-      "reading": "いきごみ",
-      "meaning": "干劲、热情、抱负",
+      "word": "感性",
+      "reading": "かんせい",
+      "meaning": "感性、感受性",
       "meaning_i18n": {
-        "zh-CN": "干劲、热情、抱负",
-        "zh-TW": "幹勁、熱情、抱負",
-        "en": "enthusiasm, eagerness, determination",
-        "ja": "やる気、意欲",
-        "ko": "의욕, 기개",
-        "vi": "nhiệt huyết, quyết tâm",
-        "th": "ความมุ่งมั่น, ความกระตือรือร้น",
-        "id": "antusiasme, tekad"
+        "zh-CN": "感性、感受性",
+        "zh-TW": "感性、感受性",
+        "en": "sensitivity, sensibility",
+        "ja": "物損を感じ取る能力",
+        "ko": "감성",
+        "vi": "cảm tính",
+        "th": "ความรู้สึกไว, สัมผัส",
+        "id": "sensitivitas"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "感謝",
-      "reading": "かんしゃ",
-      "meaning": "感谢",
+      "word": "持続可能",
+      "reading": "じぞくかのう",
+      "meaning": "可持续的",
       "meaning_i18n": {
-        "zh-CN": "感谢",
-        "zh-TW": "感謝",
-        "en": "gratitude, thanks",
-        "ja": "感謝",
-        "ko": "감사",
-        "vi": "biết ơn, cảm ơn",
-        "th": "ความ,ขอบคุณ",
-        "id": "rasa terima kasih"
+        "zh-CN": "可持续的",
+        "zh-TW": "可持續的",
+        "en": "sustainable",
+        "ja": "維持して続けることができるさま",
+        "ko": "지속 가능",
+        "vi": "bền vững",
+        "th": "ความยั่งยืน",
+        "id": "berkelanjutan"
       },
-      "level": "N3"
+      "level": "N1"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜以降",
-      "meaning": "……之后",
+      "pattern": "〜ざるを得ない",
+      "meaning": "不得不……",
       "meaning_i18n": {
-        "zh-CN": "……之后",
-        "zh-TW": "……之後",
-        "en": "on and after, since",
-        "ja": "ある時を基準にして、それより後",
-        "ko": "~이후",
-        "vi": "kể từ sau...",
-        "th": "ตั้งแต่...เป็นต้นไป",
-        "id": "sejak... dan seterusnya"
+        "zh-CN": "不得不……",
+        "zh-TW": "不得不……",
+        "en": "have no alternative but to...",
+        "ja": "自分の意志に反して、そうしなければならない状況を表す。",
+        "ko": "~하지 않을 수 없다",
+        "vi": "đành phải...",
+        "th": "จำใจต้อง...",
+        "id": "terpaksa harus..."
       },
-      "example": "二〇二七年三月以降に初めての宇宙飛行を控えています。"
+      "example": "予算が足りないため、計画を縮小せざるを得ない。"
     },
     {
-      "pattern": "〜ながら",
-      "meaning": "一边……一边……",
+      "pattern": "〜つつある",
+      "meaning": "正在……（持续变化中）",
       "meaning_i18n": {
-        "zh-CN": "一边……一边……",
-        "zh-TW": "一邊……一邊……",
-        "en": "while, as",
-        "ja": "二つの動作を同時に行う",
-        "ko": "~하면서",
-        "vi": "vừa... vừa...",
-        "th": "ในขณะที่...",
-        "id": "sambil..."
+        "zh-CN": "正在……（持续变化中）",
+        "zh-TW": "正在……（持續變化中）",
+        "en": "is in the process of / gradually...",
+        "ja": "ある状態が進行している最中であることを表す。",
+        "ko": "~해지고 있다",
+        "vi": "đang dần dần...",
+        "th": "กำลัง... (แสดงการเปลี่ยนแปลงที่กำลังดำเนินอยู่)",
+        "id": "sedang dalam proses..."
       },
-      "example": "多くの人々に支えられていることに感謝しながら、任務を成功させたいです。"
+      "example": "世の中のデジタル化に伴い、古い習慣は消えつつある。"
     }
   ],
   "quiz": [
     {
-      "question": "諏訪理さんについて、本文の内容と合っているものはどれですか。",
+      "question": "本文の内容によると、「書道」の無形文化遺産登録に関してどのようなことが述べられていますか。",
       "options": [
-        "すでにアメリカで宇宙飛行を終えている。",
-        "民間宇宙船を利用して初めての宇宙飛行を行う予定である。",
-        "現在は宇宙で厳しい訓練を続けている。",
-        "日本の宇宙開発を終了させると語った。"
+        "デジタル化が進む現代において、手書き文化が完全に廃れたため登録が見送られた。",
+        "単なる技術の習得にとどまらず、精神性や伝統的感性を育む芸術として世界的に高く評価された。",
+        "国内の教育現場では、書道の授業を廃止して新しいデジタル学習を導入する動きが強まっている。",
+        "世代や国境を超えた交流が失われた結果、伝統文化としての価値が急速に低下している。"
       ],
       "answer_index": 1,
-      "explanation": "文章第二句提到“彼はアメリカの民間宇宙船を利用して宇宙へ行く予定で（他计划利用美国的民间宇宙飞船前往太空）”，因此选项B是正确的。选项A与“控えている（即将迎来）”矛盾；选项C错在“现在在宇宙中训练”，文中说的是在地面持续训练；选项D与原文不符。",
+      "explanation": "文章第二段指出，书道超越了单纯文字书写的范畴，作为表现精神性的艺术获得高度评价；第五段提到教育现场也重视其培育传统感性的价值。因此选项2正确。",
       "explanation_i18n": {
-        "zh-CN": "文章第二句提到“他计划利用美国的民间宇宙飞船前往太空”，因此选项B是正确的。选项A时间未到；选项C“在宇宙中训练”错误；选项D与原文不符。",
-        "zh-TW": "文章第二句提到“他計劃利用美國的民間宇宙飛船前往太空”，因此選項B是正確的。選項A時間未到；選項C“在宇宙中訓練”錯誤；選項D與原文不符。",
-        "en": "The second sentence mentions that he plans to go into space using an American commercial spacecraft, making option B correct.",
-        "ja": "本文の2文目にアメリカの民間宇宙船を利用して宇宙へ行く予定であると書かれているため、オプションBが正解です。",
-        "ko": "본문 두 번째 문장에서 미국의 민간 우주선을 이용해 우주로 갈 예정이다라고 언급하고 있으므로 B가 정답입니다.",
-        "vi": "Câu thứ hai của bài viết đề cập rằng anh ấy dự định bay vào vũ trụ bằng tàu vũ trụ thương mại của Mỹ, nên lựa chọn B là chính xác.",
-        "th": "ประโยคที่สองของบทความระบุว่าเขามีแผนที่จะเดินทางสู่อวกาศโดยใช้ยานอวกาศเชิงพาณิชย์ของสหรัฐฯ ดังนั้นตัวเลือก B จึงถูกต้อง",
-        "id": "Kalimat kedua artikel menyebutkan bahwa ia berencana pergi ke luar angkasa menggunakan pesawat ruang angkasa komersial AS, membuat opsi B benar."
+        "zh-CN": "文章第二段指出，书道超越了单纯文字书写的范畴，作为表现精神性的艺术获得高度评价；第五段提到教育现场也重视其培育传统感性的价值。因此选项2正确。",
+        "zh-TW": "文章第二段指出，書道超越了單純文字書写的範疇，作為表現精神性的藝術獲得高度評價；第五段提到教育現場也重視其培育傳統感性的價值。因此選項2正確。",
+        "en": "The second paragraph states that calligraphy transcends mere writing and is highly evaluated as an art expressing spirituality, and the fifth paragraph mentions its value in fostering traditional sensitivity in education. Thus, option 2 is correct.",
+        "ja": "本文の第2段落で、書道は単なる筆記を超えて精神性を表現する芸術として評価されていると述べられ、第5段落でも伝統的感性を育む教育としての価値が指摘されているため、2が正解となる。",
+        "ko": "본문 2문단에서 서도가 단순한 필기를 넘어 정신성을 표현하는 예술로 평가받고 있다고 하였고, 5문단에서도 전통적 감성을 기르는 교육적 가치가 언급되어 있으므로 2번이 정답이다.",
+        "vi": "Đoạn thứ hai của bài báo nêu rõ thư pháp đã vượt qua việc ghi chép đơn thuần và được đánh giá cao như một loại nghệ thuật thể hiện tính tinh thần, đoạn thứ năm cũng nhắc đến giá trị giáo dục nuôi dưỡng cảm tính truyền thống. Do đó phương án 2 là chính xác.",
+        "th": "ย่อหน้าที่สองของบทความระบุว่าการเขียนพู่กันก้าวข้ามการเขียนธรรมดาและได้รับการยกย่องว่าเป็นศิลปะที่แสดงออกถึงจิตวิญญาณ และย่อหน้าที่ห้ากล่าวถึงคุณค่าในการหล่อหลอมความรู้สึกทางประเพณีในการศึกษา ดังนั้น ตัวเลือกที่ 2 จึงถูกต้อง",
+        "id": "Paragraf kedua menyatakan bahwa kaligrafi melampaui penulisan semata dan dinilai tinggi sebagai seni yang mengekspresikan spiritualitas, dan paragraf kelima menyebutkan nilainya dalam menumbuhkan kepekaan tradisional dalam pendidikan. Oleh karena itu, opsi 2 adalah benar."
       }
     }
   ],
-  "date": "2026-12-25",
-  "jp_text": "二〇二七年三月以降に初めての宇宙飛行を控えている、宇宙飛行士の諏訪理さんが都内のイベントに登場しました。彼はアメリカの民間宇宙船を利用して宇宙へ行く予定で、現在も厳しい訓練を続けています。イベントの中で、彼は初フライトに対する大きな期待と強い意気込みを言葉にしました。多くの人々に支えられていることに感謝しながら、無事に任務を成功させたいと語りました。彼の挑戦は、これからの日本の宇宙開発にとっても大きな一歩になると期待されています。",
-  "cn_text": "即将于2027年3月以后迎来首次太空飞行的宇宙飞行员诹访理先生出席了在都内举办的活动。他计划利用美国的民间宇宙飞船前往太空，目前也仍在继续进行严苛的训练。在活动中，他用语言表达了对首次飞行的巨大期待和强烈的决心。他表示，在感谢许多人支持的同时，希望能顺利完成任务。人们期待他的挑战也将成为今后日本宇宙开发的重要一步。",
-  "source_title": "宇宙飛行士 諏訪理さん 初飛行を前に意気込み語る",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96580",
+  "date": "2026-12-26",
+  "jp_text": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+  "cn_text": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+  "source_title": "日本の「書道」が無形文化遺産になった",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96889",
   "bili_safe": true,
-  "youtube_id": "bIrEta16XKQ",
-  "bvid": "BV1o5SazdETk",
-  "audio_path": "audio/2026-12-25.mp3"
+  "youtube_id": "geG4ZRwYFdI",
+  "bvid": null,
+  "audio_path": "audio/2026-12-26.mp3"
 }
