@@ -1,0 +1,293 @@
+{
+  "title": "日本书道正式申遗成功列入无形文化遗产",
+  "title_ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
+  "title_i18n": {
+    "zh-CN": "日本书道正式申遗成功列入无形文化遗产",
+    "zh-TW": "日本書道正式申遺成功列入無形文化遺產",
+    "en": "Japanese Calligraphy Officially Registered as UNESCO Intangible Cultural Heritage",
+    "ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
+    "ko": "일본의 '서도'가 유네스코 무형문화유산으로 공식 등재",
+    "vi": "Nghệ thuật thư pháp Nhật Bản chính thức được công nhận là Di sản văn hóa phi vật thể của UNESCO",
+    "th": "ศิลปะการเขียนพู่กันญี่ปุ่นได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก",
+    "id": "Seni Kaligrafi Jepang Resmi Ditetapkan sebagai Warisan Budaya Takbenda UNESCO"
+  },
+  "level": "N1",
+  "category": "文化艺术",
+  "summary": "承载日本传统审美的“书道”正式入选联合国教科文组织无形文化遗产，引发社会对传统文化传承与创新的热烈讨论。",
+  "summary_i18n": {
+    "zh-CN": "承载日本传统审美的“书道”正式入选联合国教科文组织无形文化遗产，引发社会对传统文化传承与创新的热烈讨论。",
+    "zh-TW": "承載日本傳統審美的「書道」正式入選聯合國教科文組織無形文化遺產，引發社會對傳統文化傳承與創新的熱烈討論。",
+    "en": "Japanese calligraphy, embodying traditional aesthetics, has been officially inscribed on the UNESCO Intangible Cultural Heritage list, sparking widespread discussion on cultural transmission and innovation.",
+    "ja": "日本の伝統的な美意識を体現する「書道」がユネスコ無形文化遺産に登録され、伝統文化の継承と革新を巡る議論が活発化している。",
+    "ko": "일본의 전통적 미의식을 담은 '서도'가 유네스코 무형문화유산으로 등재되면서 전통문화의 계승과 혁신에 대한 논의가 활발해지고 있다.",
+    "vi": "Nghệ thuật thư pháp Nhật Bản, thể hiện thẩm mỹ truyền thống, đã chính thức được ghi danh vào danh sách Di sản văn hóa phi vật thể của UNESCO, khơi dậy nhiều cuộc thảo luận về việc kế thừa và đổi mới văn hóa.",
+    "th": "ศิลปะการเขียนพู่กันญี่ปุ่นซึ่งสะท้อนถึงสุนทรียศาสตร์ดั้งเดิมได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก จุดประกายการถกเถียงเกี่ยวกับการสืบสานและนวัตกรรมทางวัฒนธรรม",
+    "id": "Kaligrafi Jepang yang mewujudkan estetika tradisional resmi terdaftar sebagai Warisan Budaya Takbenda UNESCO, memicu diskusi luas tentang pewarisan dan inovasi budaya."
+  },
+  "sentences": [
+    {
+      "ja": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。",
+      "ruby": "日本<rt>にほん</rt>の<rt>でんとう</rt>文化<rt>ぶんか</rt>である「<rt>しょどう</rt>」が、ユネスコの<rt>むけい</rt>文化<rt>いさん</rt>に<rt>せいしき</rt>に<rt>とうろく</rt>される<rt>みとおし</rt>となった。",
+      "cn": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。",
+      "translations": {
+        "zh-CN": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。",
+        "zh-TW": "作為日本傳統文化的「書道」預計將被正式登錄為聯合國教科文組織無形文化遺產。",
+        "en": "Japanese calligraphy, a traditional culture, is projected to be officially inscribed as a UNESCO Intangible Cultural Heritage.",
+        "ja": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。",
+        "ko": "일본의 전통문화인 '서도'가 유네스코 무형문화유산으로 정식 등재될 전망이다.",
+        "vi": "Nghệ thuật thư pháp Nhật Bản, một nét văn hóa truyền thống, dự kiến sẽ chính thức được ghi danh vào danh sách Di sản văn hóa phi vật thể của UNESCO.",
+        "th": "ศิลปะการเขียนพู่กันญี่ปุ่นซึ่งเป็นวัฒนธรรมดั้งเดิมคาดว่าจะได้รับการขึ้นทะเบียนอย่างเป็นทางการเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก",
+        "id": "Kaligrafi Jepang sebagai budaya tradisional diperkirakan akan resmi terdaftar sebagai Warisan Budaya Takbenda UNESCO."
+      },
+      "start": 0.05,
+      "end": 7.56
+    },
+    {
+      "ja": "筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。",
+      "ruby": "筆<rt>ふで</rt>と<rt>すみ</rt>を<rt>もち</rt>い<rt>て</rt>文字<rt>もじ</rt>を<rt>しるす</rt>という<rt>こうい</rt>は、<rt>たん</rt>なる<rt>ひっき</rt>の<rt>いき</rt>を<rt>こ</rt>え、<rt>せいしんせい</rt>を<rt>ひょうげん</rt>する<rt>げいじゅつ</rt>として<rt>たかく</rt>きょうか<rt>か</rt>されている。",
+      "cn": "使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。",
+      "translations": {
+        "zh-CN": "使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。",
+        "zh-TW": "使用毛筆與墨汁書寫文字的行為，早已超越了單純書写的範疇，作為表現精神性的藝術獲得了高度評價。",
+        "en": "The act of writing characters using a brush and ink transcends mere writing and is highly evaluated as an art expressing spirituality.",
+        "ja": "筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。",
+        "ko": "붓과 먹을 이용해 글자를 적는 행위는 단순한 필기의 영역을 넘어 정신성을 표현하는 예술로서 높이 평가받고 있다.",
+        "vi": "Hành động viết chữ bằng bút lông và mực đã vượt ra ngoài phạm vi ghi chép đơn thuần và được đánh giá cao như một loại nghệ thuật thể hiện tính tinh thần.",
+        "th": "การกระทำของการเขียนตัวอักษรโดยใช้พู่กันและหมึกก้าวข้ามขอบเขตของการเขียนธรรมดาไปแล้ว และได้รับการยกย่องอย่างสูงว่าเป็นศิลปะที่แสดงออกถึงจิตวิญญาณ",
+        "id": "Tindakan menulis aksara menggunakan kuas dan tinta telah melampaui batas penulisan semata dan dinilai tinggi sebagai seni yang mengekspresikan spiritualitas."
+      },
+      "start": 7.91,
+      "end": 18.171
+    },
+    {
+      "ja": "近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。",
+      "ruby": "きんねん、デジタル<rt>か</rt>の<rt>なみ</rt>に<rt>ともな</rt>い<rt>てがき</rt>の<rt>きかい</rt>が<rt>げんしょう</rt>せざるをえない<rt>じょうきょう</rt>かにおいて、<rt>こんかい</rt>の<rt>とうろく</rt>は<rt>せかいてき</rt>な<rt>かんしん</rt>を<rt>よびおこ</rt>している。",
+      "cn": "近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。",
+      "translations": {
+        "zh-CN": "近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。",
+        "zh-TW": "近年來，伴隨數位化浪潮不得不減少手寫機會的情況下，此次登記在世界範圍內引起了強烈關注。",
+        "en": "In recent years, amidst a situation where handwriting opportunities have inevitably decreased due to the wave of digitization, this registration has sparked global interest.",
+        "ja": "近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。",
+        "ko": "최근 디지털화의 물결에 따라 손으로 글을 쓸 기회가 줄어들 수밖에 없는 상황 속에서 이번 등재는 전 세계적인 관심을 불러일으키고 있다.",
+        "vi": "Trong những năm gần đây, giữa bối cảnh cơ hội viết tay buộc phải giảm sút do làn sóng số hóa, việc đăng ký lần này đã thu hút sự quan tâm trên toàn cầu.",
+        "th": "ในช่วง 1 ปีที่ผ่านมาท่ามกลางสถานการณ์ที่โอกาสในการเขียนด้วยมือลดลงอย่างเลี่ยงไม่ได้เนื่องจากคลื่นแห่งดิจิทัล การขึ้นทะเบียนครั้งนี้ได้ปลุกเร้าความสนใจระดับโลก",
+        "id": "Dalam beberapa tahun terakhir, di tengah situasi di mana kesempatan menulis tangan terpaksa berkurang akibat gelombang digitalisasi, pendaftaran ini telah memicu perhatian global."
+      },
+      "start": 18.521,
+      "end": 29.283
+    },
+    {
+      "ja": "この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。",
+      "ruby": "この<rt>ぶんか</rt>いさん<rt>にんてい</rt>を<rt>き</rt>に、<rt>こくない</rt>における<rt>もじ</rt>ぶんか<rt>じゅうようせい</rt>を<rt>さいにんしき</rt>する<rt>うごき</rt>が<rt>つよまり</rt>つつある。",
+      "cn": "以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。",
+      "translations": {
+        "zh-CN": "以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。",
+        "zh-TW": "以此文化遺產認定為契機，國內重新認識文字文化重要性的動向正在不斷增強。",
+        "en": "Taking the opportunity of this cultural heritage recognition, the movement to re-recognize the importance of written culture within the country is intensifying.",
+        "ja": "この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。",
+        "ko": "이번 문화유산 인정을 계기로 국내에서 문자 문화의 중요성을 재인식하는 움직임이 강화되고 있다.",
+        "vi": "Nhân cơ hội công nhận di sản văn hóa này, phong trào tái nhận thức tầm quan trọng của văn hóa chữ viết trong nước đang dần mạnh mẽ lên.",
+        "th": "ถือโอกาสจากการรับรองมรดกทางวัฒนธรรมนี้ ความเคลื่อนไหวในการตระหนักถึงความสำคัญของวัฒนธรรมตัวอักษรภายในประเทศกำลังทวีความรุนแรงยิ่งขึ้น",
+        "id": "Memanfaatkan momentum pengakuan warisan budaya ini, gerakan untuk mengakui kembali pentingnya budaya tulisan di dalam negeri semakin menguat."
+      },
+      "start": 29.633,
+      "end": 37.86
+    },
+    {
+      "ja": "教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。",
+      "ruby": "きょういく<rt>げんば</rt>においても、<rt>たん</rt>なる<rt>ぎじゅつ</rt>の<rt>しゅうとく</rt>に<rt>とどまら</rt>ず、<rt>でんとうてき</rt>な<rt>かんせい</rt>を<rt>はぐくむ</rt>きょういくとしての<rt>かち</rt>がいっそう<rt>みなおさ</rt>れている。",
+      "cn": "在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。",
+      "translations": {
+        "zh-CN": "在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。",
+        "zh-TW": "在教育一線，書道不僅局限于單純技術的掌握，作為培育傳統感性的教育價值也正受到進一步的重新審視。",
+        "en": "In educational settings, beyond merely acquiring technical skills, its value as education fostering traditional sensitivity is being increasingly re-evaluated.",
+        "ja": "教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。",
+        "ko": "교육 현장에서도 단순한 기술 습득에 그치지 않고 전통적 감성을 기르는 교육으로서의 가치가 한층 재조명되고 있다.",
+        "vi": "Tại các cơ sở giáo dục, không chỉ dừng lại ở việc tiếp thu kỹ thuật đơn thuần, giá trị của nó như một nền giáo dục nuôi dưỡng cảm1 tính truyền thống đang được đánh giá lại sâu sắc hơn.",
+        "th": "ในสถานที่จัดการศึกษา ไม่เพียงแต่จำกัดแค่การเรียนรู้ทักษะเท่านั้น แต่คุณค่าในฐานะการศึกษาที่หล่อหลอมความรู้สึกทางประเพณีกลับมาได้รับการทบทวนใหม่อย่างยิ่ง",
+        "id": "Di lingkungan pendidikan, tidak hanya berhenti pada perolehan keterampilan semata, nilai pendidikan yang menumbuhkan kepekaan tradisional semakin ditinjau kembali."
+      },
+      "start": 38.21,
+      "end": 48.138
+    },
+    {
+      "ja": "今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+      "ruby": "こんごは、<rt>せだい</rt>や<rt>こっきょう</rt>を<rt>こえ</rt>た<rt>たよう</rt>な<rt>こうりゅう</rt>を<rt>つうじ</rt>て、<rt>しょどう</rt>ぶんか<rt>じぞくかのう</rt>な<rt>はってん</rt>へと<rt>つなげ</rt>ていくことが<rt>求め</rt>られる。",
+      "cn": "今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+      "translations": {
+        "zh-CN": "今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+        "zh-TW": "今後，我們需要透過跨越世代和國界的多元交流，將其引導至書道文化的可持續發展軌道上來。",
+        "en": "Going forward, it is required to connect this to the sustainable development of calligraphy culture through diverse exchanges transcending generations and borders.",
+        "ja": "今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+        "ko": "앞으로 세대와 국경을 뛰어넘는 다양한 교류를 통해 서도 문화의 지속 가능한 발전으로 이어 나가는 것이 요구된다.",
+        "vi": "Trong thời gian tới, việc kết nối thông qua các buổi giao lưu đa dạng vượt qua các thế hệ và biên giới để hướng tới sự phát triển bền vững của nghệ thuật thư pháp là điều cần thiết.",
+        "th": "จากนี้ไป จำเป็นต้องเชื่อมโยงไปสู่การพัฒนาที่ยั่งยืนของวัฒนธรรมการเขียนพู่กันผ่านการแลกเปลี่ยนที่หลากหลายข้ามรุ่นและพรมแดน",
+        "id": "Ke depan, diperlukan untuk menghubungkannya dengan pembangunan berkelanjutan budaya kaligrafi melalui berbagai pertukaran lintas generasi dan batas negara."
+      },
+      "start": 48.488,
+      "end": 57.81
+    }
+  ],
+  "vocab": [
+    {
+      "word": "見通し",
+      "reading": "みとおし",
+      "meaning": "预料、预测",
+      "meaning_i18n": {
+        "zh-CN": "预料、预测",
+        "zh-TW": "預料、預測",
+        "en": "prospect, outlook",
+        "ja": "先が見えること、予測",
+        "ko": "전망, 예측",
+        "vi": "triển vọng, dự báo",
+        "th": "แนวโน้ม, การคาดการณ์",
+        "id": "prospek, perkiraan"
+      },
+      "level": "N1"
+    },
+    {
+      "word": "精神性",
+      "reading": "せいしんせい",
+      "meaning": "精神性",
+      "meaning_i18n": {
+        "zh-CN": "精神性",
+        "zh-TW": "精神性",
+        "en": "spirituality",
+        "ja": "精神的な性質",
+        "ko": "정신성",
+        "vi": "tính thần thánh, tính tinh thần",
+        "th": "ความเป็นจิตวิญญาณ",
+        "id": "spiritualitas"
+      },
+      "level": "N1"
+    },
+    {
+      "word": "〜ざるを得ない",
+      "reading": "ざるをえない",
+      "meaning": "不得不……",
+      "meaning_i18n": {
+        "zh-CN": "不得不……",
+        "zh-TW": "不得不……",
+        "en": "cannot help doing / forced to do",
+        "ja": "したくないが、しなければならない",
+        "ko": "~할 수밖에 없다",
+        "vi": "đành phải...",
+        "th": "อดไม่ได้ที่จะ... / จำต้อง...",
+        "id": "mau tak mau harus..."
+      },
+      "level": "N1"
+    },
+    {
+      "word": "再認識",
+      "reading": "さいにんしき",
+      "meaning": "重新认识",
+      "meaning_i18n": {
+        "zh-CN": "重新认识",
+        "zh-TW": "重新認識",
+        "en": "re-recognition, re-acknowledgment",
+        "ja": "もう一度認識し直すこと",
+        "ko": "재인식",
+        "vi": "tái nhận thức",
+        "th": "การตระหนักรู้อีกครั้ง",
+        "id": "pengakuan ulang"
+      },
+      "level": "N1"
+    },
+    {
+      "word": "感性",
+      "reading": "かんせい",
+      "meaning": "感性、感受性",
+      "meaning_i18n": {
+        "zh-CN": "感性、感受性",
+        "zh-TW": "感性、感受性",
+        "en": "sensitivity, sensibility",
+        "ja": "物損を感じ取る能力",
+        "ko": "감성",
+        "vi": "cảm tính",
+        "th": "ความรู้สึกไว, สัมผัส",
+        "id": "sensitivitas"
+      },
+      "level": "N1"
+    },
+    {
+      "word": "持続可能",
+      "reading": "じぞくかのう",
+      "meaning": "可持续的",
+      "meaning_i18n": {
+        "zh-CN": "可持续的",
+        "zh-TW": "可持續的",
+        "en": "sustainable",
+        "ja": "維持して続けることができるさま",
+        "ko": "지속 가능",
+        "vi": "bền vững",
+        "th": "ความยั่งยืน",
+        "id": "berkelanjutan"
+      },
+      "level": "N1"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ざるを得ない",
+      "meaning": "不得不……",
+      "meaning_i18n": {
+        "zh-CN": "不得不……",
+        "zh-TW": "不得不……",
+        "en": "have no alternative but to...",
+        "ja": "自分の意志に反して、そうしなければならない状況を表す。",
+        "ko": "~하지 않을 수 없다",
+        "vi": "đành phải...",
+        "th": "จำใจต้อง...",
+        "id": "terpaksa harus..."
+      },
+      "example": "予算が足りないため、計画を縮小せざるを得ない。"
+    },
+    {
+      "pattern": "〜つつある",
+      "meaning": "正在……（持续变化中）",
+      "meaning_i18n": {
+        "zh-CN": "正在……（持续变化中）",
+        "zh-TW": "正在……（持續變化中）",
+        "en": "is in the process of / gradually...",
+        "ja": "ある状態が進行している最中であることを表す。",
+        "ko": "~해지고 있다",
+        "vi": "đang dần dần...",
+        "th": "กำลัง... (แสดงการเปลี่ยนแปลงที่กำลังดำเนินอยู่)",
+        "id": "sedang dalam proses..."
+      },
+      "example": "世の中のデジタル化に伴い、古い習慣は消えつつある。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "本文の内容によると、「書道」の無形文化遺産登録に関してどのようなことが述べられていますか。",
+      "options": [
+        "デジタル化が進む現代において、手書き文化が完全に廃れたため登録が見送られた。",
+        "単なる技術の習得にとどまらず、精神性や伝統的感性を育む芸術として世界的に高く評価された。",
+        "国内の教育現場では、書道の授業を廃止して新しいデジタル学習を導入する動きが強まっている。",
+        "世代や国境を超えた交流が失われた結果、伝統文化としての価値が急速に低下している。"
+      ],
+      "answer_index": 1,
+      "explanation": "文章第二段指出，书道超越了单纯文字书写的范畴，作为表现精神性的艺术获得高度评价；第五段提到教育现场也重视其培育传统感性的价值。因此选项2正确。",
+      "explanation_i18n": {
+        "zh-CN": "文章第二段指出，书道超越了单纯文字书写的范畴，作为表现精神性的艺术获得高度评价；第五段提到教育现场也重视其培育传统感性的价值。因此选项2正确。",
+        "zh-TW": "文章第二段指出，書道超越了單純文字書写的範疇，作為表現精神性的藝術獲得高度評價；第五段提到教育現場也重視其培育傳統感性的價值。因此選項2正確。",
+        "en": "The second paragraph states that calligraphy transcends mere writing and is highly evaluated as an art expressing spirituality, and the fifth paragraph mentions its value in fostering traditional sensitivity in education. Thus, option 2 is correct.",
+        "ja": "本文の第2段落で、書道は単なる筆記を超えて精神性を表現する芸術として評価されていると述べられ、第5段落でも伝統的感性を育む教育としての価値が指摘されているため、2が正解となる。",
+        "ko": "본문 2문단에서 서도가 단순한 필기를 넘어 정신성을 표현하는 예술로 평가받고 있다고 하였고, 5문단에서도 전통적 감성을 기르는 교육적 가치가 언급되어 있으므로 2번이 정답이다.",
+        "vi": "Đoạn thứ hai của bài báo nêu rõ thư pháp đã vượt qua việc ghi chép đơn thuần và được đánh giá cao như một loại nghệ thuật thể hiện tính tinh thần, đoạn thứ năm cũng nhắc đến giá trị giáo dục nuôi dưỡng cảm tính truyền thống. Do đó phương án 2 là chính xác.",
+        "th": "ย่อหน้าที่สองของบทความระบุว่าการเขียนพู่กันก้าวข้ามการเขียนธรรมดาและได้รับการยกย่องว่าเป็นศิลปะที่แสดงออกถึงจิตวิญญาณ และย่อหน้าที่ห้ากล่าวถึงคุณค่าในการหล่อหลอมความรู้สึกทางประเพณีในการศึกษา ดังนั้น ตัวเลือกที่ 2 จึงถูกต้อง",
+        "id": "Paragraf kedua menyatakan bahwa kaligrafi melampaui penulisan semata dan dinilai tinggi sebagai seni yang mengekspresikan spiritualitas, dan paragraf kelima menyebutkan nilainya dalam menumbuhkan kepekaan tradisional dalam pendidikan. Oleh karena itu, opsi 2 adalah benar."
+      }
+    }
+  ],
+  "date": "2026-12-26",
+  "jp_text": "日本の伝統文化である「書道」が、ユネスコの無形文化遺産に正式に登録される見通しとなった。筆と墨を用いて文字を記すという行為は、単なる筆記の域を超え、精神性を表現する芸術として高く評価されている。近年、デジタル化の波に伴い手書きの機会が減少せざるを得ない状況下において、今回の登録は世界的な関心を呼び起こしている。この文化遺産の認定を機に、国内における文字文化の重要性を再認識する動きが強まりつつある。教育現場においても、単なる技術の習得に留まらず、伝統的感性を育む教育としての価値がいっそう見直されている。今後は、世代や国境を超えた多様な交流を通じて、書道文化の持続可能な発展へと繋げていくことが求められる。",
+  "cn_text": "作为日本传统文化的“书道”预计将被正式登录为联合国教科文组织无形文化遗产。使用毛笔与墨汁书写文字的行为，早已超越了单纯书写的范畴，作为表现精神性的艺术获得了高度评价。近年来，伴随数字化浪潮不得不减少手写机会的情况下，此次登记在世界范围内引起了强烈关注。以此文化遗产认定为契机，国内重新认识文字文化重要性的动向正在不断增强。在教育一线，书道不仅局限于单纯技术的掌握，作为培育传统感性的教育价值也正受到进一步的重新审视。今后，我们需要通过跨越世代和国界的多元交流，将其引导至书道文化的可持续发展轨道上来。",
+  "source_title": "日本の「書道」が無形文化遺産になった",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96889",
+  "bili_safe": true,
+  "youtube_id": "geG4ZRwYFdI",
+  "bvid": "BV1RrSGziEzq",
+  "audio_path": "audio/2026-12-26.mp3"
+}

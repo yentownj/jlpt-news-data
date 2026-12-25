@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-26",
+    "title": "日本书道正式申遗成功列入无形文化遗产",
+    "title_ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
+    "title_i18n": {
+      "zh-CN": "日本书道正式申遗成功列入无形文化遗产",
+      "zh-TW": "日本書道正式申遺成功列入無形文化遺產",
+      "en": "Japanese Calligraphy Officially Registered as UNESCO Intangible Cultural Heritage",
+      "ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
+      "ko": "일본의 '서도'가 유네스코 무형문화유산으로 공식 등재",
+      "vi": "Nghệ thuật thư pháp Nhật Bản chính thức được công nhận là Di sản văn hóa phi vật thể của UNESCO",
+      "th": "ศิลปะการเขียนพู่กันญี่ปุ่นได้รับการขึ้นทะเบียนเป็นมรดกทางวัฒนธรรมที่จับต้องไม่ได้ของยูเนสโก",
+      "id": "Seni Kaligrafi Jepang Resmi Ditetapkan sebagai Warisan Budaya Takbenda UNESCO"
+    },
+    "level": "N1",
+    "category": "文化艺术",
+    "source_title": "日本の「書道」が無形文化遺産になった",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261224de96889",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-25",
     "title": "日本宇宙飞行员诹访理谈首次太空飞行抱负",
     "title_ja": "宇宙飛行士の諏訪理さん 初飛行への意気込みを語る",
