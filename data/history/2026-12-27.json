@@ -1,0 +1,275 @@
+{
+  "title": "スーパーの魚が水族館で人気者になる",
+  "title_ja": "スーパーの魚がすいぞくかんでにんきものになる",
+  "title_i18n": {
+    "zh-CN": "超市里的鱼在水族馆大受欢迎",
+    "zh-TW": "超級市場的魚在水族館大受歡迎",
+    "en": "Supermarket fish becomes popular at the aquarium",
+    "ja": "スーパーの魚が水族館で人気者になる",
+    "ko": "슈퍼의 물고기가 수족관에서 인기쟁이가 되다",
+    "vi": "Con cá ở siêu thị trở nên nổi tiếng tại thủy cung",
+    "th": "ปลาจากซูเปอร์มาร์เก็ตกลายเป็นขวัญใจในพิพิธภัณฑ์สัตว์น้ำ",
+    "id": "Ikan dari supermarket menjadi populer di akuarium"
+  },
+  "level": "N5",
+  "category": "社会生活",
+  "summary": "在富山县的超市里被发现并成为话题的鱼，现在成为了水族馆的明星。",
+  "summary_i18n": {
+    "zh-CN": "在富山县的超市里被发现并成为话题的鱼，现在成为了水族馆的明星。",
+    "zh-TW": "在富山縣的超級市場裡被發現並成為話題的魚，現在成為了水族館的明星。",
+    "en": "A fish found in a Toyama supermarket has become a star at a local aquarium.",
+    "ja": "富山県のスーパーで見つかって話題になった魚が、水族館の人気者になりました。",
+    "ko": "도야마현의 슈퍼에서 발견되어 화제가 된 물고기가 수족관의 인기쟁이가 되었습니다.",
+    "vi": "Con cá được tìm thấy ở siêu thị tỉnh Toyama và gây xôn xao đã trở thành ngôi sao tại thủy cung.",
+    "th": "ปลาที่พบในซูเปอร์มาร์เก็ตจังหวัดโทยามะและเป็นที่พูดถึง ได้กลายเป็นขวัญใจในพิพิธภัณฑ์สัตว์น้ำแล้ว",
+    "id": "Ikan yang ditemukan di supermarket prefektur Toyama dan menjadi topik hangat kini menjadi bintang di akuarium."
+  },
+  "sentences": [
+    {
+      "ja": "あるスーパーで、めずらしい魚が売られていました。",
+      "ruby": "ある<ruby>上</ruby><ruby>戸</ruby><ruby>外</ruby>のスーパーで、めずらしい<ruby>魚</ruby>が<ruby>売</ruby>られていました。",
+      "cn": "某家超市里正在售卖一种罕见的鱼。",
+      "translations": {
+        "zh-CN": "某家超市里正在售卖一种罕见的鱼。",
+        "zh-TW": "某家超級市場裡正在售賣一種罕見的魚。",
+        "en": "A rare fish was being sold at a supermarket.",
+        "ja": "あるスーパーで、めずらしい魚が売られていました。",
+        "ko": "어느 슈퍼에서 희귀한 물고기가 팔리고 있었습니다.",
+        "vi": "Một loài cá hiếm đã được bán tại một siêu thị.",
+        "th": "มีปลาหายากวางขายอยู่ที่ซูเปอร์มาร์เก็ตแห่งหนึ่ง",
+        "id": "Seekor ikan langka sedang dijual di sebuah supermarket."
+      },
+      "start": 0.05,
+      "end": 5.044
+    },
+    {
+      "ja": "その魚の形はとてもかわいかったです。",
+      "ruby": "その<ruby>魚</ruby>の<ruby>形</ruby>はとてもかわいかったです。",
+      "cn": "那条鱼的形状非常可爱。",
+      "translations": {
+        "zh-CN": "那条鱼的形状非常可爱。",
+        "zh-TW": "那條魚的形狀非常可愛。",
+        "en": "The shape of that fish was very cute.",
+        "ja": "その魚の形はとてもかわいかったです。",
+        "ko": "그 물고기의 모양은 아주 귀여웠습니다.",
+        "vi": "Hình dángของ con cá đó rất dễ thương.",
+        "th": "รูปร่างของปลานั้นน่ารักมาก",
+        "id": "Bentuk ikan itu sangat lucu."
+      },
+      "start": 5.394,
+      "end": 9.909
+    },
+    {
+      "ja": "インターネットでこの魚を見た人がたくさんいました。",
+      "ruby": "インターネットでこの<ruby>魚</ruby>を<ruby>見</ruby>た<ruby>人</ruby>ががたくさんいました。",
+      "cn": "很多通过网络看到这条鱼的人。",
+      "translations": {
+        "zh-CN": "很多通过网络看到这条鱼的人。",
+        "zh-TW": "很多透過網路看到這條魚的人。",
+        "en": "Many people saw this fish on the internet.",
+        "ja": "インターネットでこの魚を見た人がたくさんいました。",
+        "ko": "인터넷에서 이 물고기를 본 사람이 많았습니다.",
+        "vi": "Rất nhiều người đã nhìn thấy con cá này trên internet.",
+        "th": "มีผู้คนจำนวนมากเห็นปลาตัวนี้บนอินเทอร์เน็ต",
+        "id": "Banyak orang melihat ikan ini di internet."
+      },
+      "start": 10.259,
+      "end": 15.332
+    },
+    {
+      "ja": "いま、魚は水族館で元気に泳いでいます。",
+      "ruby": "いま、<ruby>魚</ruby>は<ruby>水族館</ruby>で<ruby>元</ruby>気に<ruby>泳</ruby>いでいます。",
+      "cn": "现在，这条鱼正在水族馆里精神饱满地游着。",
+      "translations": {
+        "zh-CN": "现在，这条鱼正在水族馆里精神饱满地游着。",
+        "zh-TW": "現在，這條魚正在水族館裡精神飽滿地游著。",
+        "en": "Now, the fish is swimming happily at the aquarium.",
+        "ja": "いま、魚は水族館で元気に泳いでいます。",
+        "ko": "지금 물고기는 수족관에서 활기차게 헤엄치고 있습니다.",
+        "vi": "Bây giờ, con cá đang bơi lội vui vẻ tại thủy cung.",
+        "th": "ตอนนี้, ปลาตัวนี้กำลังว่ายน้ำอย่างร่าเริงในพิพิธภัณฑ์สัตว์น้ำ",
+        "id": "Sekarang, ikan tersebut sedang berenang dengan gembira di akuarium."
+      },
+      "start": 15.682,
+      "end": 20.874
+    }
+  ],
+  "vocab": [
+    {
+      "word": "魚",
+      "reading": "さかな",
+      "meaning": "鱼",
+      "meaning_i18n": {
+        "zh-CN": "鱼",
+        "zh-TW": "魚",
+        "en": "fish",
+        "ja": "さかな",
+        "ko": "생선",
+        "vi": "cá",
+        "th": "ปลา",
+        "id": "ikan"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "売る",
+      "reading": "うる",
+      "meaning": "卖",
+      "meaning_i18n": {
+        "zh-CN": "卖",
+        "zh-TW": "賣",
+        "en": "to sell",
+        "ja": "ういる",
+        "ko": "팔다",
+        "vi": "bán",
+        "th": "ขาย",
+        "id": "menjual"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "形",
+      "reading": "かたち",
+      "meaning": "形状",
+      "meaning_i18n": {
+        "zh-CN": "形状",
+        "zh-TW": "形狀",
+        "en": "shape",
+        "ja": "かたち",
+        "ko": "모양",
+        "vi": "hình dạng",
+        "th": "รูปร่าง",
+        "id": "bentuk"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "見る",
+      "reading": "みる",
+      "meaning": "看",
+      "meaning_i18n": {
+        "zh-CN": "看",
+        "zh-TW": "看",
+        "en": "to see / look",
+        "ja": "みる",
+        "ko": "보다",
+        "vi": "nhìn",
+        "th": "ดู",
+        "id": "melihat"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "人",
+      "reading": "ひと",
+      "meaning": "人",
+      "meaning_i18n": {
+        "zh-CN": "人",
+        "zh-TW": "人",
+        "en": "person",
+        "ja": "ひと",
+        "ko": "사람",
+        "vi": "người",
+        "th": "คน",
+        "id": "orang"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "水族館",
+      "reading": "すいぞくかん",
+      "meaning": "水族馆",
+      "meaning_i18n": {
+        "zh-CN": "水族馆",
+        "zh-TW": "水族館",
+        "en": "aquarium",
+        "ja": "すいぞくかん",
+        "ko": "수족관",
+        "vi": "thủy cung",
+        "th": "พิพิธภัณฑ์สัตว์น้ำ",
+        "id": "akuarium"
+      },
+      "level": "N3"
+    },
+    {
+      "word": "元気",
+      "reading": "げんき",
+      "meaning": "精神、健康",
+      "meaning_i18n": {
+        "zh-CN": "精神、健康",
+        "zh-TW": "精神、健康",
+        "en": "healthy / energetic",
+        "ja": "げんき",
+        "ko": "건강",
+        "vi": "khỏe mạnh",
+        "th": "แข็งแรง",
+        "id": "sehat"
+      },
+      "level": "N5"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜て（在句中的连接）",
+      "meaning": "……并且…… / ……然后……",
+      "meaning_i18n": {
+        "zh-CN": "……并且…… / ……然后……",
+        "zh-TW": "……並且…… / ……然後……",
+        "en": "and (connecting verbs/sentences)",
+        "ja": "動作や状態をつなぐ",
+        "ko": "~고, ~해서",
+        "vi": "và, rồi",
+        "th": "และ, แล้ว",
+        "id": "dan / kemudian"
+      },
+      "example": "本を読んで、寝ます。"
+    },
+    {
+      "pattern": "〜ていまう / 〜ています",
+      "meaning": "正在……",
+      "meaning_i18n": {
+        "zh-CN": "正在……",
+        "zh-TW": "正在……",
+        "en": "be -ing (continuous state)",
+        "ja": "現在の状態や動作の継続を表す",
+        "ko": "~고 있습니다",
+        "vi": "đang...",
+        "th": "กำลัง...",
+        "id": "sedang..."
+      },
+      "example": "今、日本語を勉強しています。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "いま、さかなはどこにいますか。",
+      "options": [
+        "スーパー",
+        "すいぞくかん",
+        "うみ",
+        "こうえん"
+      ],
+      "answer_index": 1,
+      "explanation": "さいごのぶんで、さかなはいますいぞくかんにいると書いてあります。",
+      "explanation_i18n": {
+        "zh-CN": "文章最后一句提到鱼现在在水族馆里游泳。",
+        "zh-TW": "文章最後一句提到魚現在在水族館裡游泳。",
+        "en": "The last sentence mentions that the fish is now swimming at the aquarium.",
+        "ja": "最後の文で、魚は今水族館にいると書いてあります。",
+        "ko": "마지막 문장에 물고기가 지금 수족관에 있다고 쓰여 있습니다.",
+        "vi": "Câu cuối cùng đề cập rằng con cá hiện đang ở thủy cung.",
+        "th": "ประโยคสุดท้ายระบุว่าตอนนี้ปลาอยู่ในพิพิธภัณฑ์สัตว์น้ำ",
+        "id": "Kalimat terakhir menyebutkan bahwa ikan tersebut sekarang berada di akuarium."
+      }
+    }
+  ],
+  "date": "2026-12-27",
+  "jp_text": "あるスーパーで、めずらしい魚が売られていました。その魚の形はとてもかわいかったです。インターネットでこの魚を見た人がたくさんいました。いま、魚は水族館で元気に泳いでいます。",
+  "cn_text": "某家超市里正在售卖一种罕见的鱼。那条鱼的形状非常可爱。很多通过网络看到这条鱼的人。现在，这条鱼正在水族馆里精神饱满地游着。",
+  "source_title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+  "bili_safe": true,
+  "youtube_id": "tTCdYBj1Zk8",
+  "bvid": "BV1dG23zdEaE",
+  "audio_path": "audio/2026-12-27.mp3"
+}

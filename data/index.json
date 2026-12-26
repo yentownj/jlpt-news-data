@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-27",
+    "title": "スーパーの魚が水族館で人気者になる",
+    "title_ja": "スーパーの魚がすいぞくかんでにんきものになる",
+    "title_i18n": {
+      "zh-CN": "超市里的鱼在水族馆大受欢迎",
+      "zh-TW": "超級市場的魚在水族館大受歡迎",
+      "en": "Supermarket fish becomes popular at the aquarium",
+      "ja": "スーパーの魚が水族館で人気者になる",
+      "ko": "슈퍼의 물고기가 수족관에서 인기쟁이가 되다",
+      "vi": "Con cá ở siêu thị trở nên nổi tiếng tại thủy cung",
+      "th": "ปลาจากซูเปอร์มาร์เก็ตกลายเป็นขวัญใจในพิพิธภัณฑ์สัตว์น้ำ",
+      "id": "Ikan dari supermarket menjadi populer di akuarium"
+    },
+    "level": "N5",
+    "category": "社会生活",
+    "source_title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-26",
     "title": "日本书道正式申遗成功列入无形文化遗产",
     "title_ja": "日本の「書道」がユネスコ無形文化遺産に登録決定",
