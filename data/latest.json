@@ -1,275 +1,308 @@
 {
-  "title": "スーパーの魚が水族館で人気者になる",
-  "title_ja": "スーパーの魚がすいぞくかんでにんきものになる",
+  "title": "长野松本迎来了制作羊年绘马的高峰",
+  "title_ja": "長野 松本で来年の「ひつじ」の絵馬作りが最盛期",
   "title_i18n": {
-    "zh-CN": "超市里的鱼在水族馆大受欢迎",
-    "zh-TW": "超級市場的魚在水族館大受歡迎",
-    "en": "Supermarket fish becomes popular at the aquarium",
-    "ja": "スーパーの魚が水族館で人気者になる",
-    "ko": "슈퍼의 물고기가 수족관에서 인기쟁이가 되다",
-    "vi": "Con cá ở siêu thị trở nên nổi tiếng tại thủy cung",
-    "th": "ปลาจากซูเปอร์มาร์เก็ตกลายเป็นขวัญใจในพิพิธภัณฑ์สัตว์น้ำ",
-    "id": "Ikan dari supermarket menjadi populer di akuarium"
+    "zh-CN": "长野松本迎来了制作羊年绘马的高峰",
+    "zh-TW": "長野松本迎來了製作羊年繪馬的高峰",
+    "en": "Peak season for making sheep ema in Matsumoto, Nagano",
+    "ja": "長野県松本市で来年の「ひつじ」の絵馬作りが最盛期",
+    "ko": "나가노현 마쓰모토시에서 내년 양의 에마 제작이 한창",
+    "vi": "Mùa cao điểm làm bảng ước nguyện hình con cừu tại Matsumoto, Nagano",
+    "th": "ช่วงเวลาพีคในการทำป้ายเอมะรูปแกะที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ",
+    "id": "Musim puncak pembuatan ema bergambar domba di Matsumoto, Nagano"
   },
-  "level": "N5",
-  "category": "社会生活",
-  "summary": "在富山县的超市里被发现并成为话题的鱼，现在成为了水族馆的明星。",
+  "level": "N3",
+  "category": "社会文化",
+  "summary": "长野县松本市正紧锣密鼓地制作2027年羊年祈愿绘马，当地工坊迎来了年终最忙碌的时期。",
   "summary_i18n": {
-    "zh-CN": "在富山县的超市里被发现并成为话题的鱼，现在成为了水族馆的明星。",
-    "zh-TW": "在富山縣的超級市場裡被發現並成為話題的魚，現在成為了水族館的明星。",
-    "en": "A fish found in a Toyama supermarket has become a star at a local aquarium.",
-    "ja": "富山県のスーパーで見つかって話題になった魚が、水族館の人気者になりました。",
-    "ko": "도야마현의 슈퍼에서 발견되어 화제가 된 물고기가 수족관의 인기쟁이가 되었습니다.",
-    "vi": "Con cá được tìm thấy ở siêu thị tỉnh Toyama và gây xôn xao đã trở thành ngôi sao tại thủy cung.",
-    "th": "ปลาที่พบในซูเปอร์มาร์เก็ตจังหวัดโทยามะและเป็นที่พูดถึง ได้กลายเป็นขวัญใจในพิพิธภัณฑ์สัตว์น้ำแล้ว",
-    "id": "Ikan yang ditemukan di supermarket prefektur Toyama dan menjadi topik hangat kini menjadi bintang di akuarium."
+    "zh-CN": "长野县松本市正紧锣密鼓地制作2027年羊年祈愿绘马，当地工坊迎来了年终最忙碌的时期。",
+    "zh-TW": "長野縣松本市正緊鑼密鼓地製作2027年羊年祈願繪馬，當地工坊迎來了年終最忙碌的時期。",
+    "en": "In Matsumoto, Nagano Prefecture, the production of handmade ema for the upcoming 2027 sheep zodiac is at its peak.",
+    "ja": "長野県松本市では、来年2027年の干支「ひつじ」を描いた手作りの絵馬の制作が最盛期を迎えています。",
+    "ko": "나가노현 마쓰모토시에서는 내년 2027년 띠인 '양'을 그린 수제 에마 제작이 한창입니다.",
+    "vi": "Tại thành phố Matsumoto, tỉnh Nagano, việc sản xuất bảng ước nguyện hình con cừu thủ công cho năm 2027 đang ở mức cao điểm.",
+    "th": "ที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ การทำป้ายเอมะรูปแกะประจำปี 2027 กำลังอยู่ในช่วงพีคสุดๆ",
+    "id": "Di Kota Matsumoto, Prefektur Nagano, pembuatan ema buatan tangan untuk zodiak domba tahun 2027 sedang berada di puncak."
   },
   "sentences": [
     {
-      "ja": "あるスーパーで、めずらしい魚が売られていました。",
-      "ruby": "ある<ruby>上</ruby><ruby>戸</ruby><ruby>外</ruby>のスーパーで、めずらしい<ruby>魚</ruby>が<ruby>売</ruby>られていました。",
-      "cn": "某家超市里正在售卖一种罕见的鱼。",
+      "ja": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。",
+      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby><ruby>松本市<rt>まつもとし</rt></ruby>では、<ruby>新<rt>あたら</rt></ruby>しい<ruby>年<rt>とし</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>干支<rt>えと</rt></ruby>の<ruby>絵馬<rt>えま</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>作業<rt>さぎょう</rt></ruby>がピークを<ruby>迎<rt>むか</rt></ruby>えている。",
+      "cn": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。",
       "translations": {
-        "zh-CN": "某家超市里正在售卖一种罕见的鱼。",
-        "zh-TW": "某家超級市場裡正在售賣一種罕見的魚。",
-        "en": "A rare fish was being sold at a supermarket.",
-        "ja": "あるスーパーで、めずらしい魚が売られていました。",
-        "ko": "어느 슈퍼에서 희귀한 물고기가 팔리고 있었습니다.",
-        "vi": "Một loài cá hiếm đã được bán tại một siêu thị.",
-        "th": "มีปลาหายากวางขายอยู่ที่ซูเปอร์มาร์เก็ตแห่งหนึ่ง",
-        "id": "Seekor ikan langka sedang dijual di sebuah supermarket."
+        "zh-CN": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。",
+        "zh-TW": "在日本長野縣松本市，迎新製作生肖繪馬的工作正迎來高峰。",
+        "en": "In Matsumoto, Nagano Prefecture, the work of making zodiac ema for the new year has reached its peak.",
+        "ja": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。",
+        "ko": "나가노현 마쓰모토시에서는 새해를 맞아 띠 그림이 그려진 에마를 만드는 작업이 절정에 달하고 있다.",
+        "vi": "Tại thành phố Matsumoto, tỉnh Nagano, công việc làm bảng ước nguyện hình con giáp đón năm mới đang ở mức cao điểm.",
+        "th": "ที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ งานทำป้ายเอมะนักษัตรต้อนรับปีใหม่กำลังเข้าสู่ช่วงพีค",
+        "id": "Di Kota Matsumoto, Prefektur Nagano, pekerjaan membuat ema zodiak untuk tahun baru telah mencapai puncaknya."
       },
       "start": 0.05,
-      "end": 5.044
+      "end": 8.039
     },
     {
-      "ja": "その魚の形はとてもかわいかったです。",
-      "ruby": "その<ruby>魚</ruby>の<ruby>形</ruby>はとてもかわいかったです。",
-      "cn": "那条鱼的形状非常可爱。",
+      "ja": "職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。",
+      "ruby": "<ruby>職人<rt>しょくにん</rt></ruby>たちは<ruby>一<rt>ひと</rt></ruby>つひとつの<ruby>心<rt>こころ</rt></ruby>を<ruby>込<rt>こ</rt></ruby>めて、二〇二七年の<ruby>干支<rt>えと</rt></ruby>である「ひつじ」の<ruby>姿<rt>すがた</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>描<rt>えが</rt></ruby>いている。",
+      "cn": "工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。",
       "translations": {
-        "zh-CN": "那条鱼的形状非常可爱。",
-        "zh-TW": "那條魚的形狀非常可愛。",
-        "en": "The shape of that fish was very cute.",
-        "ja": "その魚の形はとてもかわいかったです。",
-        "ko": "그 물고기의 모양은 아주 귀여웠습니다.",
-        "vi": "Hình dángของ con cá đó rất dễ thương.",
-        "th": "รูปร่างของปลานั้นน่ารักมาก",
-        "id": "Bentuk ikan itu sangat lucu."
+        "zh-CN": "工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。",
+        "zh-TW": "工匠們傾注心血，細致地描繪出2027年農曆生肖「羊」的形象。",
+        "en": "Craftsmen put their hearts into carefully drawing the figure of the sheep, the zodiac sign for 2027, one by one.",
+        "ja": "職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。",
+        "ko": "장인들은 하나하나 정성을 들여 2027년 띠인 '양'의 모습을 꼼꼼하게 그려 넣고 있다.",
+        "vi": "Các nghệ nhân đang đặt hết tâm huyết để vẽ tỉ mỉ hình ảnh con cừu, con giáp của năm 2027, lên từng tấm.",
+        "th": "เหล่าช่างฝีมือต่างใส่ใจและตั้งใจวาดภาพแกะ ซึ่งเป็นนักษัตรปี 2027 ทีละชิ้นอย่างประณีต",
+        "id": "Para perajin dengan sepenuh hati menggambar sosok domba, zodiak untuk tahun 2027, satu per satu dengan teliti."
       },
-      "start": 5.394,
-      "end": 9.909
+      "start": 8.389,
+      "end": 17.416
     },
     {
-      "ja": "インターネットでこの魚を見た人がたくさんいました。",
-      "ruby": "インターネットでこの<ruby>魚</ruby>を<ruby>見</ruby>た<ruby>人</ruby>ががたくさんいました。",
-      "cn": "很多通过网络看到这条鱼的人。",
+      "ja": "工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。",
+      "ruby": "<ruby>工房<rt>こうぼう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>縁起<rt>えんぎ</rt></ruby>の<ruby>良<rt>よ</rt></ruby>い<ruby>絵<rt>え</rt></ruby>が<ruby>描<rt>えが</rt></ruby>かれた<ruby>木製<rt>もくせい</rt></ruby>の<ruby>板<rt>いた</rt></ruby>がたくさん<ruby>並<rt>なら</rt></ruby>べられている。",
+      "cn": "工房里摆放着许多绘制着吉利图案的木质牌子。",
       "translations": {
-        "zh-CN": "很多通过网络看到这条鱼的人。",
-        "zh-TW": "很多透過網路看到這條魚的人。",
-        "en": "Many people saw this fish on the internet.",
-        "ja": "インターネットでこの魚を見た人がたくさんいました。",
-        "ko": "인터넷에서 이 물고기를 본 사람이 많았습니다.",
-        "vi": "Rất nhiều người đã nhìn thấy con cá này trên internet.",
-        "th": "มีผู้คนจำนวนมากเห็นปลาตัวนี้บนอินเทอร์เน็ต",
-        "id": "Banyak orang melihat ikan ini di internet."
+        "zh-CN": "工房里摆放着许多绘制着吉利图案的木质牌子。",
+        "zh-TW": "工房裡擺放著許多繪製著吉利圖案的木質牌子。",
+        "en": "Inside the workshop, many wooden boards painted with auspicious pictures are lined up.",
+        "ja": "工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。",
+        "ko": "공방 안에는 길한 그림이 그려진 나무 판자들이 많이 늘어서 있다.",
+        "vi": "Bên trong xưởng, rất nhiều tấm gỗ vẽ tranh cát tường được xếp ngay ngắn.",
+        "th": "ภายในเวิร์กช็อป มีแผ่นไม้ที่วาดภาพมงคลเรียงรายอยู่เป็นจำนวนมาก",
+        "id": "Di dalam sanggar, banyak papan kayu yang dilukis dengan gambar keberuntungan berjejer rapi."
       },
-      "start": 10.259,
-      "end": 15.332
+      "start": 17.766,
+      "end": 24.582
     },
     {
-      "ja": "いま、魚は水族館で元気に泳いでいます。",
-      "ruby": "いま、<ruby>魚</ruby>は<ruby>水族館</ruby>で<ruby>元</ruby>気に<ruby>泳</ruby>いでいます。",
-      "cn": "现在，这条鱼正在水族馆里精神饱满地游着。",
+      "ja": "これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。",
+      "ruby": "これらの<ruby>絵馬<rt>えま</rt></ruby>は<ruby>年末年始<rt>ねんまつねんし</rt></ruby>に<ruby>神社<rt>じんじゃ</rt></ruby>へ<ruby>届<rt>とど</rt></ruby>ける<ruby>人<rt>ひと</rt></ruby>たちの<ruby>願<rt>ねがい</rt></ruby>を<ruby>叶<rt>かな</rt></ruby>えるため、<ruby>全国<rt>ぜんこく</rt></ruby>に<ruby>出荷<rt>しゅっか</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>だ。",
+      "cn": "这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。",
       "translations": {
-        "zh-CN": "现在，这条鱼正在水族馆里精神饱满地游着。",
-        "zh-TW": "現在，這條魚正在水族館裡精神飽滿地游著。",
-        "en": "Now, the fish is swimming happily at the aquarium.",
-        "ja": "いま、魚は水族館で元気に泳いでいます。",
-        "ko": "지금 물고기는 수족관에서 활기차게 헤엄치고 있습니다.",
-        "vi": "Bây giờ, con cá đang bơi lội vui vẻ tại thủy cung.",
-        "th": "ตอนนี้, ปลาตัวนี้กำลังว่ายน้ำอย่างร่าเริงในพิพิธภัณฑ์สัตว์น้ำ",
-        "id": "Sekarang, ikan tersebut sedang berenang dengan gembira di akuarium."
+        "zh-CN": "这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。",
+        "zh-TW": "這些繪馬預計將被運往全國各地，以寄託人們在歲末年初前往神社祈願的心願。",
+        "en": "These ema are scheduled to be shipped nationwide to fulfill the wishes of people visiting shrines during the New Year holidays.",
+        "ja": "これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。",
+        "ko": "이 에마들은 연말연시에 신사를 찾는 사람들의 소원을 이뤄주기 위해 전국으로 출하될 예정이다.",
+        "vi": "Những bảng ước nguyện này dự kiến sẽ được vận chuyển đi khắp cả nước để thực hiện điều ước của người dân đến đền đài vào dịp năm mới.",
+        "th": "ป้ายเอมะเหล่านี้มีกำหนดจัดส่งไปยังทั่วประเทศ เพื่อเติมเต็มคำอธิษฐานของผู้คนที่ไปเยือนศาลเจ้าในช่วงปีใหม่",
+        "id": "Ema-ema ini dijadwalkan akan dikirim ke seluruh negeri untuk mewujudkan keinginan orang-orang yang mengunjungi kuil selama liburan Tahun Baru."
       },
-      "start": 15.682,
-      "end": 20.874
+      "start": 24.932,
+      "end": 33.326
+    },
+    {
+      "ja": "伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
+      "ruby": "<ruby>伝統<rt>でんとう</rt></ruby>の<ruby>技<rt>わざ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>りながら<ruby>作<rt>つく</rt></ruby>る<ruby>美<rt>うつく</rt></ruby>しい<ruby>絵馬<rt>えま</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>たちに<ruby>新<rt>あたら</rt></ruby>しい<ruby>年<rt>とし</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えている。",
+      "cn": "在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
+      "translations": {
+        "zh-CN": "在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
+        "zh-TW": "在堅守傳統技藝的同时製作出的精美繪馬，正向許多人傳遞著新一年的希望。",
+        "en": "The beautiful ema made while preserving traditional techniques conveys hope for the new year to many people.",
+        "ja": "伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
+        "ko": "전통의 기술을 지키며 만드는 아름다운 에마는 많은 이들에게 새해의 희망을 전하고 있다.",
+        "vi": "Những chiếc bảng ước nguyện đẹp đẽ được làm ra trong khi gìn giữ kỹ thuật truyền thống đang truyền tải hy vọng năm mới đến nhiều người.",
+        "th": "ป้ายเอมะที่สวยงามซึ่งสร้างขึ้นโดยรักษาเทคนิคดั้งเดิมไว้ กำลังส่งต่อความหวังแห่งปีใหม่ให้กับผู้คนมากมาย",
+        "id": "Ema indah yang dibuat sambil menjaga teknik tradisional ini menyampaikan harapan untuk tahun baru kepada banyak orang."
+      },
+      "start": 33.676,
+      "end": 41.874
     }
   ],
   "vocab": [
     {
-      "word": "魚",
-      "reading": "さかな",
-      "meaning": "鱼",
+      "word": "干支",
+      "reading": "えと",
+      "meaning": "生肖 / 干支",
       "meaning_i18n": {
-        "zh-CN": "鱼",
-        "zh-TW": "魚",
-        "en": "fish",
-        "ja": "さかな",
-        "ko": "생선",
-        "vi": "cá",
-        "th": "ปลา",
-        "id": "ikan"
-      },
-      "level": "N5"
-    },
-    {
-      "word": "売る",
-      "reading": "うる",
-      "meaning": "卖",
-      "meaning_i18n": {
-        "zh-CN": "卖",
-        "zh-TW": "賣",
-        "en": "to sell",
-        "ja": "ういる",
-        "ko": "팔다",
-        "vi": "bán",
-        "th": "ขาย",
-        "id": "menjual"
-      },
-      "level": "N5"
-    },
-    {
-      "word": "形",
-      "reading": "かたち",
-      "meaning": "形状",
-      "meaning_i18n": {
-        "zh-CN": "形状",
-        "zh-TW": "形狀",
-        "en": "shape",
-        "ja": "かたち",
-        "ko": "모양",
-        "vi": "hình dạng",
-        "th": "รูปร่าง",
-        "id": "bentuk"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "見る",
-      "reading": "みる",
-      "meaning": "看",
-      "meaning_i18n": {
-        "zh-CN": "看",
-        "zh-TW": "看",
-        "en": "to see / look",
-        "ja": "みる",
-        "ko": "보다",
-        "vi": "nhìn",
-        "th": "ดู",
-        "id": "melihat"
-      },
-      "level": "N5"
-    },
-    {
-      "word": "人",
-      "reading": "ひと",
-      "meaning": "人",
-      "meaning_i18n": {
-        "zh-CN": "人",
-        "zh-TW": "人",
-        "en": "person",
-        "ja": "ひと",
-        "ko": "사람",
-        "vi": "người",
-        "th": "คน",
-        "id": "orang"
-      },
-      "level": "N5"
-    },
-    {
-      "word": "水族館",
-      "reading": "すいぞくかん",
-      "meaning": "水族馆",
-      "meaning_i18n": {
-        "zh-CN": "水族馆",
-        "zh-TW": "水族館",
-        "en": "aquarium",
-        "ja": "すいぞくかん",
-        "ko": "수족관",
-        "vi": "thủy cung",
-        "th": "พิพิธภัณฑ์สัตว์น้ำ",
-        "id": "akuarium"
+        "zh-CN": "生肖 / 干支",
+        "zh-TW": "生肖 / 干支",
+        "en": "Chinese zodiac",
+        "ja": "十二支",
+        "ko": "간지 / 띠",
+        "vi": "con giáp",
+        "th": "ปีนักษัตร",
+        "id": "zodiak Cina"
       },
       "level": "N3"
     },
     {
-      "word": "元気",
-      "reading": "げんき",
-      "meaning": "精神、健康",
+      "word": "絵馬",
+      "reading": "えま",
+      "meaning": "绘马（神社中祈愿用的木牌）",
       "meaning_i18n": {
-        "zh-CN": "精神、健康",
-        "zh-TW": "精神、健康",
-        "en": "healthy / energetic",
-        "ja": "げんき",
-        "ko": "건강",
-        "vi": "khỏe mạnh",
-        "th": "แข็งแรง",
-        "id": "sehat"
+        "zh-CN": "绘马（神社中祈愿用的木牌）",
+        "zh-TW": "繪馬（神社中祈願用的木牌）",
+        "en": "votive tablet / ema",
+        "ja": "神社や寺院に奉納する絵が描かれた木製の板",
+        "ko": "에마 (신사나 절에 소원을 빌며 바치는 나무판)",
+        "vi": "bảng gỗ cầu nguyện ema",
+        "th": "ป้ายไม้ขอพร (เอมะ)",
+        "id": "papan doa kayu (ema)"
       },
-      "level": "N5"
+      "level": "N3"
+    },
+    {
+      "word": "最盛期",
+      "reading": "さいせいき",
+      "meaning": "最盛期 / 高峰期",
+      "meaning_i18n": {
+        "zh-CN": "最盛期 / 高峰期",
+        "zh-TW": "最盛期 / 高峰期",
+        "en": "peak / golden age",
+        "ja": "勢いが最も盛んな時期",
+        "ko": "전성기 / 한창인 시기",
+        "vi": "thời kỳ đỉnh cao",
+        "th": "ช่วงสูงสุด / ช่วงพีค",
+        "id": "masa kejayaan / puncak"
+      },
+      "level": "N3"
+    },
+    {
+      "word": "職人",
+      "reading": "しょくにん",
+      "meaning": "工匠 / 匠人",
+      "meaning_i18n": {
+        "zh-CN": "工匠 / 匠人",
+        "zh-TW": "工匠 / 匠人",
+        "en": "craftsman / artisan",
+        "ja": "専門の技術を持つ人",
+        "ko": "장인",
+        "vi": "thợ thủ công",
+        "th": "ช่างฝีมือ",
+        "id": "perajin"
+      },
+      "level": "N3"
+    },
+    {
+      "word": "丁寧",
+      "reading": "ていねい",
+      "meaning": "仔细 / 细致 / 认真",
+      "meaning_i18n": {
+        "zh-CN": "仔细 / 细致 / 认真",
+        "zh-TW": "仔細 / 細致 / 認真",
+        "en": "polite / careful",
+        "ja": "細部まで気を配るさま",
+        "ko": "정중함 / 꼼꼼함",
+        "vi": "cẩn thận / lịch sự",
+        "th": "สุภาพ / ประณีต",
+        "id": "sopan / teliti"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "工房",
+      "reading": "こうぼう",
+      "meaning": "工房 / 作坊",
+      "meaning_i18n": {
+        "zh-CN": "工房 / 作坊",
+        "zh-TW": "工房 / 作坊",
+        "en": "workshop / studio",
+        "ja": "美術や工芸の作業場",
+        "ko": "공방",
+        "vi": "xưởng thủ công",
+        "th": "เวิร์กช็อป / ห้องทำงานศิลปะ",
+        "id": "sanggar / bengkel kerja"
+      },
+      "level": "N3"
+    },
+    {
+      "word": "縁起",
+      "reading": "えんぎ",
+      "meaning": "缘起 / 吉凶 / 吉利",
+      "meaning_i18n": {
+        "zh-CN": "缘起 / 吉凶 / 吉利",
+        "zh-TW": "緣起 / 吉兇 / 吉利",
+        "en": "omnis / luck",
+        "ja": "物事の起こり、または吉凶のしるし",
+        "ko": "연기 / 길흉",
+        "vi": "điềm báo / may rủi",
+        "th": "ลาง / ความเป็น 0 มงคล",
+        "id": "pertanda / nasib"
+      },
+      "level": "N3"
+    },
+    {
+      "word": "出荷",
+      "reading": "しゅっか",
+      "meaning": "出货 / 发货",
+      "meaning_i18n": {
+        "zh-CN": "出货 / 发货",
+        "zh-TW": "出貨 / 發貨",
+        "en": "shipping",
+        "ja": "商品を市場へ送り出すこと",
+        "ko": "출하",
+        "vi": "xuất hàng",
+        "th": "การส่งสินค้าออก",
+        "id": "pengiriman barang"
+      },
+      "level": "N3"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜て（在句中的连接）",
-      "meaning": "……并且…… / ……然后……",
+      "pattern": "〜に向けて",
+      "meaning": "面向…… / 朝向…… / 为……做准备",
       "meaning_i18n": {
-        "zh-CN": "……并且…… / ……然后……",
-        "zh-TW": "……並且…… / ……然後……",
-        "en": "and (connecting verbs/sentences)",
-        "ja": "動作や状態をつなぐ",
-        "ko": "~고, ~해서",
-        "vi": "và, rồi",
-        "th": "และ, แล้ว",
-        "id": "dan / kemudian"
+        "zh-CN": "面向…… / 朝向…… / 为……做准备",
+        "zh-TW": "面向…… / 朝向…… / 為……做準備",
+        "en": "toward / for the purpose of",
+        "ja": "ある時期や目標を目指して準備する",
+        "ko": "~를 향하여 / ~를 대비하여",
+        "vi": "hướng tới / để chuẩn bị cho",
+        "th": "มุ่งสู่ / เพื่อเตรียมสำหรับ",
+        "id": "menuju ke / untuk persiapan"
       },
-      "example": "本を読んで、寝ます。"
+      "example": "新しい年に向けて、干支の絵馬を作る作業が行われている。"
     },
     {
-      "pattern": "〜ていまう / 〜ています",
-      "meaning": "正在……",
+      "pattern": "〜ため（に）",
+      "meaning": "为了……",
       "meaning_i18n": {
-        "zh-CN": "正在……",
-        "zh-TW": "正在……",
-        "en": "be -ing (continuous state)",
-        "ja": "現在の状態や動作の継続を表す",
-        "ko": "~고 있습니다",
-        "vi": "đang...",
-        "th": "กำลัง...",
-        "id": "sedang..."
+        "zh-CN": "为了……",
+        "zh-TW": "為了……",
+        "en": "in order to / for the sake of",
+        "ja": "ある目的を実現するために",
+        "ko": "~를 위하여",
+        "vi": "để...",
+        "th": "เพื่อ...",
+        "id": "demi / untuk..."
       },
-      "example": "今、日本語を勉強しています。"
+      "example": "人々の願いを叶えるため、全国に出荷される。"
     }
   ],
   "quiz": [
     {
-      "question": "いま、さかなはどこにいますか。",
+      "question": "長野県松本市の工房で作られているものは何ですか。",
       "options": [
-        "スーパー",
-        "すいぞくかん",
-        "うみ",
-        "こうえん"
+        "新しい年の正月を祝うおせち料理",
+        "2027年の干支「ひつじ」を描いた絵馬",
+        "神社に奉納するための大きなお寺の鐘",
+        "全国の子供たちに配るクリスマスの玩具"
       ],
       "answer_index": 1,
-      "explanation": "さいごのぶんで、さかなはいますいぞくかんにいると書いてあります。",
+      "explanation": "根据文章第二句「二〇二七年の干支である『ひつじ』の姿を丁寧に描いている」和上下文可知，长野县松本市的工房正在制作2027年羊年干支绘马。",
       "explanation_i18n": {
-        "zh-CN": "文章最后一句提到鱼现在在水族馆里游泳。",
-        "zh-TW": "文章最後一句提到魚現在在水族館裡游泳。",
-        "en": "The last sentence mentions that the fish is now swimming at the aquarium.",
-        "ja": "最後の文で、魚は今水族館にいると書いてあります。",
-        "ko": "마지막 문장에 물고기가 지금 수족관에 있다고 쓰여 있습니다.",
-        "vi": "Câu cuối cùng đề cập rằng con cá hiện đang ở thủy cung.",
-        "th": "ประโยคสุดท้ายระบุว่าตอนนี้ปลาอยู่ในพิพิธภัณฑ์สัตว์น้ำ",
-        "id": "Kalimat terakhir menyebutkan bahwa ikan tersebut sekarang berada di akuarium."
+        "zh-CN": "根据文章内容，长野松本的工匠们正在制作2027年羊年的生肖绘马。",
+        "zh-TW": "根據文章內容，長野松本的工匠們正在製作2027年羊年的生肖繪馬。",
+        "en": "According to the article, craftsmen in Matsumoto, Nagano, are making ema featuring the 2027 zodiac sign 'sheep'.",
+        "ja": "本文によると、長野県松本市の職人たちは2027年の干支「ひつじ」の絵馬を制作しています。",
+        "ko": "본문에 따르면 나가노현 마쓰모토시의 장인들은 2027년 띠인 '양'의 에마를 만들고 있습니다.",
+        "vi": "Theo bài viết, các nghệ nhân ở Matsumoto, Nagano đang làm các bảng ước nguyện hình con cừu của năm 2027.",
+        "th": "จากเนื้อหาในบทความ ช่างฝีมือในเมืองมัตสึโมโตะ จังหวัดนางาโนะ กำลังทำป้ายเอมะรูปแกะประจำปี 2027",
+        "id": "Menurut artikel tersebut, para perajin di Matsumoto, Nagano membuat ema dengan zodiak 'domba' untuk tahun 2027."
       }
     }
   ],
-  "date": "2026-12-27",
-  "jp_text": "あるスーパーで、めずらしい魚が売られていました。その魚の形はとてもかわいかったです。インターネットでこの魚を見た人がたくさんいました。いま、魚は水族館で元気に泳いでいます。",
-  "cn_text": "某家超市里正在售卖一种罕见的鱼。那条鱼的形状非常可爱。很多通过网络看到这条鱼的人。现在，这条鱼正在水族馆里精神饱满地游着。",
-  "source_title": "スーパーで売られていた「ホテイウオ」水族館で人気者に 富山",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261226de98310",
+  "date": "2026-12-28",
+  "jp_text": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
+  "cn_text": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。工房里摆放着许多绘制着吉利图案的木质牌子。这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
+  "source_title": "来年 2027年のえと「ひつじ」の絵馬作り最盛期 長野 松本",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261227de98365",
   "bili_safe": true,
-  "youtube_id": "tTCdYBj1Zk8",
-  "bvid": "BV1dG23zdEaE",
-  "audio_path": "audio/2026-12-27.mp3"
+  "youtube_id": "jKP-q72OTRA",
+  "bvid": null,
+  "audio_path": "audio/2026-12-28.mp3"
 }
