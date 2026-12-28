@@ -1,308 +1,276 @@
 {
-  "title": "长野松本迎来了制作羊年绘马的高峰",
-  "title_ja": "長野 松本で来年の「ひつじ」の絵馬作りが最盛期",
+  "title": "防止年糕卡住喉咙的安全提示",
+  "title_ja": "おもちをのどにつまらせないためのポイント",
   "title_i18n": {
-    "zh-CN": "长野松本迎来了制作羊年绘马的高峰",
-    "zh-TW": "長野松本迎來了製作羊年繪馬的高峰",
-    "en": "Peak season for making sheep ema in Matsumoto, Nagano",
-    "ja": "長野県松本市で来年の「ひつじ」の絵馬作りが最盛期",
-    "ko": "나가노현 마쓰모토시에서 내년 양의 에마 제작이 한창",
-    "vi": "Mùa cao điểm làm bảng ước nguyện hình con cừu tại Matsumoto, Nagano",
-    "th": "ช่วงเวลาพีคในการทำป้ายเอมะรูปแกะที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ",
-    "id": "Musim puncak pembuatan ema bergambar domba di Matsumoto, Nagano"
+    "zh-CN": "防止年糕卡住喉咙的安全提示",
+    "zh-TW": "防止年糕卡住喉嚨的安全提示",
+    "en": "Tips to Prevent Mochi from Choking",
+    "ja": "おもちをのどにつまらせないためのポイント",
+    "ko": "떡이 목에 걸리는 것을 방지하는 요령",
+    "vi": "Mẹo ngăn ngừa bánh dày nghẹn cổ họng",
+    "th": "เคล็ดลับป้องกันโมจิติดคอ",
+    "id": "Tips Mencegah Mochi Tersangkut di Tenggorokan"
   },
-  "level": "N3",
-  "category": "社会文化",
-  "summary": "长野县松本市正紧锣密鼓地制作2027年羊年祈愿绘马，当地工坊迎来了年终最忙碌的时期。",
+  "level": "N4",
+  "category": "生活安全",
+  "summary": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
   "summary_i18n": {
-    "zh-CN": "长野县松本市正紧锣密鼓地制作2027年羊年祈愿绘马，当地工坊迎来了年终最忙碌的时期。",
-    "zh-TW": "長野縣松本市正緊鑼密鼓地製作2027年羊年祈願繪馬，當地工坊迎來了年終最忙碌的時期。",
-    "en": "In Matsumoto, Nagano Prefecture, the production of handmade ema for the upcoming 2027 sheep zodiac is at its peak.",
-    "ja": "長野県松本市では、来年2027年の干支「ひつじ」を描いた手作りの絵馬の制作が最盛期を迎えています。",
-    "ko": "나가노현 마쓰모토시에서는 내년 2027년 띠인 '양'을 그린 수제 에마 제작이 한창입니다.",
-    "vi": "Tại thành phố Matsumoto, tỉnh Nagano, việc sản xuất bảng ước nguyện hình con cừu thủ công cho năm 2027 đang ở mức cao điểm.",
-    "th": "ที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ การทำป้ายเอมะรูปแกะประจำปี 2027 กำลังอยู่ในช่วงพีคสุดๆ",
-    "id": "Di Kota Matsumoto, Prefektur Nagano, pembuatan ema buatan tangan untuk zodiak domba tahun 2027 sedang berada di puncak."
+    "zh-CN": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
+    "zh-TW": "新年吃年糕時要注意防止卡喉，掌握正確吃法很關鍵。",
+    "en": "Important tips to safely enjoy New Year's mochi and prevent choking.",
+    "ja": "お正月におもちを食べる時、のどにつまらせないためのポイントを紹介します。",
+    "ko": "새해에 떡을 먹을 때 목에 걸리지 않도록 주의해야 할 점을 소개합니다.",
+    "vi": "Giới thiệu các điểm cần lưu ý để tránh bị nghẹn bánh dày khi ăn vào dịp Tết.",
+    "th": "แนะนำวิธีทานโมจิในช่วงปีใหม่ให้อย่างปลอดภัยเพื่อไม่ให้ติดคอ",
+    "id": "Memperkenalkan poin-poin penting untuk menikmati mochi tanpa tersedak saat Tahun Baru."
   },
   "sentences": [
     {
-      "ja": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。",
-      "ruby": "<ruby>長野県<rt>ながのけん</rt></ruby><ruby>松本市<rt>まつもとし</rt></ruby>では、<ruby>新<rt>あたら</rt></ruby>しい<ruby>年<rt>とし</rt></ruby>に<ruby>向<rt>む</rt></ruby>けて<ruby>干支<rt>えと</rt></ruby>の<ruby>絵馬<rt>えま</rt></ruby>を<ruby>作<rt>つく</rt></ruby>る<ruby>作業<rt>さぎょう</rt></ruby>がピークを<ruby>迎<rt>むか</rt></ruby>えている。",
-      "cn": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。",
+      "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
+      "ruby": "<ruby>正月<rt>しょうがつ</rt></ruby>には、おいしいおもちを<ruby>食<rt>た</rt></ruby>べる<ruby>機会<rt>きかい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなります。",
+      "cn": "新年期间，有很多机会吃美味的年糕。",
       "translations": {
-        "zh-CN": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。",
-        "zh-TW": "在日本長野縣松本市，迎新製作生肖繪馬的工作正迎來高峰。",
-        "en": "In Matsumoto, Nagano Prefecture, the work of making zodiac ema for the new year has reached its peak.",
-        "ja": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。",
-        "ko": "나가노현 마쓰모토시에서는 새해를 맞아 띠 그림이 그려진 에마를 만드는 작업이 절정에 달하고 있다.",
-        "vi": "Tại thành phố Matsumoto, tỉnh Nagano, công việc làm bảng ước nguyện hình con giáp đón năm mới đang ở mức cao điểm.",
-        "th": "ที่เมืองมัตสึโมโตะ จังหวัดนางาโนะ งานทำป้ายเอมะนักษัตรต้อนรับปีใหม่กำลังเข้าสู่ช่วงพีค",
-        "id": "Di Kota Matsumoto, Prefektur Nagano, pekerjaan membuat ema zodiak untuk tahun baru telah mencapai puncaknya."
+        "zh-CN": "新年期间，有很多机会吃美味的年糕。",
+        "zh-TW": "新年期間，有很多機會吃美味的年糕。",
+        "en": "During the New Year holiday, there are many opportunities to eat delicious mochi.",
+        "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
+        "ko": "새해에는 맛있는 떡을 먹을 기회가 많아집니다.",
+        "vi": "Vào dịp Tết, có rất nhiều cơ hội để ăn bánh dày ngon.",
+        "th": "ในช่วงปีใหม่ มีโอกาสได้ทานโมจิอร่อยๆ บ่อยขึ้น",
+        "id": "Selama liburan Tahun Baru, ada banyak kesempatan untuk makan mochi yang enak."
       },
       "start": 0.05,
-      "end": 8.039
+      "end": 5.611
     },
     {
-      "ja": "職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。",
-      "ruby": "<ruby>職人<rt>しょくにん</rt></ruby>たちは<ruby>一<rt>ひと</rt></ruby>つひとつの<ruby>心<rt>こころ</rt></ruby>を<ruby>込<rt>こ</rt></ruby>めて、二〇二七年の<ruby>干支<rt>えと</rt></ruby>である「ひつじ」の<ruby>姿<rt>すがた</rt></ruby>を<ruby>丁寧<rt>ていねい</rt></ruby>に<ruby>描<rt>えが</rt></ruby>いている。",
-      "cn": "工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。",
+      "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
+      "ruby": "しかし、<ruby>小<rt>ちい</rt></ruby>さく<ruby>切<rt>き</rt></ruby>らないで<ruby>食<rt>た</rt></ruby>べると、のどにつまる<ruby>危険<rt>きけん</rt></ruby>があります。",
+      "cn": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
       "translations": {
-        "zh-CN": "工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。",
-        "zh-TW": "工匠們傾注心血，細致地描繪出2027年農曆生肖「羊」的形象。",
-        "en": "Craftsmen put their hearts into carefully drawing the figure of the sheep, the zodiac sign for 2027, one by one.",
-        "ja": "職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。",
-        "ko": "장인들은 하나하나 정성을 들여 2027년 띠인 '양'의 모습을 꼼꼼하게 그려 넣고 있다.",
-        "vi": "Các nghệ nhân đang đặt hết tâm huyết để vẽ tỉ mỉ hình ảnh con cừu, con giáp của năm 2027, lên từng tấm.",
-        "th": "เหล่าช่างฝีมือต่างใส่ใจและตั้งใจวาดภาพแกะ ซึ่งเป็นนักษัตรปี 2027 ทีละชิ้นอย่างประณีต",
-        "id": "Para perajin dengan sepenuh hati menggambar sosok domba, zodiak untuk tahun 2027, satu per satu dengan teliti."
+        "zh-CN": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
+        "zh-TW": "但是，如果不切成小塊就吃，會有卡在喉嚨裡的危險。",
+        "en": "However, if you eat it without cutting it into small pieces, there is a risk of choking.",
+        "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
+        "ko": "하지만 작게 자르지 않고 먹으면 목에 걸릴 위험이 있습니다.",
+        "vi": "Tuy nhiên, nếu ăn mà không cắt thành miếng nhỏ, sẽ có nguy cơ bị nghẹn.",
+        "th": "อย่างไรก็ตาม หากทานโดยไม่หั่นเป็นชิ้นเล็กๆ อาจมีความเสี่ยงที่จะติดคอได้",
+        "id": "Namun, jika memakannya tanpa dipotong kecil-kecil, ada risiko tersedak."
       },
-      "start": 8.389,
-      "end": 17.416
+      "start": 5.961,
+      "end": 12.114
     },
     {
-      "ja": "工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。",
-      "ruby": "<ruby>工房<rt>こうぼう</rt></ruby>の<ruby>中<rt>なか</rt></ruby>には、<ruby>縁起<rt>えんぎ</rt></ruby>の<ruby>良<rt>よ</rt></ruby>い<ruby>絵<rt>え</rt></ruby>が<ruby>描<rt>えが</rt></ruby>かれた<ruby>木製<rt>もくせい</rt></ruby>の<ruby>板<rt>いた</rt></ruby>がたくさん<ruby>並<rt>なら</rt></ruby>べられている。",
-      "cn": "工房里摆放着许多绘制着吉利图案的木质牌子。",
+      "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
+      "ruby": "<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に、お<ruby>茶<rt>ちゃ</rt></ruby>やスープを<ruby>飲<rt>の</rt></ruby>んで<ruby>口<rt>くち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>湿<rt>しめ</rt></ruby>らせましょう。",
+      "cn": "在吃之前，先喝点茶或汤来湿润口腔。",
       "translations": {
-        "zh-CN": "工房里摆放着许多绘制着吉利图案的木质牌子。",
-        "zh-TW": "工房裡擺放著許多繪製著吉利圖案的木質牌子。",
-        "en": "Inside the workshop, many wooden boards painted with auspicious pictures are lined up.",
-        "ja": "工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。",
-        "ko": "공방 안에는 길한 그림이 그려진 나무 판자들이 많이 늘어서 있다.",
-        "vi": "Bên trong xưởng, rất nhiều tấm gỗ vẽ tranh cát tường được xếp ngay ngắn.",
-        "th": "ภายในเวิร์กช็อป มีแผ่นไม้ที่วาดภาพมงคลเรียงรายอยู่เป็นจำนวนมาก",
-        "id": "Di dalam sanggar, banyak papan kayu yang dilukis dengan gambar keberuntungan berjejer rapi."
+        "zh-CN": "在吃之前，先喝点茶或汤来湿润口腔。",
+        "zh-TW": "在吃之前，先喝點茶或湯來濕潤口腔。",
+        "en": "Before eating, drink some tea or soup to moisten your mouth.",
+        "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
+        "ko": "먹기 전에 차나 수프를 마셔서 입안을 촉촉하게 적시도록 합시다.",
+        "vi": "Trước khi ăn, hãy uống một ít trà hoặc súp để làm ẩm miệng.",
+        "th": "ก่อนทาน ควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้น",
+        "id": "Sebelum makan, minumlah teh atau sup untuk melembapkan mulut."
       },
-      "start": 17.766,
-      "end": 24.582
+      "start": 12.464,
+      "end": 18.283
     },
     {
-      "ja": "これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。",
-      "ruby": "これらの<ruby>絵馬<rt>えま</rt></ruby>は<ruby>年末年始<rt>ねんまつねんし</rt></ruby>に<ruby>神社<rt>じんじゃ</rt></ruby>へ<ruby>届<rt>とど</rt></ruby>ける<ruby>人<rt>ひと</rt></ruby>たちの<ruby>願<rt>ねがい</rt></ruby>を<ruby>叶<rt>かな</rt></ruby>えるため、<ruby>全国<rt>ぜんこく</rt></ruby>に<ruby>出荷<rt>しゅっか</rt></ruby>される<ruby>予定<rt>よてい</rt></ruby>だ。",
-      "cn": "这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。",
+      "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
+      "ruby": "そして、<ruby>一口<rt>ひとくち</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>を<ruby>少<rt>すく</rt></ruby>なくして、よく<ruby>噛<rt>か</rt></ruby>んでから<ruby>飲<rt>の</rt></ruby>み<ruby>込<rt>こ</rt></ruby>むことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+      "cn": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
       "translations": {
-        "zh-CN": "这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。",
-        "zh-TW": "這些繪馬預計將被運往全國各地，以寄託人們在歲末年初前往神社祈願的心願。",
-        "en": "These ema are scheduled to be shipped nationwide to fulfill the wishes of people visiting shrines during the New Year holidays.",
-        "ja": "これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。",
-        "ko": "이 에마들은 연말연시에 신사를 찾는 사람들의 소원을 이뤄주기 위해 전국으로 출하될 예정이다.",
-        "vi": "Những bảng ước nguyện này dự kiến sẽ được vận chuyển đi khắp cả nước để thực hiện điều ước của người dân đến đền đài vào dịp năm mới.",
-        "th": "ป้ายเอมะเหล่านี้มีกำหนดจัดส่งไปยังทั่วประเทศ เพื่อเติมเต็มคำอธิษฐานของผู้คนที่ไปเยือนศาลเจ้าในช่วงปีใหม่",
-        "id": "Ema-ema ini dijadwalkan akan dikirim ke seluruh negeri untuk mewujudkan keinginan orang-orang yang mengunjungi kuil selama liburan Tahun Baru."
+        "zh-CN": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
+        "zh-TW": "而且，每次少吃一點，充分咀嚼後再嚥下去非常重要。",
+        "en": "Also, it is important to take small bites, chew well, and swallow carefully.",
+        "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
+        "ko": "그리고 한 입의 양을 줄이고, 잘 씹은 후에 삼키는 것이 중요합니다.",
+        "vi": "Hơn nữa, điều quan trọng là ăn từng miếng nhỏ, nhai kỹ rồi mới nuốt.",
+        "th": "นอกจากนี้ สิ่งสำคัญคือต้องทานทีละน้อยๆ เคี้ยวให้ละเอียดก่อนกลืน",
+        "id": "Selain itu, penting untuk mengambil porsi kecil, mengunyah dengan baik, lalu menelannya."
       },
-      "start": 24.932,
-      "end": 33.326
+      "start": 18.633,
+      "end": 25.814
     },
     {
-      "ja": "伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
-      "ruby": "<ruby>伝統<rt>でんとう</rt></ruby>の<ruby>技<rt>わざ</rt></ruby>を<ruby>守<rt>まも</rt></ruby>りながら<ruby>作<rt>つく</rt></ruby>る<ruby>美<rt>うつく</rt></ruby>しい<ruby>絵馬<rt>えま</rt></ruby>は、<ruby>多<rt>おお</rt></ruby>くの<ruby>人<rt>ひと</rt></ruby>たちに<ruby>新<rt>あたら</rt></ruby>しい<ruby>年<rt>とし</rt></ruby>の<ruby>希望<rt>きぼう</rt></ruby>を<ruby>伝<rt>つた</rt></ruby>えている。",
-      "cn": "在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
+      "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
+      "ruby": "<ruby>安全<rt>あんぜん</rt></ruby>にきをつけて、<ruby>特<rt>たの</rt></ruby>しいお<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしましょう。",
+      "cn": "注意安全，度过一个快乐的新年吧。",
       "translations": {
-        "zh-CN": "在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
-        "zh-TW": "在堅守傳統技藝的同时製作出的精美繪馬，正向許多人傳遞著新一年的希望。",
-        "en": "The beautiful ema made while preserving traditional techniques conveys hope for the new year to many people.",
-        "ja": "伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
-        "ko": "전통의 기술을 지키며 만드는 아름다운 에마는 많은 이들에게 새해의 희망을 전하고 있다.",
-        "vi": "Những chiếc bảng ước nguyện đẹp đẽ được làm ra trong khi gìn giữ kỹ thuật truyền thống đang truyền tải hy vọng năm mới đến nhiều người.",
-        "th": "ป้ายเอมะที่สวยงามซึ่งสร้างขึ้นโดยรักษาเทคนิคดั้งเดิมไว้ กำลังส่งต่อความหวังแห่งปีใหม่ให้กับผู้คนมากมาย",
-        "id": "Ema indah yang dibuat sambil menjaga teknik tradisional ini menyampaikan harapan untuk tahun baru kepada banyak orang."
+        "zh-CN": "注意安全，度过一个快乐的新年吧。",
+        "zh-TW": "注意安全，度過一個快樂的新年吧。",
+        "en": "Let's be careful about safety and have a wonderful New Year.",
+        "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
+        "ko": "안전에 유의하여 즐거운 새해를 보내세요.",
+        "vi": "Hãy chú ý an toàn và có một kỳ nghỉ Tết vui vẻ nhé.",
+        "th": "ระมัดระวังเรื่องความปลอดภัยและขอให้มีความสุขในช่วงปีใหม่",
+        "id": "Mari berhati-hati terhadap keselamatan dan nikmati Tahun Baru yang menyenangkan."
       },
-      "start": 33.676,
-      "end": 41.874
+      "start": 26.164,
+      "end": 31.4
     }
   ],
   "vocab": [
     {
-      "word": "干支",
-      "reading": "えと",
-      "meaning": "生肖 / 干支",
+      "word": "お正月",
+      "reading": "しょうがつ",
+      "meaning": "新年",
       "meaning_i18n": {
-        "zh-CN": "生肖 / 干支",
-        "zh-TW": "生肖 / 干支",
-        "en": "Chinese zodiac",
-        "ja": "十二支",
-        "ko": "간지 / 띠",
-        "vi": "con giáp",
-        "th": "ปีนักษัตร",
-        "id": "zodiak Cina"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "絵馬",
-      "reading": "えま",
-      "meaning": "绘马（神社中祈愿用的木牌）",
-      "meaning_i18n": {
-        "zh-CN": "绘马（神社中祈愿用的木牌）",
-        "zh-TW": "繪馬（神社中祈願用的木牌）",
-        "en": "votive tablet / ema",
-        "ja": "神社や寺院に奉納する絵が描かれた木製の板",
-        "ko": "에마 (신사나 절에 소원을 빌며 바치는 나무판)",
-        "vi": "bảng gỗ cầu nguyện ema",
-        "th": "ป้ายไม้ขอพร (เอมะ)",
-        "id": "papan doa kayu (ema)"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "最盛期",
-      "reading": "さいせいき",
-      "meaning": "最盛期 / 高峰期",
-      "meaning_i18n": {
-        "zh-CN": "最盛期 / 高峰期",
-        "zh-TW": "最盛期 / 高峰期",
-        "en": "peak / golden age",
-        "ja": "勢いが最も盛んな時期",
-        "ko": "전성기 / 한창인 시기",
-        "vi": "thời kỳ đỉnh cao",
-        "th": "ช่วงสูงสุด / ช่วงพีค",
-        "id": "masa kejayaan / puncak"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "職人",
-      "reading": "しょくにん",
-      "meaning": "工匠 / 匠人",
-      "meaning_i18n": {
-        "zh-CN": "工匠 / 匠人",
-        "zh-TW": "工匠 / 匠人",
-        "en": "craftsman / artisan",
-        "ja": "専門の技術を持つ人",
-        "ko": "장인",
-        "vi": "thợ thủ công",
-        "th": "ช่างฝีมือ",
-        "id": "perajin"
-      },
-      "level": "N3"
-    },
-    {
-      "word": "丁寧",
-      "reading": "ていねい",
-      "meaning": "仔细 / 细致 / 认真",
-      "meaning_i18n": {
-        "zh-CN": "仔细 / 细致 / 认真",
-        "zh-TW": "仔細 / 細致 / 認真",
-        "en": "polite / careful",
-        "ja": "細部まで気を配るさま",
-        "ko": "정중함 / 꼼꼼함",
-        "vi": "cẩn thận / lịch sự",
-        "th": "สุภาพ / ประณีต",
-        "id": "sopan / teliti"
+        "zh-CN": "新年",
+        "zh-TW": "新年",
+        "en": "New Year",
+        "ja": "おしょうがつ",
+        "ko": "신년, 새해",
+        "vi": "Năm mới",
+        "th": "ปีใหม่",
+        "id": "Tahun Baru"
       },
       "level": "N4"
     },
     {
-      "word": "工房",
-      "reading": "こうぼう",
-      "meaning": "工房 / 作坊",
+      "word": "機会",
+      "reading": "きかい",
+      "meaning": "机会",
       "meaning_i18n": {
-        "zh-CN": "工房 / 作坊",
-        "zh-TW": "工房 / 作坊",
-        "en": "workshop / studio",
-        "ja": "美術や工芸の作業場",
-        "ko": "공방",
-        "vi": "xưởng thủ công",
-        "th": "เวิร์กช็อป / ห้องทำงานศิลปะ",
-        "id": "sanggar / bengkel kerja"
+        "zh-CN": "机会",
+        "zh-TW": "機會",
+        "en": "opportunity",
+        "ja": "チャンス",
+        "ko": "기회",
+        "vi": "Cơ hội",
+        "th": "โอกาส",
+        "id": "Peluang"
       },
-      "level": "N3"
+      "level": "N4"
     },
     {
-      "word": "縁起",
-      "reading": "えんぎ",
-      "meaning": "缘起 / 吉凶 / 吉利",
+      "word": "危険",
+      "reading": "きけん",
+      "meaning": "危险",
       "meaning_i18n": {
-        "zh-CN": "缘起 / 吉凶 / 吉利",
-        "zh-TW": "緣起 / 吉兇 / 吉利",
-        "en": "omnis / luck",
-        "ja": "物事の起こり、または吉凶のしるし",
-        "ko": "연기 / 길흉",
-        "vi": "điềm báo / may rủi",
-        "th": "ลาง / ความเป็น 0 มงคล",
-        "id": "pertanda / nasib"
+        "zh-CN": "危险",
+        "zh-TW": "危險",
+        "en": "danger",
+        "ja": "危ないこと",
+        "ko": "위험",
+        "vi": "Nguy hiểm",
+        "th": "อันตราย",
+        "id": "Bahaya"
       },
-      "level": "N3"
+      "level": "N4"
     },
     {
-      "word": "出荷",
-      "reading": "しゅっか",
-      "meaning": "出货 / 发货",
+      "word": "噛む",
+      "reading": "かむ",
+      "meaning": "咀嚼、咬",
       "meaning_i18n": {
-        "zh-CN": "出货 / 发货",
-        "zh-TW": "出貨 / 發貨",
-        "en": "shipping",
-        "ja": "商品を市場へ送り出すこと",
-        "ko": "출하",
-        "vi": "xuất hàng",
-        "th": "การส่งสินค้าออก",
-        "id": "pengiriman barang"
+        "zh-CN": "咀嚼、咬",
+        "zh-TW": "咀嚼、咬",
+        "en": "to bite, to chew",
+        "ja": "歯で食べ物を細かくする",
+        "ko": "씹다",
+        "vi": "Nhai, cắn",
+        "th": "เคี้ยว",
+        "id": "Mengunyah"
       },
-      "level": "N3"
+      "level": "N4"
+    },
+    {
+      "word": "飲み込む",
+      "reading": "ののみこむ",
+      "meaning": "吞咽",
+      "meaning_i18n": {
+        "zh-CN": "吞咽",
+        "zh-TW": "吞嚥",
+        "en": "to swallow",
+        "ja": "口の中のものを喉から胃へ通す",
+        "ko": "삼키다",
+        "vi": "Nuốt",
+        "th": "กลืน",
+        "id": "Menelan"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "安全",
+      "reading": "あんぜん",
+      "meaning": "安全",
+      "meaning_i18n": {
+        "zh-CN": "安全",
+        "zh-TW": "安全",
+        "en": "safety",
+        "ja": "危険がないこと",
+        "ko": "안전",
+        "vi": "An toàn",
+        "th": "ปลอดภัย",
+        "id": "Aman"
+      },
+      "level": "N4"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜に向けて",
-      "meaning": "面向…… / 朝向…… / 为……做准备",
+      "pattern": "〜ようにする",
+      "meaning": "努力做到……；尽量……",
       "meaning_i18n": {
-        "zh-CN": "面向…… / 朝向…… / 为……做准备",
-        "zh-TW": "面向…… / 朝向…… / 為……做準備",
-        "en": "toward / for the purpose of",
-        "ja": "ある時期や目標を目指して準備する",
-        "ko": "~를 향하여 / ~를 대비하여",
-        "vi": "hướng tới / để chuẩn bị cho",
-        "th": "มุ่งสู่ / เพื่อเตรียมสำหรับ",
-        "id": "menuju ke / untuk persiapan"
+        "zh-CN": "努力做到……；尽量……",
+        "zh-TW": "努力做到……；儘量……",
+        "en": "to make sure to do / try to do",
+        "ja": "ある習慣や動作を心がけて行う",
+        "ko": "~하도록 하다",
+        "vi": "cố gắng làm gì đó",
+        "th": "พยายามที่จะ...",
+        "id": "berusaha untuk..."
       },
-      "example": "新しい年に向けて、干支の絵馬を作る作業が行われている。"
+      "example": "健康のために、野菜をたくさん食べるようにしています。"
     },
     {
-      "pattern": "〜ため（に）",
-      "meaning": "为了……",
+      "pattern": "〜てから",
+      "meaning": "……之后（做某事）",
       "meaning_i18n": {
-        "zh-CN": "为了……",
-        "zh-TW": "為了……",
-        "en": "in order to / for the sake of",
-        "ja": "ある目的を実現するために",
-        "ko": "~를 위하여",
-        "vi": "để...",
-        "th": "เพื่อ...",
-        "id": "demi / untuk..."
+        "zh-CN": "……之后（做某事）",
+        "zh-TW": "……之後（做某事）",
+        "en": "after doing...",
+        "ja": "ある動作が終わったあとで次の動作をする",
+        "ko": "~고 나서",
+        "vi": "sau khi làm gì",
+        "th": "หลังจากทำ...",
+        "id": "setelah melakukan..."
       },
-      "example": "人々の願いを叶えるため、全国に出荷される。"
+      "example": "手を洗ってから、ご飯を食べます。"
     }
   ],
   "quiz": [
     {
-      "question": "長野県松本市の工房で作られているものは何ですか。",
+      "question": "おもちを食べる時について、正しいものはどれですか。",
       "options": [
-        "新しい年の正月を祝うおせち料理",
-        "2027年の干支「ひつじ」を描いた絵馬",
-        "神社に奉納するための大きなお寺の鐘",
-        "全国の子供たちに配るクリスマスの玩具"
+        "大きいまま食べたほうがいいです。",
+        "食べる前に口の中を湿らせるといいです。",
+        "噛まないですぐ飲み込むべきです。",
+        "お茶やスープを飲んではいけません。"
       ],
       "answer_index": 1,
-      "explanation": "根据文章第二句「二〇二七年の干支である『ひつじ』の姿を丁寧に描いている」和上下文可知，长野县松本市的工房正在制作2027年羊年干支绘马。",
+      "explanation": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
       "explanation_i18n": {
-        "zh-CN": "根据文章内容，长野松本的工匠们正在制作2027年羊年的生肖绘马。",
-        "zh-TW": "根據文章內容，長野松本的工匠們正在製作2027年羊年的生肖繪馬。",
-        "en": "According to the article, craftsmen in Matsumoto, Nagano, are making ema featuring the 2027 zodiac sign 'sheep'.",
-        "ja": "本文によると、長野県松本市の職人たちは2027年の干支「ひつじ」の絵馬を制作しています。",
-        "ko": "본문에 따르면 나가노현 마쓰모토시의 장인들은 2027년 띠인 '양'의 에마를 만들고 있습니다.",
-        "vi": "Theo bài viết, các nghệ nhân ở Matsumoto, Nagano đang làm các bảng ước nguyện hình con cừu của năm 2027.",
-        "th": "จากเนื้อหาในบทความ ช่างฝีมือในเมืองมัตสึโมโตะ จังหวัดนางาโนะ กำลังทำป้ายเอมะรูปแกะประจำปี 2027",
-        "id": "Menurut artikel tersebut, para perajin di Matsumoto, Nagano membuat ema dengan zodiak 'domba' untuk tahun 2027."
+        "zh-CN": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
+        "zh-TW": "根據文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝點茶或湯濕潤口腔是正確的，因此選第二項。",
+        "en": "According to the third sentence, drinking tea or soup before eating to moisten the mouth is recommended, so the second option is correct.",
+        "ja": "文章の3つ目の文に「食べる前に、お茶やスープを飲んで口の中を湿らせましょう」と書いてあるため、2番が正しいです。",
+        "ko": "세 번째 문장에서 먹기 전에 차나 수프를 마셔 입안을 촉촉하게 하라고 했으므로 2번이 맞습니다.",
+        "vi": "Theo câu thứ ba, nên uống trà hoặc súp để làm ẩm miệng trước khi ăn, vì vậy phương án thứ hai là chính xác.",
+        "th": "ตามประโยคที่สามระบุว่าควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้นก่อนทาน ดังนั้นตัวเลือกที่สองจึงถูกต้อง",
+        "id": "Berdasarkan kalimat ketiga, disarankan untuk minum teh atau sup untuk melembapkan mulut sebelum makan, jadi opsi kedua adalah yang benar."
       }
     }
   ],
-  "date": "2026-12-28",
-  "jp_text": "長野県松本市では、新しい年に向けて干支の絵馬を作る作業がピークを迎えている。職人たちは一つひとつ心を込めて、二〇二七年の干支である「ひつじ」の姿を丁寧に描いている。工房の中には、縁起の良い絵が描かれた木製の板がたくさん並べられている。これらの絵馬は年末年始に神社へ届ける人々の願いを叶えるため、全国に出荷される予定だ。伝統の技を守りながら作る美しい絵馬は、多くの人々に新しい年の希望を伝えている。",
-  "cn_text": "在日本长野县松本市，迎新制作生肖绘马的工作正迎来高峰。工匠们倾注心血，细致地描绘出2027年农历生肖“羊”的形象。工房里摆放着许多绘制着吉利图案的木质牌子。这些绘马预计将被运往全国各地，以寄托人们在岁末年初前往神社祈愿的心愿。在坚守传统技艺的同时制作出的精美绘马，正向许多人传递着新一年的希望。",
-  "source_title": "来年 2027年のえと「ひつじ」の絵馬作り最盛期 長野 松本",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261227de98365",
+  "date": "2026-12-29",
+  "jp_text": "お正月には、おいしいおもちを食べる機会が多くなります。しかし、小さく切らないで食べると、のどにつまる危険があります。食べる前に、お茶やスープを飲んで口の中を湿らせましょう。そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。安全に気をつけて、楽しいお正月を過ごしましょう。",
+  "cn_text": "新年期间，有很多机会吃美味的年糕。但是，如果不切成小块就吃，会有卡在喉咙里的危险。在吃之前，先喝点茶或汤来湿润口腔。而且，每次少吃一点，充分咀嚼后再咽下去非常重要。注意安全，度过一个快乐的新年吧。",
+  "source_title": "もちをのどにつまらせないために",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261210de89519",
   "bili_safe": true,
-  "youtube_id": "jKP-q72OTRA",
-  "bvid": "BV1XE2pzHED3",
-  "audio_path": "audio/2026-12-28.mp3"
+  "youtube_id": "jgGcpgZRZmc",
+  "bvid": null,
+  "audio_path": "audio/2026-12-29.mp3"
 }
