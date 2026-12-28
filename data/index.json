@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-29",
+    "title": "防止年糕卡住喉咙的安全提示",
+    "title_ja": "おもちをのどにつまらせないためのポイント",
+    "title_i18n": {
+      "zh-CN": "防止年糕卡住喉咙的安全提示",
+      "zh-TW": "防止年糕卡住喉嚨的安全提示",
+      "en": "Tips to Prevent Mochi from Choking",
+      "ja": "おもちをのどにつまらせないためのポイント",
+      "ko": "떡이 목에 걸리는 것을 방지하는 요령",
+      "vi": "Mẹo ngăn ngừa bánh dày nghẹn cổ họng",
+      "th": "เคล็ดลับป้องกันโมจิติดคอ",
+      "id": "Tips Mencegah Mochi Tersangkut di Tenggorokan"
+    },
+    "level": "N4",
+    "category": "生活安全",
+    "source_title": "もちをのどにつまらせないために",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261210de89519",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-28",
     "title": "长野松本迎来了制作羊年绘马的高峰",
     "title_ja": "長野 松本で来年の「ひつじ」の絵馬作りが最盛期",

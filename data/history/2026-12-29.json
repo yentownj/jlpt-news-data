@@ -1,0 +1,276 @@
+{
+  "title": "防止年糕卡住喉咙的安全提示",
+  "title_ja": "おもちをのどにつまらせないためのポイント",
+  "title_i18n": {
+    "zh-CN": "防止年糕卡住喉咙的安全提示",
+    "zh-TW": "防止年糕卡住喉嚨的安全提示",
+    "en": "Tips to Prevent Mochi from Choking",
+    "ja": "おもちをのどにつまらせないためのポイント",
+    "ko": "떡이 목에 걸리는 것을 방지하는 요령",
+    "vi": "Mẹo ngăn ngừa bánh dày nghẹn cổ họng",
+    "th": "เคล็ดลับป้องกันโมจิติดคอ",
+    "id": "Tips Mencegah Mochi Tersangkut di Tenggorokan"
+  },
+  "level": "N4",
+  "category": "生活安全",
+  "summary": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
+  "summary_i18n": {
+    "zh-CN": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
+    "zh-TW": "新年吃年糕時要注意防止卡喉，掌握正確吃法很關鍵。",
+    "en": "Important tips to safely enjoy New Year's mochi and prevent choking.",
+    "ja": "お正月におもちを食べる時、のどにつまらせないためのポイントを紹介します。",
+    "ko": "새해에 떡을 먹을 때 목에 걸리지 않도록 주의해야 할 점을 소개합니다.",
+    "vi": "Giới thiệu các điểm cần lưu ý để tránh bị nghẹn bánh dày khi ăn vào dịp Tết.",
+    "th": "แนะนำวิธีทานโมจิในช่วงปีใหม่ให้อย่างปลอดภัยเพื่อไม่ให้ติดคอ",
+    "id": "Memperkenalkan poin-poin penting untuk menikmati mochi tanpa tersedak saat Tahun Baru."
+  },
+  "sentences": [
+    {
+      "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
+      "ruby": "<ruby>正月<rt>しょうがつ</rt></ruby>には、おいしいおもちを<ruby>食<rt>た</rt></ruby>べる<ruby>機会<rt>きかい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなります。",
+      "cn": "新年期间，有很多机会吃美味的年糕。",
+      "translations": {
+        "zh-CN": "新年期间，有很多机会吃美味的年糕。",
+        "zh-TW": "新年期間，有很多機會吃美味的年糕。",
+        "en": "During the New Year holiday, there are many opportunities to eat delicious mochi.",
+        "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
+        "ko": "새해에는 맛있는 떡을 먹을 기회가 많아집니다.",
+        "vi": "Vào dịp Tết, có rất nhiều cơ hội để ăn bánh dày ngon.",
+        "th": "ในช่วงปีใหม่ มีโอกาสได้ทานโมจิอร่อยๆ บ่อยขึ้น",
+        "id": "Selama liburan Tahun Baru, ada banyak kesempatan untuk makan mochi yang enak."
+      },
+      "start": 0.05,
+      "end": 5.611
+    },
+    {
+      "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
+      "ruby": "しかし、<ruby>小<rt>ちい</rt></ruby>さく<ruby>切<rt>き</rt></ruby>らないで<ruby>食<rt>た</rt></ruby>べると、のどにつまる<ruby>危険<rt>きけん</rt></ruby>があります。",
+      "cn": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
+      "translations": {
+        "zh-CN": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
+        "zh-TW": "但是，如果不切成小塊就吃，會有卡在喉嚨裡的危險。",
+        "en": "However, if you eat it without cutting it into small pieces, there is a risk of choking.",
+        "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
+        "ko": "하지만 작게 자르지 않고 먹으면 목에 걸릴 위험이 있습니다.",
+        "vi": "Tuy nhiên, nếu ăn mà không cắt thành miếng nhỏ, sẽ có nguy cơ bị nghẹn.",
+        "th": "อย่างไรก็ตาม หากทานโดยไม่หั่นเป็นชิ้นเล็กๆ อาจมีความเสี่ยงที่จะติดคอได้",
+        "id": "Namun, jika memakannya tanpa dipotong kecil-kecil, ada risiko tersedak."
+      },
+      "start": 5.961,
+      "end": 12.114
+    },
+    {
+      "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
+      "ruby": "<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に、お<ruby>茶<rt>ちゃ</rt></ruby>やスープを<ruby>飲<rt>の</rt></ruby>んで<ruby>口<rt>くち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>湿<rt>しめ</rt></ruby>らせましょう。",
+      "cn": "在吃之前，先喝点茶或汤来湿润口腔。",
+      "translations": {
+        "zh-CN": "在吃之前，先喝点茶或汤来湿润口腔。",
+        "zh-TW": "在吃之前，先喝點茶或湯來濕潤口腔。",
+        "en": "Before eating, drink some tea or soup to moisten your mouth.",
+        "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
+        "ko": "먹기 전에 차나 수프를 마셔서 입안을 촉촉하게 적시도록 합시다.",
+        "vi": "Trước khi ăn, hãy uống một ít trà hoặc súp để làm ẩm miệng.",
+        "th": "ก่อนทาน ควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้น",
+        "id": "Sebelum makan, minumlah teh atau sup untuk melembapkan mulut."
+      },
+      "start": 12.464,
+      "end": 18.283
+    },
+    {
+      "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
+      "ruby": "そして、<ruby>一口<rt>ひとくち</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>を<ruby>少<rt>すく</rt></ruby>なくして、よく<ruby>噛<rt>か</rt></ruby>んでから<ruby>飲<rt>の</rt></ruby>み<ruby>込<rt>こ</rt></ruby>むことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
+      "cn": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
+      "translations": {
+        "zh-CN": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
+        "zh-TW": "而且，每次少吃一點，充分咀嚼後再嚥下去非常重要。",
+        "en": "Also, it is important to take small bites, chew well, and swallow carefully.",
+        "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
+        "ko": "그리고 한 입의 양을 줄이고, 잘 씹은 후에 삼키는 것이 중요합니다.",
+        "vi": "Hơn nữa, điều quan trọng là ăn từng miếng nhỏ, nhai kỹ rồi mới nuốt.",
+        "th": "นอกจากนี้ สิ่งสำคัญคือต้องทานทีละน้อยๆ เคี้ยวให้ละเอียดก่อนกลืน",
+        "id": "Selain itu, penting untuk mengambil porsi kecil, mengunyah dengan baik, lalu menelannya."
+      },
+      "start": 18.633,
+      "end": 25.814
+    },
+    {
+      "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
+      "ruby": "<ruby>安全<rt>あんぜん</rt></ruby>にきをつけて、<ruby>特<rt>たの</rt></ruby>しいお<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしましょう。",
+      "cn": "注意安全，度过一个快乐的新年吧。",
+      "translations": {
+        "zh-CN": "注意安全，度过一个快乐的新年吧。",
+        "zh-TW": "注意安全，度過一個快樂的新年吧。",
+        "en": "Let's be careful about safety and have a wonderful New Year.",
+        "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
+        "ko": "안전에 유의하여 즐거운 새해를 보내세요.",
+        "vi": "Hãy chú ý an toàn và có một kỳ nghỉ Tết vui vẻ nhé.",
+        "th": "ระมัดระวังเรื่องความปลอดภัยและขอให้มีความสุขในช่วงปีใหม่",
+        "id": "Mari berhati-hati terhadap keselamatan dan nikmati Tahun Baru yang menyenangkan."
+      },
+      "start": 26.164,
+      "end": 31.4
+    }
+  ],
+  "vocab": [
+    {
+      "word": "お正月",
+      "reading": "しょうがつ",
+      "meaning": "新年",
+      "meaning_i18n": {
+        "zh-CN": "新年",
+        "zh-TW": "新年",
+        "en": "New Year",
+        "ja": "おしょうがつ",
+        "ko": "신년, 새해",
+        "vi": "Năm mới",
+        "th": "ปีใหม่",
+        "id": "Tahun Baru"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "機会",
+      "reading": "きかい",
+      "meaning": "机会",
+      "meaning_i18n": {
+        "zh-CN": "机会",
+        "zh-TW": "機會",
+        "en": "opportunity",
+        "ja": "チャンス",
+        "ko": "기회",
+        "vi": "Cơ hội",
+        "th": "โอกาส",
+        "id": "Peluang"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "危険",
+      "reading": "きけん",
+      "meaning": "危险",
+      "meaning_i18n": {
+        "zh-CN": "危险",
+        "zh-TW": "危險",
+        "en": "danger",
+        "ja": "危ないこと",
+        "ko": "위험",
+        "vi": "Nguy hiểm",
+        "th": "อันตราย",
+        "id": "Bahaya"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "噛む",
+      "reading": "かむ",
+      "meaning": "咀嚼、咬",
+      "meaning_i18n": {
+        "zh-CN": "咀嚼、咬",
+        "zh-TW": "咀嚼、咬",
+        "en": "to bite, to chew",
+        "ja": "歯で食べ物を細かくする",
+        "ko": "씹다",
+        "vi": "Nhai, cắn",
+        "th": "เคี้ยว",
+        "id": "Mengunyah"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "飲み込む",
+      "reading": "ののみこむ",
+      "meaning": "吞咽",
+      "meaning_i18n": {
+        "zh-CN": "吞咽",
+        "zh-TW": "吞嚥",
+        "en": "to swallow",
+        "ja": "口の中のものを喉から胃へ通す",
+        "ko": "삼키다",
+        "vi": "Nuốt",
+        "th": "กลืน",
+        "id": "Menelan"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "安全",
+      "reading": "あんぜん",
+      "meaning": "安全",
+      "meaning_i18n": {
+        "zh-CN": "安全",
+        "zh-TW": "安全",
+        "en": "safety",
+        "ja": "危険がないこと",
+        "ko": "안전",
+        "vi": "An toàn",
+        "th": "ปลอดภัย",
+        "id": "Aman"
+      },
+      "level": "N4"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜ようにする",
+      "meaning": "努力做到……；尽量……",
+      "meaning_i18n": {
+        "zh-CN": "努力做到……；尽量……",
+        "zh-TW": "努力做到……；儘量……",
+        "en": "to make sure to do / try to do",
+        "ja": "ある習慣や動作を心がけて行う",
+        "ko": "~하도록 하다",
+        "vi": "cố gắng làm gì đó",
+        "th": "พยายามที่จะ...",
+        "id": "berusaha untuk..."
+      },
+      "example": "健康のために、野菜をたくさん食べるようにしています。"
+    },
+    {
+      "pattern": "〜てから",
+      "meaning": "……之后（做某事）",
+      "meaning_i18n": {
+        "zh-CN": "……之后（做某事）",
+        "zh-TW": "……之後（做某事）",
+        "en": "after doing...",
+        "ja": "ある動作が終わったあとで次の動作をする",
+        "ko": "~고 나서",
+        "vi": "sau khi làm gì",
+        "th": "หลังจากทำ...",
+        "id": "setelah melakukan..."
+      },
+      "example": "手を洗ってから、ご飯を食べます。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "おもちを食べる時について、正しいものはどれですか。",
+      "options": [
+        "大きいまま食べたほうがいいです。",
+        "食べる前に口の中を湿らせるといいです。",
+        "噛まないですぐ飲み込むべきです。",
+        "お茶やスープを飲んではいけません。"
+      ],
+      "answer_index": 1,
+      "explanation": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
+      "explanation_i18n": {
+        "zh-CN": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
+        "zh-TW": "根據文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝點茶或湯濕潤口腔是正確的，因此選第二項。",
+        "en": "According to the third sentence, drinking tea or soup before eating to moisten the mouth is recommended, so the second option is correct.",
+        "ja": "文章の3つ目の文に「食べる前に、お茶やスープを飲んで口の中を湿らせましょう」と書いてあるため、2番が正しいです。",
+        "ko": "세 번째 문장에서 먹기 전에 차나 수프를 마셔 입안을 촉촉하게 하라고 했으므로 2번이 맞습니다.",
+        "vi": "Theo câu thứ ba, nên uống trà hoặc súp để làm ẩm miệng trước khi ăn, vì vậy phương án thứ hai là chính xác.",
+        "th": "ตามประโยคที่สามระบุว่าควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้นก่อนทาน ดังนั้นตัวเลือกที่สองจึงถูกต้อง",
+        "id": "Berdasarkan kalimat ketiga, disarankan untuk minum teh atau sup untuk melembapkan mulut sebelum makan, jadi opsi kedua adalah yang benar."
+      }
+    }
+  ],
+  "date": "2026-12-29",
+  "jp_text": "お正月には、おいしいおもちを食べる機会が多くなります。しかし、小さく切らないで食べると、のどにつまる危険があります。食べる前に、お茶やスープを飲んで口の中を湿らせましょう。そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。安全に気をつけて、楽しいお正月を過ごしましょう。",
+  "cn_text": "新年期间，有很多机会吃美味的年糕。但是，如果不切成小块就吃，会有卡在喉咙里的危险。在吃之前，先喝点茶或汤来湿润口腔。而且，每次少吃一点，充分咀嚼后再咽下去非常重要。注意安全，度过一个快乐的新年吧。",
+  "source_title": "もちをのどにつまらせないために",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261210de89519",
+  "bili_safe": true,
+  "youtube_id": "jgGcpgZRZmc",
+  "bvid": "BV1yH2AzmEWh",
+  "audio_path": "audio/2026-12-29.mp3"
+}
