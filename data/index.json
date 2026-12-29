@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "日本最大的动漫展会开幕 吸引众多游客",
+    "title_ja": "日本で大きいにぎわうアニメのイベントが始まります",
+    "title_i18n": {
+      "zh-CN": "日本最大的动漫展会开幕 吸引众多游客",
+      "zh-TW": "日本最大的動漫展會開幕 吸引眾多遊客",
+      "en": "Japan's largest anime event begins and attracts many visitors",
+      "ja": "日本で大きいにぎわうアニメのイベントが始まります",
+      "ko": "일본 최대의 애니메이션 행사 개최, 많은 방문객 모여",
+      "vi": "Sự kiện anime lớn nhất Nhật Bản bắt đầu thu hút nhiều du khách",
+      "th": "งานอีเวนต์อนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเริ่มต้นขึ้น ดึงดูดนักท่องเที่ยวจำนวนมาก",
+      "id": "Acara anime terbesar di Jepang dimulai dan menarik banyak pengunjung"
+    },
+    "level": "N5",
+    "category": "科技生活",
+    "source_title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-29",
     "title": "防止年糕卡住喉咙的安全提示",
     "title_ja": "おもちをのどにつまらせないためのポイント",

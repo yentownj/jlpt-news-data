@@ -1,0 +1,259 @@
+{
+  "title": "日本最大的动漫展会开幕 吸引众多游客",
+  "title_ja": "日本で大きいにぎわうアニメのイベントが始まります",
+  "title_i18n": {
+    "zh-CN": "日本最大的动漫展会开幕 吸引众多游客",
+    "zh-TW": "日本最大的動漫展會開幕 吸引眾多遊客",
+    "en": "Japan's largest anime event begins and attracts many visitors",
+    "ja": "日本で大きいにぎわうアニメのイベントが始まります",
+    "ko": "일본 최대의 애니메이션 행사 개최, 많은 방문객 모여",
+    "vi": "Sự kiện anime lớn nhất Nhật Bản bắt đầu thu hút nhiều du khách",
+    "th": "งานอีเวนต์อนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเริ่มต้นขึ้น ดึงดูดนักท่องเที่ยวจำนวนมาก",
+    "id": "Acara anime terbesar di Jepang dimulai dan menarik banyak pengunjung"
+  },
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
+  "summary_i18n": {
+    "zh-CN": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
+    "zh-TW": "日本最大的漫畫動漫展會在東京開幕，三天內預計將迎來數十萬名愛好者參與。",
+    "en": "Japan's largest manga and anime event opens in Tokyo, expecting hundreds of thousands of fans over three days.",
+    "ja": "東京で日本最大の漫画とアニメのイベントが始まり、3日間で多くのファンが集まる予定です。",
+    "ko": "도쿄에서 일본 최대의 만화 및 애니메이션 행사가 시작되어 3일 동안 수십만 명의 팬이 모일 예정입니다.",
+    "vi": "Sự kiện truyện tranh và anime lớn nhất Nhật Bản khai mạc tại Tokyo, dự kiến thu hút hàng trăm nghìn người hâm mộ trong ba ngày.",
+    "th": "งานอีเวนต์มังงะและอนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเปิดฉากขึ้นที่โตเกียว คาดว่าจะมีแฟน ๆ หลายแสนคนเข้าร่วมในเวลา 3 วัน",
+    "id": "Acara manga dan anime terbesar di Jepang dibuka di Tokyo, diperkirakan akan menarik ratusan ribu penggemar selama tiga hari."
+  },
+  "sentences": [
+    {
+      "ja": "きょう、東京で大きなお祭りが始まりました。",
+      "ruby": "きょう、<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>大<ruby>きな<rt>おおきな</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りが<ruby>始<rt>はじ</rt></ruby>まりました。",
+      "cn": "今天，东京开始了一场盛大的展会。",
+      "translations": {
+        "zh-CN": "今天，东京开始了一场盛大的展会。",
+        "zh-TW": "今天，東京開始了一場盛大的展會。",
+        "en": "Today, a large festival has started in Tokyo.",
+        "ja": "きょう、東京で大きなお祭りが始まりました。",
+        "ko": "오늘, 도쿄에서 큰 축제가 시작되었습니다.",
+        "vi": "Hôm nay, một lễ hội lớn đã bắt đầu tại Tokyo.",
+        "th": "วันนี้ งานเทศกาลขนาดใหญ่ได้เริ่มต้นขึ้นที่โตเกียว",
+        "id": "Hari ini, sebuah festival besar telah dimulai di Tokyo."
+      },
+      "start": 0.05,
+      "end": 5.029
+    },
+    {
+      "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
+      "ruby": "この<ruby>場所<rt>ばしょ</rt></ruby>には、<ruby>漫画<rt>まんが</rt></ruby>やアニメが<ruby>好<rt>す</rt></ruby>なたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+      "cn": "许多喜欢漫画和动漫的人聚集在这个地方。",
+      "translations": {
+        "zh-CN": "许多喜欢漫画和动漫的人聚集在这个地方。",
+        "zh-TW": "許多喜歡漫畫和動漫的人聚集在這個地方。",
+        "en": "Many people who like manga and anime are gathered in this place.",
+        "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
+        "ko": "이 장소에는 만화와 애니메이션을 좋아하는 많은 사람들이 모여 있습니다.",
+        "vi": "Nhiều người yêu thích truyện tranh và anime đang tập trung tại địa điểm này.",
+        "th": "ผู้คนจำนวนมากที่ชอบมังงะและอนิเมะมารวมตัวกันที่สถานที่แห่งนี้",
+        "id": "Banyak orang yang menyukai manga dan anime berkumpul di tempat ini."
+      },
+      "start": 5.379,
+      "end": 12.041
+    },
+    {
+      "ja": "会場の外には、長い行列ができています。",
+      "ruby": "<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>外<rt>そと</rt></ruby>には、<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができています。",
+      "cn": "会场外面排起了长队。",
+      "translations": {
+        "zh-CN": "会场外面排起了长队。",
+        "zh-TW": "會場外面排起了長隊。",
+        "en": "A long line has formed outside the venue.",
+        "ja": "会場の外には、長い行列ができています。",
+        "ko": "행사장 밖에는 긴 줄이 서 있습니다.",
+        "vi": "Một hàng dài đang xếp hàng bên ngoài địa điểm tổ chức.",
+        "th": "มีแถวยาวอยู่ด้านนอกสถานที่จัดงาน",
+        "id": "Antrean panjang terbentuk di luar tempat acara."
+      },
+      "start": 12.391,
+      "end": 17.406
+    },
+    {
+      "ja": "三日間で四十五万人の人が来る予定です。",
+      "ruby": "<ruby>三日<rt>みっか</rt></ruby><ruby>間<rt>かん</rt></ruby>で<ruby>四十五<rt>よんじゅうご</rt></ruby><ruby>万人<rt>まんにん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>くる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。",
+      "cn": "预计三天内会有四5万人前来参观。",
+      "translations": {
+        "zh-CN": "预计三天内会有四5万人前来参观。",
+        "zh-TW": "預計三天內會有四五萬人前來參觀。",
+        "en": "450,000 people are scheduled to come over three days.",
+        "ja": "三日間で四十五万人の人が来る予定です。",
+        "ko": "3일 동안 45만 명의 사람들이 올 예정입니다.",
+        "vi": "Dự kiến 450.000 người sẽ đến trong ba ngày.",
+        "th": "มีกำหนดการว่าจะมีผู้คน 450,000 คนมา ภายใน 3 วัน",
+        "id": "450.000 orang dijadwalkan datang selama tiga hari."
+      },
+      "start": 17.756,
+      "end": 22.668
+    }
+  ],
+  "vocab": [
+    {
+      "word": "東京",
+      "reading": "とうきょう",
+      "meaning": "东京",
+      "meaning_i18n": {
+        "zh-CN": "东京",
+        "zh-TW": "東京",
+        "en": "Tokyo",
+        "ja": "東京",
+        "ko": "도쿄",
+        "vi": "Tokyo",
+        "th": "โตเกียว",
+        "id": "Tokyo"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "漫画",
+      "reading": "まんが",
+      "meaning": "漫画",
+      "meaning_i18n": {
+        "zh-CN": "漫画",
+        "zh-TW": "漫畫",
+        "en": "manga / comic",
+        "ja": "漫画",
+        "ko": "만화",
+        "vi": "truyện tranh",
+        "th": "มังงะ",
+        "id": "manga"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "喜欢",
+      "meaning_i18n": {
+        "zh-CN": "喜欢",
+        "zh-TW": "喜歡",
+        "en": "like",
+        "ja": "好きな",
+        "ko": "좋아하다",
+        "vi": "thích",
+        "th": "ชอบ",
+        "id": "suka"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "集まる",
+      "reading": "あつまる",
+      "meaning": "聚集",
+      "meaning_i18n": {
+        "zh-CN": "聚集",
+        "zh-TW": "聚集",
+        "en": "gather",
+        "ja": "集まる",
+        "ko": "모이다",
+        "vi": "tập trung",
+        "th": "รวมตัวกัน",
+        "id": "berkumpul"
+      },
+      "level": "N4"
+    },
+    {
+      "word": "外",
+      "reading": "そと",
+      "meaning": "外面",
+      "meaning_i18n": {
+        "zh-CN": "外面",
+        "zh-TW": "外面",
+        "en": "outside",
+        "ja": "外",
+        "ko": "밖",
+        "vi": "bên ngoài",
+        "th": "ข้างนอก",
+        "id": "luar"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "计划、预计",
+      "meaning_i18n": {
+        "zh-CN": "计划、预计",
+        "zh-TW": "計畫、預計",
+        "en": "plan / schedule",
+        "ja": "予定",
+        "ko": "예정",
+        "vi": "dự định",
+        "th": "กำหนดการ / แผน",
+        "id": "rencana"
+      },
+      "level": "N4"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜が好き",
+      "meaning": "喜欢……",
+      "meaning_i18n": {
+        "zh-CN": "喜欢……",
+        "zh-TW": "喜歡……",
+        "en": "to like...",
+        "ja": "〜を好む、気に入っている",
+        "ko": "~를 좋아하다",
+        "vi": "thích...",
+        "th": "ชอบ...",
+        "id": "menyukai..."
+      },
+      "example": "私は漫画が好きです。"
+    },
+    {
+      "pattern": "〜の予定です",
+      "meaning": "预定……，计划……",
+      "meaning_i18n": {
+        "zh-CN": "预定……，计划……",
+        "zh-TW": "預定……，計畫……",
+        "en": "planning to... / scheduled to...",
+        "ja": "これから行う予定であること表す",
+        "ko": "~할 예정이다",
+        "vi": "dự định...",
+        "th": "มีกำหนดการ...",
+        "id": "berencana untuk..."
+      },
+      "example": "明日、東京へ行く予定です。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "このイベントについて正しいものはどれですか。",
+      "options": [
+        "東京で漫画やアニメのイベントが始まりました。",
+        "会場の中には人が誰もいません。",
+        "イベントは一週間続きます。",
+        "外国人は参加できません。"
+      ],
+      "answer_index": 0,
+      "explanation": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
+      "explanation_i18n": {
+        "zh-CN": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
+        "zh-TW": "文章第一句和第二句提到，在東京開展了動漫活動，許多喜歡漫畫和動漫的人聚集在這裡，因此選項A正確。",
+        "en": "The first and second sentences mention that an anime event started in Tokyo and many fans gathered there, making option A correct.",
+        "ja": "文章の最初と2番目の文に、東京でアニメのイベントが始まり、漫画やアニメが好きなたくさんの人が集まっていると書かれているため、オプションAが正しいです。",
+        "ko": "글의 첫 번째와 두 번째 문장에서 도쿄에서 애니메이션 행사가 시작되었고 많은 팬들이 모여 있다고 언급했으므로 옵션 A가 맞습니다.",
+        "vi": "Câu đầu tiên và thứ hai đề cập rằng sự kiện anime bắt đầu ở Tokyo và nhiều người hâm mộ tập trung ở đó, nên đáp án A đúng.",
+        "th": "ประโยคแรกและประโยคที่สองกล่าวว่างานอีเวนต์อนิเมะเริ่มต้นขึ้นที่โตเกียวและมีผู้คนมารวมตัวกัน ดังนั้นตัวเลือก A จึงถูกต้อง",
+        "id": "Kalimat pertama dan kedua menyebutkan bahwa acara anime dimulai di Tokyo dan banyak penggemar berkumpul di sana, sehingga opsi A benar."
+      }
+    }
+  ],
+  "date": "2026-12-30",
+  "jp_text": "きょう、東京で大きなお祭りが始まりました。この場所には、漫画やアニメが好きなたくさんの人が集まっています。会場の外には、長い行列ができています。三日間で四十五万人の人が来る予定です。",
+  "cn_text": "今天，东京开始了一场盛大的展会。许多喜欢漫画和动漫的人聚集在这个地方。会场外面排起了长队。预计三天内会有四5万人前来参观。",
+  "source_title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+  "bili_safe": true,
+  "youtube_id": "rAJ4HQea2jU",
+  "bvid": "BV1vH2BzvE4E",
+  "audio_path": "audio/2026-12-30.mp3"
+}
