@@ -1,276 +1,259 @@
 {
-  "title": "防止年糕卡住喉咙的安全提示",
-  "title_ja": "おもちをのどにつまらせないためのポイント",
+  "title": "日本最大的动漫展会开幕 吸引众多游客",
+  "title_ja": "日本で大きいにぎわうアニメのイベントが始まります",
   "title_i18n": {
-    "zh-CN": "防止年糕卡住喉咙的安全提示",
-    "zh-TW": "防止年糕卡住喉嚨的安全提示",
-    "en": "Tips to Prevent Mochi from Choking",
-    "ja": "おもちをのどにつまらせないためのポイント",
-    "ko": "떡이 목에 걸리는 것을 방지하는 요령",
-    "vi": "Mẹo ngăn ngừa bánh dày nghẹn cổ họng",
-    "th": "เคล็ดลับป้องกันโมจิติดคอ",
-    "id": "Tips Mencegah Mochi Tersangkut di Tenggorokan"
+    "zh-CN": "日本最大的动漫展会开幕 吸引众多游客",
+    "zh-TW": "日本最大的動漫展會開幕 吸引眾多遊客",
+    "en": "Japan's largest anime event begins and attracts many visitors",
+    "ja": "日本で大きいにぎわうアニメのイベントが始まります",
+    "ko": "일본 최대의 애니메이션 행사 개최, 많은 방문객 모여",
+    "vi": "Sự kiện anime lớn nhất Nhật Bản bắt đầu thu hút nhiều du khách",
+    "th": "งานอีเวนต์อนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเริ่มต้นขึ้น ดึงดูดนักท่องเที่ยวจำนวนมาก",
+    "id": "Acara anime terbesar di Jepang dimulai dan menarik banyak pengunjung"
   },
-  "level": "N4",
-  "category": "生活安全",
-  "summary": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
+  "level": "N5",
+  "category": "科技生活",
+  "summary": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
   "summary_i18n": {
-    "zh-CN": "新年吃年糕时要注意防止卡喉，掌握正确吃法很关键。",
-    "zh-TW": "新年吃年糕時要注意防止卡喉，掌握正確吃法很關鍵。",
-    "en": "Important tips to safely enjoy New Year's mochi and prevent choking.",
-    "ja": "お正月におもちを食べる時、のどにつまらせないためのポイントを紹介します。",
-    "ko": "새해에 떡을 먹을 때 목에 걸리지 않도록 주의해야 할 점을 소개합니다.",
-    "vi": "Giới thiệu các điểm cần lưu ý để tránh bị nghẹn bánh dày khi ăn vào dịp Tết.",
-    "th": "แนะนำวิธีทานโมจิในช่วงปีใหม่ให้อย่างปลอดภัยเพื่อไม่ให้ติดคอ",
-    "id": "Memperkenalkan poin-poin penting untuk menikmati mochi tanpa tersedak saat Tahun Baru."
+    "zh-CN": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
+    "zh-TW": "日本最大的漫畫動漫展會在東京開幕，三天內預計將迎來數十萬名愛好者參與。",
+    "en": "Japan's largest manga and anime event opens in Tokyo, expecting hundreds of thousands of fans over three days.",
+    "ja": "東京で日本最大の漫画とアニメのイベントが始まり、3日間で多くのファンが集まる予定です。",
+    "ko": "도쿄에서 일본 최대의 만화 및 애니메이션 행사가 시작되어 3일 동안 수십만 명의 팬이 모일 예정입니다.",
+    "vi": "Sự kiện truyện tranh và anime lớn nhất Nhật Bản khai mạc tại Tokyo, dự kiến thu hút hàng trăm nghìn người hâm mộ trong ba ngày.",
+    "th": "งานอีเวนต์มังงะและอนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเปิดฉากขึ้นที่โตเกียว คาดว่าจะมีแฟน ๆ หลายแสนคนเข้าร่วมในเวลา 3 วัน",
+    "id": "Acara manga dan anime terbesar di Jepang dibuka di Tokyo, diperkirakan akan menarik ratusan ribu penggemar selama tiga hari."
   },
   "sentences": [
     {
-      "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
-      "ruby": "<ruby>正月<rt>しょうがつ</rt></ruby>には、おいしいおもちを<ruby>食<rt>た</rt></ruby>べる<ruby>機会<rt>きかい</rt></ruby>が<ruby>多<rt>おお</rt></ruby>くなります。",
-      "cn": "新年期间，有很多机会吃美味的年糕。",
+      "ja": "きょう、東京で大きなお祭りが始まりました。",
+      "ruby": "きょう、<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>大<ruby>きな<rt>おおきな</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りが<ruby>始<rt>はじ</rt></ruby>まりました。",
+      "cn": "今天，东京开始了一场盛大的展会。",
       "translations": {
-        "zh-CN": "新年期间，有很多机会吃美味的年糕。",
-        "zh-TW": "新年期間，有很多機會吃美味的年糕。",
-        "en": "During the New Year holiday, there are many opportunities to eat delicious mochi.",
-        "ja": "お正月には、おいしいおもちを食べる機会が多くなります。",
-        "ko": "새해에는 맛있는 떡을 먹을 기회가 많아집니다.",
-        "vi": "Vào dịp Tết, có rất nhiều cơ hội để ăn bánh dày ngon.",
-        "th": "ในช่วงปีใหม่ มีโอกาสได้ทานโมจิอร่อยๆ บ่อยขึ้น",
-        "id": "Selama liburan Tahun Baru, ada banyak kesempatan untuk makan mochi yang enak."
+        "zh-CN": "今天，东京开始了一场盛大的展会。",
+        "zh-TW": "今天，東京開始了一場盛大的展會。",
+        "en": "Today, a large festival has started in Tokyo.",
+        "ja": "きょう、東京で大きなお祭りが始まりました。",
+        "ko": "오늘, 도쿄에서 큰 축제가 시작되었습니다.",
+        "vi": "Hôm nay, một lễ hội lớn đã bắt đầu tại Tokyo.",
+        "th": "วันนี้ งานเทศกาลขนาดใหญ่ได้เริ่มต้นขึ้นที่โตเกียว",
+        "id": "Hari ini, sebuah festival besar telah dimulai di Tokyo."
       },
       "start": 0.05,
-      "end": 5.611
+      "end": 5.029
     },
     {
-      "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
-      "ruby": "しかし、<ruby>小<rt>ちい</rt></ruby>さく<ruby>切<rt>き</rt></ruby>らないで<ruby>食<rt>た</rt></ruby>べると、のどにつまる<ruby>危険<rt>きけん</rt></ruby>があります。",
-      "cn": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
+      "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
+      "ruby": "この<ruby>場所<rt>ばしょ</rt></ruby>には、<ruby>漫画<rt>まんが</rt></ruby>やアニメが<ruby>好<rt>す</rt></ruby>なたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
+      "cn": "许多喜欢漫画和动漫的人聚集在这个地方。",
       "translations": {
-        "zh-CN": "但是，如果不切成小块就吃，会有卡在喉咙里的危险。",
-        "zh-TW": "但是，如果不切成小塊就吃，會有卡在喉嚨裡的危險。",
-        "en": "However, if you eat it without cutting it into small pieces, there is a risk of choking.",
-        "ja": "しかし、小さく切らないで食べると、のどにつまる危険があります。",
-        "ko": "하지만 작게 자르지 않고 먹으면 목에 걸릴 위험이 있습니다.",
-        "vi": "Tuy nhiên, nếu ăn mà không cắt thành miếng nhỏ, sẽ có nguy cơ bị nghẹn.",
-        "th": "อย่างไรก็ตาม หากทานโดยไม่หั่นเป็นชิ้นเล็กๆ อาจมีความเสี่ยงที่จะติดคอได้",
-        "id": "Namun, jika memakannya tanpa dipotong kecil-kecil, ada risiko tersedak."
+        "zh-CN": "许多喜欢漫画和动漫的人聚集在这个地方。",
+        "zh-TW": "許多喜歡漫畫和動漫的人聚集在這個地方。",
+        "en": "Many people who like manga and anime are gathered in this place.",
+        "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
+        "ko": "이 장소에는 만화와 애니메이션을 좋아하는 많은 사람들이 모여 있습니다.",
+        "vi": "Nhiều người yêu thích truyện tranh và anime đang tập trung tại địa điểm này.",
+        "th": "ผู้คนจำนวนมากที่ชอบมังงะและอนิเมะมารวมตัวกันที่สถานที่แห่งนี้",
+        "id": "Banyak orang yang menyukai manga dan anime berkumpul di tempat ini."
       },
-      "start": 5.961,
-      "end": 12.114
+      "start": 5.379,
+      "end": 12.041
     },
     {
-      "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
-      "ruby": "<ruby>食<rt>た</rt></ruby>べる<ruby>前<rt>まえ</rt></ruby>に、お<ruby>茶<rt>ちゃ</rt></ruby>やスープを<ruby>飲<rt>の</rt></ruby>んで<ruby>口<rt>くち</rt></ruby>の<ruby>中<rt>なか</rt></ruby>を<ruby>湿<rt>しめ</rt></ruby>らせましょう。",
-      "cn": "在吃之前，先喝点茶或汤来湿润口腔。",
+      "ja": "会場の外には、長い行列ができています。",
+      "ruby": "<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>外<rt>そと</rt></ruby>には、<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができています。",
+      "cn": "会场外面排起了长队。",
       "translations": {
-        "zh-CN": "在吃之前，先喝点茶或汤来湿润口腔。",
-        "zh-TW": "在吃之前，先喝點茶或湯來濕潤口腔。",
-        "en": "Before eating, drink some tea or soup to moisten your mouth.",
-        "ja": "食べる前に、お茶やスープを飲んで口の中を湿らせましょう。",
-        "ko": "먹기 전에 차나 수프를 마셔서 입안을 촉촉하게 적시도록 합시다.",
-        "vi": "Trước khi ăn, hãy uống một ít trà hoặc súp để làm ẩm miệng.",
-        "th": "ก่อนทาน ควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้น",
-        "id": "Sebelum makan, minumlah teh atau sup untuk melembapkan mulut."
+        "zh-CN": "会场外面排起了长队。",
+        "zh-TW": "會場外面排起了長隊。",
+        "en": "A long line has formed outside the venue.",
+        "ja": "会場の外には、長い行列ができています。",
+        "ko": "행사장 밖에는 긴 줄이 서 있습니다.",
+        "vi": "Một hàng dài đang xếp hàng bên ngoài địa điểm tổ chức.",
+        "th": "มีแถวยาวอยู่ด้านนอกสถานที่จัดงาน",
+        "id": "Antrean panjang terbentuk di luar tempat acara."
       },
-      "start": 12.464,
-      "end": 18.283
+      "start": 12.391,
+      "end": 17.406
     },
     {
-      "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
-      "ruby": "そして、<ruby>一口<rt>ひとくち</rt></ruby>の<ruby>量<rt>りょう</rt></ruby>を<ruby>少<rt>すく</rt></ruby>なくして、よく<ruby>噛<rt>か</rt></ruby>んでから<ruby>飲<rt>の</rt></ruby>み<ruby>込<rt>こ</rt></ruby>むことが<ruby>大切<rt>たいせつ</rt></ruby>です。",
-      "cn": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
+      "ja": "三日間で四十五万人の人が来る予定です。",
+      "ruby": "<ruby>三日<rt>みっか</rt></ruby><ruby>間<rt>かん</rt></ruby>で<ruby>四十五<rt>よんじゅうご</rt></ruby><ruby>万人<rt>まんにん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>くる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。",
+      "cn": "预计三天内会有四5万人前来参观。",
       "translations": {
-        "zh-CN": "而且，每次少吃一点，充分咀嚼后再咽下去非常重要。",
-        "zh-TW": "而且，每次少吃一點，充分咀嚼後再嚥下去非常重要。",
-        "en": "Also, it is important to take small bites, chew well, and swallow carefully.",
-        "ja": "そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。",
-        "ko": "그리고 한 입의 양을 줄이고, 잘 씹은 후에 삼키는 것이 중요합니다.",
-        "vi": "Hơn nữa, điều quan trọng là ăn từng miếng nhỏ, nhai kỹ rồi mới nuốt.",
-        "th": "นอกจากนี้ สิ่งสำคัญคือต้องทานทีละน้อยๆ เคี้ยวให้ละเอียดก่อนกลืน",
-        "id": "Selain itu, penting untuk mengambil porsi kecil, mengunyah dengan baik, lalu menelannya."
+        "zh-CN": "预计三天内会有四5万人前来参观。",
+        "zh-TW": "預計三天內會有四五萬人前來參觀。",
+        "en": "450,000 people are scheduled to come over three days.",
+        "ja": "三日間で四十五万人の人が来る予定です。",
+        "ko": "3일 동안 45만 명의 사람들이 올 예정입니다.",
+        "vi": "Dự kiến 450.000 người sẽ đến trong ba ngày.",
+        "th": "มีกำหนดการว่าจะมีผู้คน 450,000 คนมา ภายใน 3 วัน",
+        "id": "450.000 orang dijadwalkan datang selama tiga hari."
       },
-      "start": 18.633,
-      "end": 25.814
-    },
-    {
-      "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
-      "ruby": "<ruby>安全<rt>あんぜん</rt></ruby>にきをつけて、<ruby>特<rt>たの</rt></ruby>しいお<ruby>正月<rt>しょうがつ</rt></ruby>を<ruby>過<rt>す</rt></ruby>ごしましょう。",
-      "cn": "注意安全，度过一个快乐的新年吧。",
-      "translations": {
-        "zh-CN": "注意安全，度过一个快乐的新年吧。",
-        "zh-TW": "注意安全，度過一個快樂的新年吧。",
-        "en": "Let's be careful about safety and have a wonderful New Year.",
-        "ja": "安全に気をつけて、楽しいお正月を過ごしましょう。",
-        "ko": "안전에 유의하여 즐거운 새해를 보내세요.",
-        "vi": "Hãy chú ý an toàn và có một kỳ nghỉ Tết vui vẻ nhé.",
-        "th": "ระมัดระวังเรื่องความปลอดภัยและขอให้มีความสุขในช่วงปีใหม่",
-        "id": "Mari berhati-hati terhadap keselamatan dan nikmati Tahun Baru yang menyenangkan."
-      },
-      "start": 26.164,
-      "end": 31.4
+      "start": 17.756,
+      "end": 22.668
     }
   ],
   "vocab": [
     {
-      "word": "お正月",
-      "reading": "しょうがつ",
-      "meaning": "新年",
+      "word": "東京",
+      "reading": "とうきょう",
+      "meaning": "东京",
       "meaning_i18n": {
-        "zh-CN": "新年",
-        "zh-TW": "新年",
-        "en": "New Year",
-        "ja": "おしょうがつ",
-        "ko": "신년, 새해",
-        "vi": "Năm mới",
-        "th": "ปีใหม่",
-        "id": "Tahun Baru"
+        "zh-CN": "东京",
+        "zh-TW": "東京",
+        "en": "Tokyo",
+        "ja": "東京",
+        "ko": "도쿄",
+        "vi": "Tokyo",
+        "th": "โตเกียว",
+        "id": "Tokyo"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "漫画",
+      "reading": "まんが",
+      "meaning": "漫画",
+      "meaning_i18n": {
+        "zh-CN": "漫画",
+        "zh-TW": "漫畫",
+        "en": "manga / comic",
+        "ja": "漫画",
+        "ko": "만화",
+        "vi": "truyện tranh",
+        "th": "มังงะ",
+        "id": "manga"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "好き",
+      "reading": "すき",
+      "meaning": "喜欢",
+      "meaning_i18n": {
+        "zh-CN": "喜欢",
+        "zh-TW": "喜歡",
+        "en": "like",
+        "ja": "好きな",
+        "ko": "좋아하다",
+        "vi": "thích",
+        "th": "ชอบ",
+        "id": "suka"
+      },
+      "level": "N5"
+    },
+    {
+      "word": "集まる",
+      "reading": "あつまる",
+      "meaning": "聚集",
+      "meaning_i18n": {
+        "zh-CN": "聚集",
+        "zh-TW": "聚集",
+        "en": "gather",
+        "ja": "集まる",
+        "ko": "모이다",
+        "vi": "tập trung",
+        "th": "รวมตัวกัน",
+        "id": "berkumpul"
       },
       "level": "N4"
     },
     {
-      "word": "機会",
-      "reading": "きかい",
-      "meaning": "机会",
+      "word": "外",
+      "reading": "そと",
+      "meaning": "外面",
       "meaning_i18n": {
-        "zh-CN": "机会",
-        "zh-TW": "機會",
-        "en": "opportunity",
-        "ja": "チャンス",
-        "ko": "기회",
-        "vi": "Cơ hội",
-        "th": "โอกาส",
-        "id": "Peluang"
+        "zh-CN": "外面",
+        "zh-TW": "外面",
+        "en": "outside",
+        "ja": "外",
+        "ko": "밖",
+        "vi": "bên ngoài",
+        "th": "ข้างนอก",
+        "id": "luar"
       },
-      "level": "N4"
+      "level": "N5"
     },
     {
-      "word": "危険",
-      "reading": "きけん",
-      "meaning": "危险",
+      "word": "予定",
+      "reading": "よてい",
+      "meaning": "计划、预计",
       "meaning_i18n": {
-        "zh-CN": "危险",
-        "zh-TW": "危險",
-        "en": "danger",
-        "ja": "危ないこと",
-        "ko": "위험",
-        "vi": "Nguy hiểm",
-        "th": "อันตราย",
-        "id": "Bahaya"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "噛む",
-      "reading": "かむ",
-      "meaning": "咀嚼、咬",
-      "meaning_i18n": {
-        "zh-CN": "咀嚼、咬",
-        "zh-TW": "咀嚼、咬",
-        "en": "to bite, to chew",
-        "ja": "歯で食べ物を細かくする",
-        "ko": "씹다",
-        "vi": "Nhai, cắn",
-        "th": "เคี้ยว",
-        "id": "Mengunyah"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "飲み込む",
-      "reading": "ののみこむ",
-      "meaning": "吞咽",
-      "meaning_i18n": {
-        "zh-CN": "吞咽",
-        "zh-TW": "吞嚥",
-        "en": "to swallow",
-        "ja": "口の中のものを喉から胃へ通す",
-        "ko": "삼키다",
-        "vi": "Nuốt",
-        "th": "กลืน",
-        "id": "Menelan"
-      },
-      "level": "N4"
-    },
-    {
-      "word": "安全",
-      "reading": "あんぜん",
-      "meaning": "安全",
-      "meaning_i18n": {
-        "zh-CN": "安全",
-        "zh-TW": "安全",
-        "en": "safety",
-        "ja": "危険がないこと",
-        "ko": "안전",
-        "vi": "An toàn",
-        "th": "ปลอดภัย",
-        "id": "Aman"
+        "zh-CN": "计划、预计",
+        "zh-TW": "計畫、預計",
+        "en": "plan / schedule",
+        "ja": "予定",
+        "ko": "예정",
+        "vi": "dự định",
+        "th": "กำหนดการ / แผน",
+        "id": "rencana"
       },
       "level": "N4"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜ようにする",
-      "meaning": "努力做到……；尽量……",
+      "pattern": "〜が好き",
+      "meaning": "喜欢……",
       "meaning_i18n": {
-        "zh-CN": "努力做到……；尽量……",
-        "zh-TW": "努力做到……；儘量……",
-        "en": "to make sure to do / try to do",
-        "ja": "ある習慣や動作を心がけて行う",
-        "ko": "~하도록 하다",
-        "vi": "cố gắng làm gì đó",
-        "th": "พยายามที่จะ...",
-        "id": "berusaha untuk..."
+        "zh-CN": "喜欢……",
+        "zh-TW": "喜歡……",
+        "en": "to like...",
+        "ja": "〜を好む、気に入っている",
+        "ko": "~를 좋아하다",
+        "vi": "thích...",
+        "th": "ชอบ...",
+        "id": "menyukai..."
       },
-      "example": "健康のために、野菜をたくさん食べるようにしています。"
+      "example": "私は漫画が好きです。"
     },
     {
-      "pattern": "〜てから",
-      "meaning": "……之后（做某事）",
+      "pattern": "〜の予定です",
+      "meaning": "预定……，计划……",
       "meaning_i18n": {
-        "zh-CN": "……之后（做某事）",
-        "zh-TW": "……之後（做某事）",
-        "en": "after doing...",
-        "ja": "ある動作が終わったあとで次の動作をする",
-        "ko": "~고 나서",
-        "vi": "sau khi làm gì",
-        "th": "หลังจากทำ...",
-        "id": "setelah melakukan..."
+        "zh-CN": "预定……，计划……",
+        "zh-TW": "預定……，計畫……",
+        "en": "planning to... / scheduled to...",
+        "ja": "これから行う予定であること表す",
+        "ko": "~할 예정이다",
+        "vi": "dự định...",
+        "th": "มีกำหนดการ...",
+        "id": "berencana untuk..."
       },
-      "example": "手を洗ってから、ご飯を食べます。"
+      "example": "明日、東京へ行く予定です。"
     }
   ],
   "quiz": [
     {
-      "question": "おもちを食べる時について、正しいものはどれですか。",
+      "question": "このイベントについて正しいものはどれですか。",
       "options": [
-        "大きいまま食べたほうがいいです。",
-        "食べる前に口の中を湿らせるといいです。",
-        "噛まないですぐ飲み込むべきです。",
-        "お茶やスープを飲んではいけません。"
+        "東京で漫画やアニメのイベントが始まりました。",
+        "会場の中には人が誰もいません。",
+        "イベントは一週間続きます。",
+        "外国人は参加できません。"
       ],
-      "answer_index": 1,
-      "explanation": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
+      "answer_index": 0,
+      "explanation": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
       "explanation_i18n": {
-        "zh-CN": "根据文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝点茶或汤湿润口腔是正确的，因此选第二项。",
-        "zh-TW": "根據文章第三句「食べる前に、お茶やスープを飲んで口の中を湿らせましょう。」可知，吃年糕前喝點茶或湯濕潤口腔是正確的，因此選第二項。",
-        "en": "According to the third sentence, drinking tea or soup before eating to moisten the mouth is recommended, so the second option is correct.",
-        "ja": "文章の3つ目の文に「食べる前に、お茶やスープを飲んで口の中を湿らせましょう」と書いてあるため、2番が正しいです。",
-        "ko": "세 번째 문장에서 먹기 전에 차나 수프를 마셔 입안을 촉촉하게 하라고 했으므로 2번이 맞습니다.",
-        "vi": "Theo câu thứ ba, nên uống trà hoặc súp để làm ẩm miệng trước khi ăn, vì vậy phương án thứ hai là chính xác.",
-        "th": "ตามประโยคที่สามระบุว่าควรดื่มชาหรือซุปเพื่อให้ปากชุ่มชื้นก่อนทาน ดังนั้นตัวเลือกที่สองจึงถูกต้อง",
-        "id": "Berdasarkan kalimat ketiga, disarankan untuk minum teh atau sup untuk melembapkan mulut sebelum makan, jadi opsi kedua adalah yang benar."
+        "zh-CN": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
+        "zh-TW": "文章第一句和第二句提到，在東京開展了動漫活動，許多喜歡漫畫和動漫的人聚集在這裡，因此選項A正確。",
+        "en": "The first and second sentences mention that an anime event started in Tokyo and many fans gathered there, making option A correct.",
+        "ja": "文章の最初と2番目の文に、東京でアニメのイベントが始まり、漫画やアニメが好きなたくさんの人が集まっていると書かれているため、オプションAが正しいです。",
+        "ko": "글의 첫 번째와 두 번째 문장에서 도쿄에서 애니메이션 행사가 시작되었고 많은 팬들이 모여 있다고 언급했으므로 옵션 A가 맞습니다.",
+        "vi": "Câu đầu tiên và thứ hai đề cập rằng sự kiện anime bắt đầu ở Tokyo và nhiều người hâm mộ tập trung ở đó, nên đáp án A đúng.",
+        "th": "ประโยคแรกและประโยคที่สองกล่าวว่างานอีเวนต์อนิเมะเริ่มต้นขึ้นที่โตเกียวและมีผู้คนมารวมตัวกัน ดังนั้นตัวเลือก A จึงถูกต้อง",
+        "id": "Kalimat pertama dan kedua menyebutkan bahwa acara anime dimulai di Tokyo dan banyak penggemar berkumpul di sana, sehingga opsi A benar."
       }
     }
   ],
-  "date": "2026-12-29",
-  "jp_text": "お正月には、おいしいおもちを食べる機会が多くなります。しかし、小さく切らないで食べると、のどにつまる危険があります。食べる前に、お茶やスープを飲んで口の中を湿らせましょう。そして、一口の量を少なくして、よく噛んでから飲み込むことが大切です。安全に気をつけて、楽しいお正月を過ごしましょう。",
-  "cn_text": "新年期间，有很多机会吃美味的年糕。但是，如果不切成小块就吃，会有卡在喉咙里的危险。在吃之前，先喝点茶或汤来湿润口腔。而且，每次少吃一点，充分咀嚼后再咽下去非常重要。注意安全，度过一个快乐的新年吧。",
-  "source_title": "もちをのどにつまらせないために",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261210de89519",
+  "date": "2026-12-30",
+  "jp_text": "きょう、東京で大きなお祭りが始まりました。この場所には、漫画やアニメが好きなたくさんの人が集まっています。会場の外には、長い行列ができています。三日間で四十五万人の人が来る予定です。",
+  "cn_text": "今天，东京开始了一场盛大的展会。许多喜欢漫画和动漫的人聚集在这个地方。会场外面排起了长队。预计三天内会有四5万人前来参观。",
+  "source_title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
   "bili_safe": true,
-  "youtube_id": "jgGcpgZRZmc",
-  "bvid": "BV1yH2AzmEWh",
-  "audio_path": "audio/2026-12-29.mp3"
+  "youtube_id": "rAJ4HQea2jU",
+  "bvid": null,
+  "audio_path": "audio/2026-12-30.mp3"
 }
