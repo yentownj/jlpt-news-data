@@ -1,259 +1,325 @@
 {
-  "title": "日本最大的动漫展会开幕 吸引众多游客",
-  "title_ja": "日本で大きいにぎわうアニメのイベントが始まります",
+  "title": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+  "title_ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
   "title_i18n": {
-    "zh-CN": "日本最大的动漫展会开幕 吸引众多游客",
-    "zh-TW": "日本最大的動漫展會開幕 吸引眾多遊客",
-    "en": "Japan's largest anime event begins and attracts many visitors",
-    "ja": "日本で大きいにぎわうアニメのイベントが始まります",
-    "ko": "일본 최대의 애니메이션 행사 개최, 많은 방문객 모여",
-    "vi": "Sự kiện anime lớn nhất Nhật Bản bắt đầu thu hút nhiều du khách",
-    "th": "งานอีเวนต์อนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเริ่มต้นขึ้น ดึงดูดนักท่องเที่ยวจำนวนมาก",
-    "id": "Acara anime terbesar di Jepang dimulai dan menarik banyak pengunjung"
+    "zh-CN": "发现江戸川乱歩日记，记载了创作的苦恼",
+    "zh-TW": "發現江戶川亂步日記，記載了創作的苦惱",
+    "en": "Edogawa Rampo's Diary Discovered, Revealing Creative Struggles",
+    "ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+    "ko": "에도가와 란포의 일기 발견, 창작의 고뇌가 기록되다",
+    "vi": "Phát hiện nhật ký của Edogawa Rampo, ghi lại nỗi thống khổ sáng tác",
+    "th": "ค้นพบบันทึกประจำวันของเอโดงาว่า รัมโป เผยความทุกข์ยากในการสร้างสรรค์ผลงาน",
+    "id": "Ditemukan Buku Harian Edogawa Rampo, Mengungkap Perjuangan Kreatif"
   },
-  "level": "N5",
-  "category": "科技生活",
-  "summary": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
+  "level": "N2",
+  "category": "文化社会",
+  "summary": "日本推理小说先驱江戸川乱歩长达30余年的日记被发现，其中详细记录了其创作苦恼与诡计构想。",
   "summary_i18n": {
-    "zh-CN": "日本最大的漫画动漫展会在东京开幕，三天内预计将迎来数十万名爱好者参与。",
-    "zh-TW": "日本最大的漫畫動漫展會在東京開幕，三天內預計將迎來數十萬名愛好者參與。",
-    "en": "Japan's largest manga and anime event opens in Tokyo, expecting hundreds of thousands of fans over three days.",
-    "ja": "東京で日本最大の漫画とアニメのイベントが始まり、3日間で多くのファンが集まる予定です。",
-    "ko": "도쿄에서 일본 최대의 만화 및 애니메이션 행사가 시작되어 3일 동안 수십만 명의 팬이 모일 예정입니다.",
-    "vi": "Sự kiện truyện tranh và anime lớn nhất Nhật Bản khai mạc tại Tokyo, dự kiến thu hút hàng trăm nghìn người hâm mộ trong ba ngày.",
-    "th": "งานอีเวนต์มังงะและอนิเมะที่ใหญ่ที่สุดในญี่ปุ่นเปิดฉากขึ้นที่โตเกียว คาดว่าจะมีแฟน ๆ หลายแสนคนเข้าร่วมในเวลา 3 วัน",
-    "id": "Acara manga dan anime terbesar di Jepang dibuka di Tokyo, diperkirakan akan menarik ratusan ribu penggemar selama tiga hari."
+    "zh-CN": "日本推理小说先驱江戸川乱歩长达30余年的日记被发现，其中详细记录了其创作苦恼与诡计构想。",
+    "zh-TW": "日本推理小說先驅江戶川亂步長達30餘年的日記被發現，其中詳細記錄了其創作苦惱與詭計構想。",
+    "en": "A diary written by Edogawa Rampo over a span of 30 years has been discovered, detailing his creative struggles and mystery tricks.",
+    "ja": "日本の推理小説の先駆者である江戸川乱歩が30年以上にわたり執筆した日記が見つかり、創作の苦悩やトリックの構想が詳細につづられていることが明らかになった。",
+    "ko": "일본 추리소설의 선구자 에도가와 란포가 30년 이상 작성한 일기가 발견되어, 창작의 고뇌와 트릭 구상이 자세히 기록되어 있음이 밝혀졌다.",
+    "vi": "Nhật ký do Edogawa Rampo viết trong hơn 30 năm đã được phát hiện, hé lộ chi tiết những nỗi trăn trở sáng tác và ý tưởng thủ thuật.",
+    "th": "ค้นพบบันทึกประจำวันที่เขียนโดยเอโดงาว่า รัมโป ผู้บุกเบิกนิยายสืบสวนสอบสวนของญี่ปุ่นนานกว่า 30 ปี ซึ่งเผยให้เห็นความทุกข์ยากในการสร้างสรรค์และแนวคิดเกี่ยวกับกลลวง",
+    "id": "Buku harian yang ditulis oleh pelopor fiksi detektif Jepang Edogawa Rampo selama lebih dari 30 tahun telah ditemukan, merinci perjuangan kreatifnya."
   },
   "sentences": [
     {
-      "ja": "きょう、東京で大きなお祭りが始まりました。",
-      "ruby": "きょう、<ruby>東京<rt>とうきょう</rt></ruby>で<ruby>大<ruby>きな<rt>おおきな</rt></ruby><ruby>祭<rt>まつ</rt></ruby>りが<ruby>始<rt>はじ</rt></ruby>まりました。",
-      "cn": "今天，东京开始了一场盛大的展会。",
+      "ja": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。",
+      "ruby": "日本<rt>にほん</rt>の<rt>すいり</rt>小説<rt>しょうせつ</rt>界<rt>かい</rt>において<rt>ただい</rt>な<rt>えいきょう</rt>を<rt>あた</rt>えた<rt>江戸川乱歩</rt><rt>えどがわらんぽ</rt>の<rt>みこうかい</rt><rt>にっき</rt>が<rt>こほど</rt><rt>はっけん</rt>された。",
+      "cn": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。",
       "translations": {
-        "zh-CN": "今天，东京开始了一场盛大的展会。",
-        "zh-TW": "今天，東京開始了一場盛大的展會。",
-        "en": "Today, a large festival has started in Tokyo.",
-        "ja": "きょう、東京で大きなお祭りが始まりました。",
-        "ko": "오늘, 도쿄에서 큰 축제가 시작되었습니다.",
-        "vi": "Hôm nay, một lễ hội lớn đã bắt đầu tại Tokyo.",
-        "th": "วันนี้ งานเทศกาลขนาดใหญ่ได้เริ่มต้นขึ้นที่โตเกียว",
-        "id": "Hari ini, sebuah festival besar telah dimulai di Tokyo."
+        "zh-CN": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。",
+        "zh-TW": "近日，對日本推理小說界產生巨大影響的江戶川亂步未公開日記被發現。",
+        "en": "Recently, previously unpublished diaries of Edogawa Rampo, who exerted a massive influence on Japan's detective fiction world, have been discovered.",
+        "ja": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。",
+        "ko": "최근 일본 추리소설계에 지대한 영향을 미친 에도가와 란포의 미공개 일기가 발견되었다.",
+        "vi": "Gần đây, những trang nhật ký chưa từng được công bố của Edogawa Rampo, người có ảnh hưởng to lớn đến nền văn học trinh thám Nhật Bản, đã được phát hiện.",
+        "th": "เมื่อเร็ว ๆ นี้ มีการค้นพบบันทึกประจำวันของเอโดงาว่า รัมโป ที่ไม่เคยเปิดเผยมาก่อน ซึ่งส่งผลกระทบอย่างมากต่อวงการนิยายสืบสวนของญี่ปุ่น",
+        "id": "Baru-baru ini, buku harian yang belum pernah dipublikasikan karya Edogawa Rampo, yang memberikan pengaruh besar pada dunia fiksi detektif Jepang, telah ditemukan."
       },
       "start": 0.05,
-      "end": 5.029
+      "end": 8.825
     },
     {
-      "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
-      "ruby": "この<ruby>場所<rt>ばしょ</rt></ruby>には、<ruby>漫画<rt>まんが</rt></ruby>やアニメが<ruby>好<rt>す</rt></ruby>なたくさんの<ruby>人<rt>ひと</rt></ruby>が<ruby>集<rt>あつ</rt></ruby>まっています。",
-      "cn": "许多喜欢漫画和动漫的人聚集在这个地方。",
+      "ja": "見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。",
+      "ruby": "<rt>みつ</rt>かった<rt>しりょう</rt>は<rt>さんじゅうねん</rt>に<rt>およ</rt>ぶ<rt>きかん</rt>にわたって<rt>しっぴつ</rt>されたものであり、<rt>とうじ</rt>の<rt>しんきょう</rt>を<rt>つた</rt>えている。",
+      "cn": "被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。",
       "translations": {
-        "zh-CN": "许多喜欢漫画和动漫的人聚集在这个地方。",
-        "zh-TW": "許多喜歡漫畫和動漫的人聚集在這個地方。",
-        "en": "Many people who like manga and anime are gathered in this place.",
-        "ja": "この場所には、漫画やアニメが好きなたくさんの人が集まっています。",
-        "ko": "이 장소에는 만화와 애니메이션을 좋아하는 많은 사람들이 모여 있습니다.",
-        "vi": "Nhiều người yêu thích truyện tranh và anime đang tập trung tại địa điểm này.",
-        "th": "ผู้คนจำนวนมากที่ชอบมังงะและอนิเมะมารวมตัวกันที่สถานที่แห่งนี้",
-        "id": "Banyak orang yang menyukai manga dan anime berkumpul di tempat ini."
+        "zh-CN": "被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。",
+        "zh-TW": "被發現的資料是長達三十多年間撰寫的，真實傳達了他當時的內心境況。",
+        "en": "The discovered materials were written over a span of more than thirty years, conveying his frame of mind at the time.",
+        "ja": "見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。",
+        "ko": "발견된 자료는 30년이 넘는 기간에 걸쳐 집필된 것으로, 당시의 심경을 고스란히 전하고 있다.",
+        "vi": "Tài liệu được tìm thấy được viết trong khoảng thời gian hơn ba mươi năm, truyền tải tâm trạng của ông lúc bấy giờ.",
+        "th": "เอกสารที่พบถูกเขียนขึ้นในช่วงเวลากว่าสามสิบปี ซึ่งถ่าย-ทอดสภาพจิตใจของเขาในขณะนั้นออกมา",
+        "id": "Materi yang ditemukan ditulis selama kurun waktu lebih dari tiga puluh tahun, menyampaikan keadaan pikirannya saat itu."
       },
-      "start": 5.379,
-      "end": 12.041
+      "start": 9.175,
+      "end": 17.712
     },
     {
-      "ja": "会場の外には、長い行列ができています。",
-      "ruby": "<ruby>会場<rt>かいじょう</rt></ruby>の<ruby>外<rt>そと</rt></ruby>には、<ruby>長<rt>なが</rt></ruby>い<ruby>行列<rt>ぎょうれつ</rt></ruby>ができています。",
-      "cn": "会场外面排起了长队。",
+      "ja": "日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。",
+      "ruby": "<rt>にっき</rt>のページをめくると、<rt>めいさく</rt>を<rt>う</rt>みだす<rt>うら</rt>で<rt>かれ</rt>が<rt>ちょくめん</rt>した<rt>ふか</rt>い<rt>くのう</rt>が<rt>せきらら</rt>に<rt>しる</rt>されている。",
+      "cn": "翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。",
       "translations": {
-        "zh-CN": "会场外面排起了长队。",
-        "zh-TW": "會場外面排起了長隊。",
-        "en": "A long line has formed outside the venue.",
-        "ja": "会場の外には、長い行列ができています。",
-        "ko": "행사장 밖에는 긴 줄이 서 있습니다.",
-        "vi": "Một hàng dài đang xếp hàng bên ngoài địa điểm tổ chức.",
-        "th": "มีแถวยาวอยู่ด้านนอกสถานที่จัดงาน",
-        "id": "Antrean panjang terbentuk di luar tempat acara."
+        "zh-CN": "翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。",
+        "zh-TW": "翻開日記的頁面，字裡行間赤裸裸地記錄了他在創作名作背後所面臨的深刻苦惱。",
+        "en": "Turning the pages of the diary, one can see the raw and deep struggles he faced behind the creation of his masterpieces.",
+        "ja": "日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。",
+        "ko": "일기장을 넘기면 걸작을 탄생시키는 이면에서 그가 직면했던 깊은 고뇌가 가감 없이 기록되어 있다.",
+        "vi": "Lật những trang nhật ký, người ta thấy được những trăn trở sâu sắc mà ông phải đối mặt đằng sau việc tạo ra những kiệt tác được ghi lại một cách chân thực.",
+        "th": "เมื่อพลิกหน้าบันทึกประจำวันดู จะพบกับการบันทึกความทุกข์ยากอันลึกซึ้งที่เขาต้องเผชิญเบื้องหลังการสร้างสรรค์ผลงานชิ้นเอกอย่างตรงไปตรงมา",
+        "id": "Membalik halaman-halaman buku harian itu, terungkaplah perjuangan mendalam yang ia hadapi di balik penciptaan karya-karya agungnya."
       },
-      "start": 12.391,
-      "end": 17.406
+      "start": 18.062,
+      "end": 26.4
     },
     {
-      "ja": "三日間で四十五万人の人が来る予定です。",
-      "ruby": "<ruby>三日<rt>みっか</rt></ruby><ruby>間<rt>かん</rt></ruby>で<ruby>四十五<rt>よんじゅうご</rt></ruby><ruby>万人<rt>まんにん</rt></ruby>の<ruby>人<rt>ひと</rt></ruby>が<ruby>来<rt>くる</rt></ruby><ruby>予定<rt>よてい</rt></ruby>です。",
-      "cn": "预计三天内会有四5万人前来参观。",
+      "ja": "それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。",
+      "ruby": "それだけでなく、<rt>ふくざつ</rt><rt>かいき</rt>なトリックやプロットの<rt>こうそう</rt><rt>だんかい</rt>における<rt>しこう</rt>の<rt>きせき</rt>も<rt>よ</rt>みとれる。",
+      "cn": "不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。",
       "translations": {
-        "zh-CN": "预计三天内会有四5万人前来参观。",
-        "zh-TW": "預計三天內會有四五萬人前來參觀。",
-        "en": "450,000 people are scheduled to come over three days.",
-        "ja": "三日間で四十五万人の人が来る予定です。",
-        "ko": "3일 동안 45만 명의 사람들이 올 예정입니다.",
-        "vi": "Dự kiến 450.000 người sẽ đến trong ba ngày.",
-        "th": "มีกำหนดการว่าจะมีผู้คน 450,000 คนมา ภายใน 3 วัน",
-        "id": "450.000 orang dijadwalkan datang selama tiga hari."
+        "zh-CN": "不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。",
+        "zh-TW": "不僅如此，從中還能讀懂他在複雜離奇的詭計與情節構想階段的思考軌跡。",
+        "en": "Not only that, but one can also trace his lines of thought during the conceptualization stages of complex and bizarre tricks and plots.",
+        "ja": "それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。",
+        "ko": "그뿐만 아니라 복잡하고 기괴한 트릭과 플롯의 구상 단계에서의 사고 궤적도 엿볼 수 있다.",
+        "vi": "Không những thế, người ta còn có thể thấy được quỹ đạo tư duy của ông trong giai đoạn hình thành các thủ thuật và cốt truyện phức tạp kỳ bí.",
+        "th": "ไม่เพียงแต่เท่านั้น เรายังสามารถอ่านร่องรอยความคิดของเขาในขั้นตอนการออกแบบกลลวงและโครงเรื่องที่ซับซ้อนและแปลกประหลาดได้อีกด้วย",
+        "id": "Tidak hanya itu, kita juga dapat membaca jejak pemikiran dalam tahap konseptualisasi trik dan alur cerita yang kompleks serta misterius."
       },
-      "start": 17.756,
-      "end": 22.668
+      "start": 26.75,
+      "end": 34.5
+    },
+    {
+      "ja": "調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。",
+      "ruby": "<rt>ちょうさ</rt>にあたった<rt>せんもんか</rt>らは、<rt>にほん</rt><rt>ぶんがくし</rt>を<rt>ぬ</rt>りかえるほどの<rt>きちょう</rt>な<rt>しりょう</rt>だと<rt>たかく</rt><rt>ひょうか</rt>している。",
+      "cn": "参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。",
+      "translations": {
+        "zh-CN": "参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。",
+        "zh-TW": "參與調查的專家們高度評價這是足以改寫日本文學史的珍貴資料。",
+        "en": "Experts involved in the investigation highly evaluate it as a precious material capable of rewriting the history of Japanese literature.",
+        "ja": "調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。",
+        "ko": "조사를 담당한 전문가들은 일본 문학사를 새로 쓸 만큼 귀중한 자료라고 높이 평가하고 있다.",
+        "vi": "Các chuyên gia tham gia điều tra đánh giá cao đây là tài liệu quý giá có thể viết lại lịch sử văn học Nhật Bản.",
+        "th": "ผู้เชี่ยวชาญที่ทำการตรวจสอบได้ประเมินไว้สูงว่าเป็นเอกสารล้ำค่าที่อาจเปลี่ยนประวัติศาสตร์วรรณกรรมญี่ปุ่นใหม่ได้เลย",
+        "id": "Para ahli yang terlibat dalam investigasi sangat menghargainya sebagai bahan berharga yang mampu menulis ulang sejarah sastra Jepang."
+      },
+      "start": 34.85,
+      "end": 42.775
+    },
+    {
+      "ja": "今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+      "ruby": "こんご、これらの<rt>きろく</rt>を<rt>もと</rt>にしたさらなる<rt>けんきゅう</rt>が<rt>すす</rt>められ、<rt>かれ</rt>の<rt>すがお</rt>がさらに<rt>かいめい</rt>されるだろう。",
+      "cn": "今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+      "translations": {
+        "zh-CN": "今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+        "zh-TW": "今後，將以這些記錄為基礎推進更深入的研究，他的真實面貌也將被進一步揭開。",
+        "en": "Moving forward, further research based on these records will be conducted, shedding more light on his true persona.",
+        "ja": "今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+        "ko": "앞으로 이 기록들을 바탕으로 한 추가 연구가 진행되어 그의 인간적인 면모가 더욱 규명될 것이다.",
+        "vi": "Trong tương lai, các nghiên cứu tiếp theo dựa trên những ghi chép này sẽ được thúc đẩy, giúp làm sáng tỏ hơn con người thật của ông.",
+        "th": "จากนี้ไป จะมีการศึกษาวิจัยเพิ่มเติมโดยอิงจากบันทึกเหล่านี้ และตัวตนที่แท้จริงของเขาจะถูกเปิดเผยมากยิ่งขึ้น",
+        "id": "Ke depannya, penelitian lebih lanjut berdasarkan catatan ini akan didorong, dan kepribadian aslinya akan semakin terungkap."
+      },
+      "start": 43.125,
+      "end": 51.062
     }
   ],
   "vocab": [
     {
-      "word": "東京",
-      "reading": "とうきょう",
-      "meaning": "东京",
+      "word": "未公開",
+      "reading": "みこうかい",
+      "meaning": "未公开",
       "meaning_i18n": {
-        "zh-CN": "东京",
-        "zh-TW": "東京",
-        "en": "Tokyo",
-        "ja": "東京",
-        "ko": "도쿄",
-        "vi": "Tokyo",
-        "th": "โตเกียว",
-        "id": "Tokyo"
+        "zh-CN": "未公开",
+        "zh-TW": "未公開",
+        "en": "unpublished / unreleased",
+        "ja": "一般に公開されていないこと",
+        "ko": "미공개",
+        "vi": "chưa công khai",
+        "th": "ยังไม่เปิดเผย",
+        "id": "belum dipublikasikan"
       },
-      "level": "N5"
+      "level": "N2"
     },
     {
-      "word": "漫画",
-      "reading": "まんが",
-      "meaning": "漫画",
+      "word": "心境",
+      "reading": "しんきょう",
+      "meaning": "心境，心情",
       "meaning_i18n": {
-        "zh-CN": "漫画",
-        "zh-TW": "漫畫",
-        "en": "manga / comic",
-        "ja": "漫画",
-        "ko": "만화",
-        "vi": "truyện tranh",
-        "th": "มังงะ",
-        "id": "manga"
+        "zh-CN": "心境，心情",
+        "zh-TW": "心境，心情",
+        "en": "state of mind",
+        "ja": "現在の気持ちや心の状態",
+        "ko": "심경",
+        "vi": "tâm trạng",
+        "th": "สภาพจิตใจ",
+        "id": "keadaan pikiran"
       },
-      "level": "N5"
+      "level": "N2"
     },
     {
-      "word": "好き",
-      "reading": "すき",
-      "meaning": "喜欢",
+      "word": "苦悩",
+      "reading": "くのう",
+      "meaning": "苦恼",
       "meaning_i18n": {
-        "zh-CN": "喜欢",
-        "zh-TW": "喜歡",
-        "en": "like",
-        "ja": "好きな",
-        "ko": "좋아하다",
-        "vi": "thích",
-        "th": "ชอบ",
-        "id": "suka"
+        "zh-CN": "苦恼",
+        "zh-TW": "苦惱",
+        "en": "agony / distress",
+        "ja": "苦しみ悩むこと",
+        "ko": "고뇌",
+        "vi": "nỗi thống khổ",
+        "th": "ความทุกข์ทรมาน",
+        "id": "penderitaan"
       },
-      "level": "N5"
+      "level": "N2"
     },
     {
-      "word": "集まる",
-      "reading": "あつまる",
-      "meaning": "聚集",
+      "word": "赤裸々",
+      "meaning": "赤裸裸，毫无隐瞒",
+      "reading": "せきらら",
       "meaning_i18n": {
-        "zh-CN": "聚集",
-        "zh-TW": "聚集",
-        "en": "gather",
-        "ja": "集まる",
-        "ko": "모이다",
-        "vi": "tập trung",
-        "th": "รวมตัวกัน",
-        "id": "berkumpul"
+        "zh-CN": "赤裸裸，毫无隐瞒",
+        "zh-TW": "赤裸裸，毫無隱瞞",
+        "en": "frank / open / unreserved",
+        "ja": "包み隠さないさま",
+        "ko": "적나라함",
+        "vi": "trần trụi, rõ ràng",
+        "th": "อย่างเปิดเผย, ตรงไปตรงมา",
+        "id": "apa adanya"
       },
-      "level": "N4"
+      "level": "N2"
     },
     {
-      "word": "外",
-      "reading": "そと",
-      "meaning": "外面",
+      "word": "構想",
+      "reading": "こうそう",
+      "meaning": "构想",
       "meaning_i18n": {
-        "zh-CN": "外面",
-        "zh-TW": "外面",
-        "en": "outside",
-        "ja": "外",
-        "ko": "밖",
-        "vi": "bên ngoài",
-        "th": "ข้างนอก",
-        "id": "luar"
+        "zh-CN": "构想",
+        "zh-TW": "構想",
+        "en": "plan / plot / conception",
+        "ja": "これから行うことについて考えをまとめること",
+        "ko": "구상",
+        "vi": "ý tưởng, cấu tứ",
+        "th": "แนวคิด, การวางแผน",
+        "id": "konsepsi"
       },
-      "level": "N5"
+      "level": "N2"
     },
     {
-      "word": "予定",
-      "reading": "よてい",
-      "meaning": "计划、预计",
+      "word": "軌跡",
+      "reading": "きせき",
+      "meaning": "轨迹",
       "meaning_i18n": {
-        "zh-CN": "计划、预计",
-        "zh-TW": "計畫、預計",
-        "en": "plan / schedule",
-        "ja": "予定",
-        "ko": "예정",
-        "vi": "dự định",
-        "th": "กำหนดการ / แผน",
-        "id": "rencana"
+        "zh-CN": "轨迹",
+        "zh-TW": "軌跡",
+        "en": "轨迹, 踪迹",
+        "ja": "これまでの足跡や経過",
+        "ko": "궤적",
+        "vi": "quỹ đạo, dấu vết",
+        "th": "ร่องรอย, เส้นทาง",
+        "id": "jejak"
       },
-      "level": "N4"
+      "level": "N2"
+    },
+    {
+      "word": "塗り替える",
+      "reading": "ぬりかえる",
+      "meaning": "重新涂漆，刷新（纪录等）",
+      "meaning_i18n": {
+        "zh-CN": "刷新（纪录等），改写",
+        "zh-TW": "刷新（紀錄等），改寫",
+        "en": "to repaint / to break a record",
+        "ja": "記録などを新しくすること",
+        "ko": "기록 등을 경신하다",
+        "vi": "viết lại, phá vỡ kỷ lục",
+        "th": "ทำลายสถิติ, เขียนใหม่",
+        "id": "memperbarui rekor"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "解明",
+      "reading": "かいめい",
+      "meaning": "阐明，解开",
+      "meaning_i18n": {
+        "zh-CN": "阐明，解开",
+        "zh-TW": "闡明，解開",
+        "en": "clarification / elucidation",
+        "ja": "物事の理由や秘密を明らかにすること",
+        "ko": "규명",
+        "vi": "làm sáng tỏ",
+        "th": "การ 100%อธิบายให้กระจ่าง",
+        "id": "klarifikasi"
+      },
+      "level": "N2"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜が好き",
-      "meaning": "喜欢……",
+      "pattern": "〜に及ぶ",
+      "meaning": "达到……（程度、范围、时间等）",
       "meaning_i18n": {
-        "zh-CN": "喜欢……",
-        "zh-TW": "喜歡……",
-        "en": "to like...",
-        "ja": "〜を好む、気に入っている",
-        "ko": "~를 좋아하다",
-        "vi": "thích...",
-        "th": "ชอบ...",
-        "id": "menyukai..."
+        "zh-CN": "达到……（程度、范围、时间等）",
+        "zh-TW": "達到……（程度、範圍、時間等）",
+        "en": "to reach / amount to / extend to",
+        "ja": "ある数量や規模、期間などに達する",
+        "ko": "~에 미치다, 이르다",
+        "vi": "lên tới, đạt tới",
+        "th": "ถึง, แผ่ไปถึง",
+        "id": "mencapai / hingga"
       },
-      "example": "私は漫画が好きです。"
+      "example": "今回の工事は五年に及ぶ大規模なものとなった。"
     },
     {
-      "pattern": "〜の予定です",
-      "meaning": "预定……，计划……",
+      "pattern": "〜ほど",
+      "meaning": "达到……的程度，……到……地步",
       "meaning_i18n": {
-        "zh-CN": "预定……，计划……",
-        "zh-TW": "預定……，計畫……",
-        "en": "planning to... / scheduled to...",
-        "ja": "これから行う予定であること表す",
-        "ko": "~할 예정이다",
-        "vi": "dự định...",
-        "th": "มีกำหนดการ...",
-        "id": "berencana untuk..."
+        "zh-CN": "达到……的程度，……到……地步",
+        "zh-TW": "達到……的程度，……到……地步",
+        "en": "to the extent that / so... that...",
+        "ja": "その状態の程度がはなはだしいことを表す",
+        "ko": "~할 정도로, ~만큼",
+        "vi": "đến mức mà...",
+        "th": "ถึงขนาดที่..., จนกระทั่ง...",
+        "id": "sedemikian rupa sehingga..."
       },
-      "example": "明日、東京へ行く予定です。"
+      "example": "日本文学史を塗り替えるほどの貴重な資料が見つかった。"
     }
   ],
   "quiz": [
     {
-      "question": "このイベントについて正しいものはどれですか。",
+      "question": "文の内容によると、発見された江戸川乱歩の日記には何が記されているか。",
       "options": [
-        "東京で漫画やアニメのイベントが始まりました。",
-        "会場の中には人が誰もいません。",
-        "イベントは一週間続きます。",
-        "外国人は参加できません。"
+        "名作の映画化に関する契約内容や出演者の評判",
+        "創作の苦悩やトリックの構想段階における思考の軌跡",
+        "他の推理作家に対する批判的な意見や文学賞の受賞歴",
+        "海外旅行の思い出や日常生活における個人的な不満"
       ],
-      "answer_index": 0,
-      "explanation": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
+      "answer_index": 1,
+      "explanation": "文章第三句和第四句明确指出，日记中赤裸裸地记录了他在创作背后的深刻苦恼，以及在构想复杂诡计和情节时的思考轨迹，因此选项B正确。",
       "explanation_i18n": {
-        "zh-CN": "文章第一句和第二句提到，在东京开始了动漫活动，许多喜欢漫画和动漫的人聚集在这里，因此选项A正确。",
-        "zh-TW": "文章第一句和第二句提到，在東京開展了動漫活動，許多喜歡漫畫和動漫的人聚集在這裡，因此選項A正確。",
-        "en": "The first and second sentences mention that an anime event started in Tokyo and many fans gathered there, making option A correct.",
-        "ja": "文章の最初と2番目の文に、東京でアニメのイベントが始まり、漫画やアニメが好きなたくさんの人が集まっていると書かれているため、オプションAが正しいです。",
-        "ko": "글의 첫 번째와 두 번째 문장에서 도쿄에서 애니메이션 행사가 시작되었고 많은 팬들이 모여 있다고 언급했으므로 옵션 A가 맞습니다.",
-        "vi": "Câu đầu tiên và thứ hai đề cập rằng sự kiện anime bắt đầu ở Tokyo và nhiều người hâm mộ tập trung ở đó, nên đáp án A đúng.",
-        "th": "ประโยคแรกและประโยคที่สองกล่าวว่างานอีเวนต์อนิเมะเริ่มต้นขึ้นที่โตเกียวและมีผู้คนมารวมตัวกัน ดังนั้นตัวเลือก A จึงถูกต้อง",
-        "id": "Kalimat pertama dan kedua menyebutkan bahwa acara anime dimulai di Tokyo dan banyak penggemar berkumpul di sana, sehingga opsi A benar."
+        "zh-CN": "文章第三、四句明确指出，日记中记录了他在创作背后的深刻苦恼，以及在构想复杂诡计时的思考轨迹，故选项B正确。",
+        "zh-TW": "文章第三、四句明確指出，日記中記錄了他在創作背後的深刻苦惱，以及在構想複雜詭計時的思考軌跡，故選項B正確。",
+        "en": "According to the third and fourth sentences of the text, the diary records his deep struggles behind creation and the trajectory of his thoughts during the conception of tricks, making option B correct.",
+        "ja": "本文の第3文と第4文において、日記には創作の裏での深い苦悩や、トリックなどの構想段階における思考の軌跡が記されていると述べられているため、選択肢Bが正しい。",
+        "ko": "본문의 세 번째와 네 번째 문장에서 일기에는 창작 이면의 깊은 고뇌와 트릭 구상 단계에서의 사고 궤적이 기록되어 있다고 언급하고 있으므로 정답은 B이다.",
+        "vi": "Theo câu thứ ba và thứ tư của bài viết, nhật ký ghi lại nỗi thống khổ sâu sắc đằng sau việc sáng tác và quỹ đạo tư duy trong giai đoạn hình thành thủ thuật, do đó phương án B là chính xác.",
+        "th": "จากประโยคที่สามและสี่ของเนื้อเรื่อง ระบุว่าบันทึกประจำวันได้บันทึกความทุกข์ยากอันลึกซึ้งเบื้องหลังการสร้างสรรค์และร่องรอยความคิดในขั้นตอนการออกแบบกลลวง ดังนั้นตัวเลือก B จึงถูกต้อง",
+        "id": "Menurut kalimat ketiga dan keempat dari teks tersebut, buku harian itu mencatat perjuangan mendalam di balik penciptaan dan lintasan pemikiran selama tahap konseptualisasi trik, sehingga opsi B benar."
       }
     }
   ],
-  "date": "2026-12-30",
-  "jp_text": "きょう、東京で大きなお祭りが始まりました。この場所には、漫画やアニメが好きなたくさんの人が集まっています。会場の外には、長い行列ができています。三日間で四十五万人の人が来る予定です。",
-  "cn_text": "今天，东京开始了一场盛大的展会。许多喜欢漫画和动漫的人聚集在这个地方。会场外面排起了长队。预计三天内会有四5万人前来参观。",
-  "source_title": "コミックマーケット「コミケ」に長蛇の列 3日間で45万人見込む",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261229de99230",
+  "date": "2026-12-31",
+  "jp_text": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+  "cn_text": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+  "source_title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
   "bili_safe": true,
-  "youtube_id": "rAJ4HQea2jU",
-  "bvid": "BV1vH2BzvE4E",
-  "audio_path": "audio/2026-12-30.mp3"
+  "youtube_id": "PzC8gY8F6A8",
+  "bvid": null,
+  "audio_path": "audio/2026-12-31.mp3"
 }
