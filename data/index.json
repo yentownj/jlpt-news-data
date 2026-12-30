@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+    "title_ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+    "title_i18n": {
+      "zh-CN": "发现江戸川乱歩日记，记载了创作的苦恼",
+      "zh-TW": "發現江戶川亂步日記，記載了創作的苦惱",
+      "en": "Edogawa Rampo's Diary Discovered, Revealing Creative Struggles",
+      "ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+      "ko": "에도가와 란포의 일기 발견, 창작의 고뇌가 기록되다",
+      "vi": "Phát hiện nhật ký của Edogawa Rampo, ghi lại nỗi thống khổ sáng tác",
+      "th": "ค้นพบบันทึกประจำวันของเอโดงาว่า รัมโป เผยความทุกข์ยากในการสร้างสรรค์ผลงาน",
+      "id": "Ditemukan Buku Harian Edogawa Rampo, Mengungkap Perjuangan Kreatif"
+    },
+    "level": "N2",
+    "category": "文化社会",
+    "source_title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
+    "source_link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
+    "has_bili": true,
+    "has_yt": true
+  },
+  {
     "date": "2026-12-30",
     "title": "日本最大的动漫展会开幕 吸引众多游客",
     "title_ja": "日本で大きいにぎわうアニメのイベントが始まります",

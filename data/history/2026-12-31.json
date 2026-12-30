@@ -1,0 +1,325 @@
+{
+  "title": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+  "title_ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+  "title_i18n": {
+    "zh-CN": "发现江戸川乱歩日记，记载了创作的苦恼",
+    "zh-TW": "發現江戶川亂步日記，記載了創作的苦惱",
+    "en": "Edogawa Rampo's Diary Discovered, Revealing Creative Struggles",
+    "ja": "江戸川乱歩の日記発見、創作の苦悩がつづられる",
+    "ko": "에도가와 란포의 일기 발견, 창작의 고뇌가 기록되다",
+    "vi": "Phát hiện nhật ký của Edogawa Rampo, ghi lại nỗi thống khổ sáng tác",
+    "th": "ค้นพบบันทึกประจำวันของเอโดงาว่า รัมโป เผยความทุกข์ยากในการสร้างสรรค์ผลงาน",
+    "id": "Ditemukan Buku Harian Edogawa Rampo, Mengungkap Perjuangan Kreatif"
+  },
+  "level": "N2",
+  "category": "文化社会",
+  "summary": "日本推理小说先驱江戸川乱歩长达30余年的日记被发现，其中详细记录了其创作苦恼与诡计构想。",
+  "summary_i18n": {
+    "zh-CN": "日本推理小说先驱江戸川乱歩长达30余年的日记被发现，其中详细记录了其创作苦恼与诡计构想。",
+    "zh-TW": "日本推理小說先驅江戶川亂步長達30餘年的日記被發現，其中詳細記錄了其創作苦惱與詭計構想。",
+    "en": "A diary written by Edogawa Rampo over a span of 30 years has been discovered, detailing his creative struggles and mystery tricks.",
+    "ja": "日本の推理小説の先駆者である江戸川乱歩が30年以上にわたり執筆した日記が見つかり、創作の苦悩やトリックの構想が詳細につづられていることが明らかになった。",
+    "ko": "일본 추리소설의 선구자 에도가와 란포가 30년 이상 작성한 일기가 발견되어, 창작의 고뇌와 트릭 구상이 자세히 기록되어 있음이 밝혀졌다.",
+    "vi": "Nhật ký do Edogawa Rampo viết trong hơn 30 năm đã được phát hiện, hé lộ chi tiết những nỗi trăn trở sáng tác và ý tưởng thủ thuật.",
+    "th": "ค้นพบบันทึกประจำวันที่เขียนโดยเอโดงาว่า รัมโป ผู้บุกเบิกนิยายสืบสวนสอบสวนของญี่ปุ่นนานกว่า 30 ปี ซึ่งเผยให้เห็นความทุกข์ยากในการสร้างสรรค์และแนวคิดเกี่ยวกับกลลวง",
+    "id": "Buku harian yang ditulis oleh pelopor fiksi detektif Jepang Edogawa Rampo selama lebih dari 30 tahun telah ditemukan, merinci perjuangan kreatifnya."
+  },
+  "sentences": [
+    {
+      "ja": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。",
+      "ruby": "日本<rt>にほん</rt>の<rt>すいり</rt>小説<rt>しょうせつ</rt>界<rt>かい</rt>において<rt>ただい</rt>な<rt>えいきょう</rt>を<rt>あた</rt>えた<rt>江戸川乱歩</rt><rt>えどがわらんぽ</rt>の<rt>みこうかい</rt><rt>にっき</rt>が<rt>こほど</rt><rt>はっけん</rt>された。",
+      "cn": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。",
+      "translations": {
+        "zh-CN": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。",
+        "zh-TW": "近日，對日本推理小說界產生巨大影響的江戶川亂步未公開日記被發現。",
+        "en": "Recently, previously unpublished diaries of Edogawa Rampo, who exerted a massive influence on Japan's detective fiction world, have been discovered.",
+        "ja": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。",
+        "ko": "최근 일본 추리소설계에 지대한 영향을 미친 에도가와 란포의 미공개 일기가 발견되었다.",
+        "vi": "Gần đây, những trang nhật ký chưa từng được công bố của Edogawa Rampo, người có ảnh hưởng to lớn đến nền văn học trinh thám Nhật Bản, đã được phát hiện.",
+        "th": "เมื่อเร็ว ๆ นี้ มีการค้นพบบันทึกประจำวันของเอโดงาว่า รัมโป ที่ไม่เคยเปิดเผยมาก่อน ซึ่งส่งผลกระทบอย่างมากต่อวงการนิยายสืบสวนของญี่ปุ่น",
+        "id": "Baru-baru ini, buku harian yang belum pernah dipublikasikan karya Edogawa Rampo, yang memberikan pengaruh besar pada dunia fiksi detektif Jepang, telah ditemukan."
+      },
+      "start": 0.05,
+      "end": 8.825
+    },
+    {
+      "ja": "見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。",
+      "ruby": "<rt>みつ</rt>かった<rt>しりょう</rt>は<rt>さんじゅうねん</rt>に<rt>およ</rt>ぶ<rt>きかん</rt>にわたって<rt>しっぴつ</rt>されたものであり、<rt>とうじ</rt>の<rt>しんきょう</rt>を<rt>つた</rt>えている。",
+      "cn": "被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。",
+      "translations": {
+        "zh-CN": "被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。",
+        "zh-TW": "被發現的資料是長達三十多年間撰寫的，真實傳達了他當時的內心境況。",
+        "en": "The discovered materials were written over a span of more than thirty years, conveying his frame of mind at the time.",
+        "ja": "見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。",
+        "ko": "발견된 자료는 30년이 넘는 기간에 걸쳐 집필된 것으로, 당시의 심경을 고스란히 전하고 있다.",
+        "vi": "Tài liệu được tìm thấy được viết trong khoảng thời gian hơn ba mươi năm, truyền tải tâm trạng của ông lúc bấy giờ.",
+        "th": "เอกสารที่พบถูกเขียนขึ้นในช่วงเวลากว่าสามสิบปี ซึ่งถ่าย-ทอดสภาพจิตใจของเขาในขณะนั้นออกมา",
+        "id": "Materi yang ditemukan ditulis selama kurun waktu lebih dari tiga puluh tahun, menyampaikan keadaan pikirannya saat itu."
+      },
+      "start": 9.175,
+      "end": 17.712
+    },
+    {
+      "ja": "日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。",
+      "ruby": "<rt>にっき</rt>のページをめくると、<rt>めいさく</rt>を<rt>う</rt>みだす<rt>うら</rt>で<rt>かれ</rt>が<rt>ちょくめん</rt>した<rt>ふか</rt>い<rt>くのう</rt>が<rt>せきらら</rt>に<rt>しる</rt>されている。",
+      "cn": "翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。",
+      "translations": {
+        "zh-CN": "翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。",
+        "zh-TW": "翻開日記的頁面，字裡行間赤裸裸地記錄了他在創作名作背後所面臨的深刻苦惱。",
+        "en": "Turning the pages of the diary, one can see the raw and deep struggles he faced behind the creation of his masterpieces.",
+        "ja": "日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。",
+        "ko": "일기장을 넘기면 걸작을 탄생시키는 이면에서 그가 직면했던 깊은 고뇌가 가감 없이 기록되어 있다.",
+        "vi": "Lật những trang nhật ký, người ta thấy được những trăn trở sâu sắc mà ông phải đối mặt đằng sau việc tạo ra những kiệt tác được ghi lại một cách chân thực.",
+        "th": "เมื่อพลิกหน้าบันทึกประจำวันดู จะพบกับการบันทึกความทุกข์ยากอันลึกซึ้งที่เขาต้องเผชิญเบื้องหลังการสร้างสรรค์ผลงานชิ้นเอกอย่างตรงไปตรงมา",
+        "id": "Membalik halaman-halaman buku harian itu, terungkaplah perjuangan mendalam yang ia hadapi di balik penciptaan karya-karya agungnya."
+      },
+      "start": 18.062,
+      "end": 26.4
+    },
+    {
+      "ja": "それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。",
+      "ruby": "それだけでなく、<rt>ふくざつ</rt><rt>かいき</rt>なトリックやプロットの<rt>こうそう</rt><rt>だんかい</rt>における<rt>しこう</rt>の<rt>きせき</rt>も<rt>よ</rt>みとれる。",
+      "cn": "不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。",
+      "translations": {
+        "zh-CN": "不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。",
+        "zh-TW": "不僅如此，從中還能讀懂他在複雜離奇的詭計與情節構想階段的思考軌跡。",
+        "en": "Not only that, but one can also trace his lines of thought during the conceptualization stages of complex and bizarre tricks and plots.",
+        "ja": "それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。",
+        "ko": "그뿐만 아니라 복잡하고 기괴한 트릭과 플롯의 구상 단계에서의 사고 궤적도 엿볼 수 있다.",
+        "vi": "Không những thế, người ta còn có thể thấy được quỹ đạo tư duy của ông trong giai đoạn hình thành các thủ thuật và cốt truyện phức tạp kỳ bí.",
+        "th": "ไม่เพียงแต่เท่านั้น เรายังสามารถอ่านร่องรอยความคิดของเขาในขั้นตอนการออกแบบกลลวงและโครงเรื่องที่ซับซ้อนและแปลกประหลาดได้อีกด้วย",
+        "id": "Tidak hanya itu, kita juga dapat membaca jejak pemikiran dalam tahap konseptualisasi trik dan alur cerita yang kompleks serta misterius."
+      },
+      "start": 26.75,
+      "end": 34.5
+    },
+    {
+      "ja": "調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。",
+      "ruby": "<rt>ちょうさ</rt>にあたった<rt>せんもんか</rt>らは、<rt>にほん</rt><rt>ぶんがくし</rt>を<rt>ぬ</rt>りかえるほどの<rt>きちょう</rt>な<rt>しりょう</rt>だと<rt>たかく</rt><rt>ひょうか</rt>している。",
+      "cn": "参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。",
+      "translations": {
+        "zh-CN": "参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。",
+        "zh-TW": "參與調查的專家們高度評價這是足以改寫日本文學史的珍貴資料。",
+        "en": "Experts involved in the investigation highly evaluate it as a precious material capable of rewriting the history of Japanese literature.",
+        "ja": "調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。",
+        "ko": "조사를 담당한 전문가들은 일본 문학사를 새로 쓸 만큼 귀중한 자료라고 높이 평가하고 있다.",
+        "vi": "Các chuyên gia tham gia điều tra đánh giá cao đây là tài liệu quý giá có thể viết lại lịch sử văn học Nhật Bản.",
+        "th": "ผู้เชี่ยวชาญที่ทำการตรวจสอบได้ประเมินไว้สูงว่าเป็นเอกสารล้ำค่าที่อาจเปลี่ยนประวัติศาสตร์วรรณกรรมญี่ปุ่นใหม่ได้เลย",
+        "id": "Para ahli yang terlibat dalam investigasi sangat menghargainya sebagai bahan berharga yang mampu menulis ulang sejarah sastra Jepang."
+      },
+      "start": 34.85,
+      "end": 42.775
+    },
+    {
+      "ja": "今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+      "ruby": "こんご、これらの<rt>きろく</rt>を<rt>もと</rt>にしたさらなる<rt>けんきゅう</rt>が<rt>すす</rt>められ、<rt>かれ</rt>の<rt>すがお</rt>がさらに<rt>かいめい</rt>されるだろう。",
+      "cn": "今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+      "translations": {
+        "zh-CN": "今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+        "zh-TW": "今後，將以這些記錄為基礎推進更深入的研究，他的真實面貌也將被進一步揭開。",
+        "en": "Moving forward, further research based on these records will be conducted, shedding more light on his true persona.",
+        "ja": "今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+        "ko": "앞으로 이 기록들을 바탕으로 한 추가 연구가 진행되어 그의 인간적인 면모가 더욱 규명될 것이다.",
+        "vi": "Trong tương lai, các nghiên cứu tiếp theo dựa trên những ghi chép này sẽ được thúc đẩy, giúp làm sáng tỏ hơn con người thật của ông.",
+        "th": "จากนี้ไป จะมีการศึกษาวิจัยเพิ่มเติมโดยอิงจากบันทึกเหล่านี้ และตัวตนที่แท้จริงของเขาจะถูกเปิดเผยมากยิ่งขึ้น",
+        "id": "Ke depannya, penelitian lebih lanjut berdasarkan catatan ini akan didorong, dan kepribadian aslinya akan semakin terungkap."
+      },
+      "start": 43.125,
+      "end": 51.062
+    }
+  ],
+  "vocab": [
+    {
+      "word": "未公開",
+      "reading": "みこうかい",
+      "meaning": "未公开",
+      "meaning_i18n": {
+        "zh-CN": "未公开",
+        "zh-TW": "未公開",
+        "en": "unpublished / unreleased",
+        "ja": "一般に公開されていないこと",
+        "ko": "미공개",
+        "vi": "chưa công khai",
+        "th": "ยังไม่เปิดเผย",
+        "id": "belum dipublikasikan"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "心境",
+      "reading": "しんきょう",
+      "meaning": "心境，心情",
+      "meaning_i18n": {
+        "zh-CN": "心境，心情",
+        "zh-TW": "心境，心情",
+        "en": "state of mind",
+        "ja": "現在の気持ちや心の状態",
+        "ko": "심경",
+        "vi": "tâm trạng",
+        "th": "สภาพจิตใจ",
+        "id": "keadaan pikiran"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "苦悩",
+      "reading": "くのう",
+      "meaning": "苦恼",
+      "meaning_i18n": {
+        "zh-CN": "苦恼",
+        "zh-TW": "苦惱",
+        "en": "agony / distress",
+        "ja": "苦しみ悩むこと",
+        "ko": "고뇌",
+        "vi": "nỗi thống khổ",
+        "th": "ความทุกข์ทรมาน",
+        "id": "penderitaan"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "赤裸々",
+      "meaning": "赤裸裸，毫无隐瞒",
+      "reading": "せきらら",
+      "meaning_i18n": {
+        "zh-CN": "赤裸裸，毫无隐瞒",
+        "zh-TW": "赤裸裸，毫無隱瞞",
+        "en": "frank / open / unreserved",
+        "ja": "包み隠さないさま",
+        "ko": "적나라함",
+        "vi": "trần trụi, rõ ràng",
+        "th": "อย่างเปิดเผย, ตรงไปตรงมา",
+        "id": "apa adanya"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "構想",
+      "reading": "こうそう",
+      "meaning": "构想",
+      "meaning_i18n": {
+        "zh-CN": "构想",
+        "zh-TW": "構想",
+        "en": "plan / plot / conception",
+        "ja": "これから行うことについて考えをまとめること",
+        "ko": "구상",
+        "vi": "ý tưởng, cấu tứ",
+        "th": "แนวคิด, การวางแผน",
+        "id": "konsepsi"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "軌跡",
+      "reading": "きせき",
+      "meaning": "轨迹",
+      "meaning_i18n": {
+        "zh-CN": "轨迹",
+        "zh-TW": "軌跡",
+        "en": "轨迹, 踪迹",
+        "ja": "これまでの足跡や経過",
+        "ko": "궤적",
+        "vi": "quỹ đạo, dấu vết",
+        "th": "ร่องรอย, เส้นทาง",
+        "id": "jejak"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "塗り替える",
+      "reading": "ぬりかえる",
+      "meaning": "重新涂漆，刷新（纪录等）",
+      "meaning_i18n": {
+        "zh-CN": "刷新（纪录等），改写",
+        "zh-TW": "刷新（紀錄等），改寫",
+        "en": "to repaint / to break a record",
+        "ja": "記録などを新しくすること",
+        "ko": "기록 등을 경신하다",
+        "vi": "viết lại, phá vỡ kỷ lục",
+        "th": "ทำลายสถิติ, เขียนใหม่",
+        "id": "memperbarui rekor"
+      },
+      "level": "N2"
+    },
+    {
+      "word": "解明",
+      "reading": "かいめい",
+      "meaning": "阐明，解开",
+      "meaning_i18n": {
+        "zh-CN": "阐明，解开",
+        "zh-TW": "闡明，解開",
+        "en": "clarification / elucidation",
+        "ja": "物事の理由や秘密を明らかにすること",
+        "ko": "규명",
+        "vi": "làm sáng tỏ",
+        "th": "การ 100%อธิบายให้กระจ่าง",
+        "id": "klarifikasi"
+      },
+      "level": "N2"
+    }
+  ],
+  "grammar": [
+    {
+      "pattern": "〜に及ぶ",
+      "meaning": "达到……（程度、范围、时间等）",
+      "meaning_i18n": {
+        "zh-CN": "达到……（程度、范围、时间等）",
+        "zh-TW": "達到……（程度、範圍、時間等）",
+        "en": "to reach / amount to / extend to",
+        "ja": "ある数量や規模、期間などに達する",
+        "ko": "~에 미치다, 이르다",
+        "vi": "lên tới, đạt tới",
+        "th": "ถึง, แผ่ไปถึง",
+        "id": "mencapai / hingga"
+      },
+      "example": "今回の工事は五年に及ぶ大規模なものとなった。"
+    },
+    {
+      "pattern": "〜ほど",
+      "meaning": "达到……的程度，……到……地步",
+      "meaning_i18n": {
+        "zh-CN": "达到……的程度，……到……地步",
+        "zh-TW": "達到……的程度，……到……地步",
+        "en": "to the extent that / so... that...",
+        "ja": "その状態の程度がはなはだしいことを表す",
+        "ko": "~할 정도로, ~만큼",
+        "vi": "đến mức mà...",
+        "th": "ถึงขนาดที่..., จนกระทั่ง...",
+        "id": "sedemikian rupa sehingga..."
+      },
+      "example": "日本文学史を塗り替えるほどの貴重な資料が見つかった。"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "文の内容によると、発見された江戸川乱歩の日記には何が記されているか。",
+      "options": [
+        "名作の映画化に関する契約内容や出演者の評判",
+        "創作の苦悩やトリックの構想段階における思考の軌跡",
+        "他の推理作家に対する批判的な意見や文学賞の受賞歴",
+        "海外旅行の思い出や日常生活における個人的な不満"
+      ],
+      "answer_index": 1,
+      "explanation": "文章第三句和第四句明确指出，日记中赤裸裸地记录了他在创作背后的深刻苦恼，以及在构想复杂诡计和情节时的思考轨迹，因此选项B正确。",
+      "explanation_i18n": {
+        "zh-CN": "文章第三、四句明确指出，日记中记录了他在创作背后的深刻苦恼，以及在构想复杂诡计时的思考轨迹，故选项B正确。",
+        "zh-TW": "文章第三、四句明確指出，日記中記錄了他在創作背後的深刻苦惱，以及在構想複雜詭計時的思考軌跡，故選項B正確。",
+        "en": "According to the third and fourth sentences of the text, the diary records his deep struggles behind creation and the trajectory of his thoughts during the conception of tricks, making option B correct.",
+        "ja": "本文の第3文と第4文において、日記には創作の裏での深い苦悩や、トリックなどの構想段階における思考の軌跡が記されていると述べられているため、選択肢Bが正しい。",
+        "ko": "본문의 세 번째와 네 번째 문장에서 일기에는 창작 이면의 깊은 고뇌와 트릭 구상 단계에서의 사고 궤적이 기록되어 있다고 언급하고 있으므로 정답은 B이다.",
+        "vi": "Theo câu thứ ba và thứ tư của bài viết, nhật ký ghi lại nỗi thống khổ sâu sắc đằng sau việc sáng tác và quỹ đạo tư duy trong giai đoạn hình thành thủ thuật, do đó phương án B là chính xác.",
+        "th": "จากประโยคที่สามและสี่ของเนื้อเรื่อง ระบุว่าบันทึกประจำวันได้บันทึกความทุกข์ยากอันลึกซึ้งเบื้องหลังการสร้างสรรค์และร่องรอยความคิดในขั้นตอนการออกแบบกลลวง ดังนั้นตัวเลือก B จึงถูกต้อง",
+        "id": "Menurut kalimat ketiga dan keempat dari teks tersebut, buku harian itu mencatat perjuangan mendalam di balik penciptaan dan lintasan pemikiran selama tahap konseptualisasi trik, sehingga opsi B benar."
+      }
+    }
+  ],
+  "date": "2026-12-31",
+  "jp_text": "日本の推理小説界において多大な影響を与えた江戸川乱歩の未公開日記がこのほど発見された。見つかった資料は三十年以上に及ぶ期間にわたって執筆されたものであり、当時の心境を伝えている。日記のページをめくると、名作を生み出す裏で彼が直面した深い苦悩が赤裸々に記されている。それだけでなく、複雑怪奇なトリックやプロットの構想段階における思考の軌跡も読み取れる。調査にあたった専門家らは、日本文学史を塗り替えるほどの貴重な資料だと高く評価している。今後、これらの記録を基にしたさらなる研究が進められ、彼の素顔がさらに解明されるだろう。",
+  "cn_text": "近日，对日本推理小说界产生巨大影响的江戸川乱歩未公开日记被发现。被发现的资料是长达三十多年间撰写的，真实传达了他当时的内心境况。翻开日记的页面，字里行间赤裸裸地记录了他在创作名作背后所面临的深刻苦恼。不仅如此，从中还能读懂他在复杂离奇的诡计与情节构想阶段的思考轨迹。参与调查的专家们高度评价这是足以改写日本文学史的珍贵资料。今后，将以这些记录为基础推进更深入的研究，他的真实面貌也将被进一步揭开。",
+  "source_title": "江戸川乱歩の日記発見 創作の苦悩やトリックの構想つづられる",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261230de99401",
+  "bili_safe": true,
+  "youtube_id": "PzC8gY8F6A8",
+  "bvid": "BV1Rp2SzYE1S",
+  "audio_path": "audio/2026-12-31.mp3"
+}
