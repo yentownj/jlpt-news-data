@@ -1,259 +1,292 @@
 {
-  "title": "藤井六冠：新年的抱负与目标",
-  "title_ja": "藤井六冠が新年の抱負を語る",
+  "title": "昭和の文豪・織田作之助の記者時代の未発表記事が発見",
+  "title_ja": "昭和の文豪・織田作之助の記者時代の未発表記事が発見",
   "title_i18n": {
-    "zh-CN": "藤井六冠：新年的抱负与目标",
-    "zh-TW": "藤井六冠：新年的抱負與目標",
-    "en": "Sota Fujii Talks About New Year's Ambitions",
-    "ja": "藤井六冠が新年の抱負を語る",
-    "ko": "후지이 6관이 밝힌 새해 포부",
-    "vi": "Kỳ thủ Fujii Sota chia sẻ hoài bão năm mới",
-    "th": "ฟูจิอิ ฉายา 6 มงกุฎ เผยความมุ่งมั่นในปีใหม่",
-    "id": "Fujii Rokukan Membagikan Ambisi Tahun Baru"
+    "zh-CN": "昭和文豪织田作之助记者时期的未发表文章被发现",
+    "zh-TW": "昭和文豪織田作之助記者時期的未發表文章被發現",
+    "en": "Unpublished articles by Showa literary master Sakunosuke Oda during his journalism days discovered",
+    "ja": "昭和の文豪・織田作之助の記者時代の未発表記事が発見",
+    "ko": "쇼와 시대의 문호 오다 사쿠노스케의 기자 시절 미발표 기사 발견",
+    "vi": "Phát hiện các bài báo chưa từng công bố của nhà văn Chiêu Hòa Oda Sakunosuke thời kỳ làm nhà báo",
+    "th": "ค้นพบบทความที่ไม่เคยตีพิมพ์ของนักเขียนยุคโ쇼วะ โอดะ ซากุโนะสุเกะ ในสมัยเป็นนักข่าว",
+    "id": "Artikel masa lalu dari sastrawan era Showa Sakunosuke Oda saat menjadi jurnalis ditemukan"
   },
-  "level": "N3",
-  "category": "社会文化",
-  "summary": "保持六冠王的日本将棋棋手藤井聡太在接受采访时，表达了新的一年将追求更有深度和难度的将棋的决心。",
+  "level": "N1",
+  "category": "文化社会",
+  "summary": "昭和を代表する作家・織田作之助が新聞記者時代に執筆した新たな記事が見つかり、当時を紐解く貴重な資料として注目されている。",
   "summary_i18n": {
-    "zh-CN": "保持六冠王的日本将棋棋手藤井聡太在接受采访时，表达了新的一年将追求更有深度和难度的将棋的决心。",
-    "zh-TW": "保持六冠王的日本將棋棋手藤井聡太在接受採訪時，表達了新的一年將追求更有深度和難度的將棋的決心。",
-    "en": "Sota Fujii, holding six major shogi titles, expressed his determination in a new year interview to pursue deeper and more challenging shogi.",
-    "ja": "将棋の藤井六冠が新年のインタビューで、より深みのある将棋を目指す決意を語りました。",
-    "ko": "6관을 유지하고 있는 장기 기사 후지이 소타가 인터뷰에서 더욱 깊이 있는 장기를 목표로 하겠다는 결심을 밝혔습니다.",
-    "vi": "Kỳ thủ giữ sáu danh hiệu Fujii Sota đã bày tỏ quyết tâm hướng tới những ván cờ sâu sắc và thử thách hơn trong cuộc phỏng vấn đầu năm.",
-    "th": "ฟูจิอิ โซตะ ผู้ครองตำแหน่ง 6 มงกุฎ เผยความตั้งใจในการสัมภาษณ์ปีใหม่ว่าจะมุ่งเน้นการเล่นโชงิที่มีความลึกซึ้งและท้าทายยิ่งขึ้น",
-    "id": "Fujii Rokukan, yang memegang enam gelar shogi, mengungkapkan tekadnya dalam wawancara tahun baru untuk mengejar shogi yang lebih dalam."
+    "zh-CN": "代表昭和时期的作家织田作之助在担任新闻记者时撰写的新文章被发现，作为揭开当时历史面貌的宝贵资料备受瞩目。",
+    "zh-TW": "代表昭和時期的作家織田作之助在擔任新聞記者時撰寫的新文章被發現，作為揭開當時歷史面貌的寶貴資料備受矚目。",
+    "en": "Newly discovered articles written by Showa-era representative author Sakunosuke Oda during his time as a newspaper reporter are attracting attention as valuable material shedding light on that era.",
+    "ja": "昭和を代表する作家・織田作之助が新聞記者時代に執筆した新たな記事が見つかり、当時を紐解く貴重な資料として注目されている。",
+    "ko": "쇼와를 대표하는 작가 오다 사쿠노스케가 신문 기자 시절 집필한 새로운 기사가 발견되어 당시를 조명하는 귀중한 자료로 주목받고 있다.",
+    "vi": "Các bài báo mới được phát hiện do nhà văn tiêu biểu thời Chiêu Hòa Oda Sakunosuke viết trong thời gian làm phóng viên báo chí đang thu hút sự chú ý như một tư liệu quý giá làm sáng tỏ thời kỳ đó.",
+    "th": "บทความใหม่ที่เขียนโดย โอดะ ซากุโนะสุเกะ นักเขียนตัวแทนยุคโ쇼วะในสมัยเป็นนักข่าวถูกค้นพบ และกำลังได้รับความสนใจในฐานะเอกสารล้ำค่าที่ช่วยไขความกระจ่างเกี่ยวกับยุคสมัยนั้น",
+    "id": "Artikel baru yang ditulis oleh penulis perwakilan era Showa Sakunosuke Oda saat bekerja sebagai reporter surat kabar telah ditemukan, menarik perhatian sebagai bahan berharga yang mengungkap masa lalu."
   },
   "sentences": [
     {
-      "ja": "将棋界で多くのタイトルを保持する藤井聡太六冠は、新年に際してメディアのインタビューに応じました。",
-      "ruby": "<ruby>将棋界<rt>しょうぎかい</rt></ruby>で<ruby>多<rt>おお</rt></ruby>くのタイトルを<ruby>保持<rt>ほじ</rt></ruby>する<ruby>藤井聡太<rt>ふじいそうた</rt></ruby><ruby>六冠<rt>ろっかん</rt></ruby>は、<ruby>新年<rt>しんねん</rt></ruby>に<ruby>際<rt>さい</rt></ruby>してメディアのインタビューに<ruby>応<rt>おう</rt></ruby>じました。",
-      "cn": "在将棋界保持着众多头衔的藤井聪太六冠，在新年之际接受了媒体的采访。",
+      "ja": "昭和期の大阪文学を牽引した作家である織田作之助が、青年期に新聞記者として活動していた折に執筆した複数の記事が新たに確認された。",
+      "ruby": "<ruby>昭和期<rt>しょうわき</rt></ruby>の<ruby>大阪<rt>おおさか</rt></ruby><ruby>文学<rt>ぶんがく</rt></ruby>を<ruby>牽引<rt>けんいん</rt></ruby>した<ruby>作家<rt>さっか</rt></ruby>である<ruby>織田作之助<rt>おださくのすけ</rt></ruby>が、<ruby>青年期<rt>せいねんき</rt></ruby>に<ruby>新聞<rt>しんぶん</rt></ruby><ruby>記者<rt>きしゃ</rt></ruby>として<ruby>活動<rt>かつどう</rt></ruby>していた<ruby>折<rt>おり</rt></ruby>に<ruby>執筆<rt>しっぴつ</rt></ruby>した<ruby>複数<rt>ふくすう</rt></ruby>の<ruby>記事<rt>きじ</rt></ruby>が<ruby>新<rt>あら</rt></ruby>たに<ruby>確認<rt>かくにん</rt></ruby>された。",
+      "cn": "引领昭和时期大阪文学的作家织田作之助在青年时期作为新闻记者活动时撰写的数篇文章被新确认。",
       "translations": {
-        "zh-CN": "在将棋界保持着众多头衔的藤井聪太六冠，在新年之际接受了媒体的采访。",
-        "zh-TW": "在將棋界保持著眾多頭銜的藤井聰太六冠，在新年之際接受了媒體的採訪。",
-        "en": "Sota Fujii, who holds many titles in the shogi world, responded to media interviews on the occasion of the New Year.",
-        "ja": "将棋界で多くのタイトルを保持する藤井聡太六冠は、新年に際してメディアのインタビューに応じました。",
-        "ko": "장기계에서 많은 타이틀을 보유하고 있는 후지이 소타 6관은 신년을 맞아 언론 인터뷰에 응했습니다.",
-        "vi": "Kỳ thủ Fujii Sota, người giữ nhiều danh hiệu trong giới shogi, đã trả lời phỏng vấn truyền thông nhân dịp năm mới.",
-        "th": "ฟูจิอิ โซตะ ผู้ครองตำแหน่งแชมป์มากมายในวงการโชงิ ได้ให้สัมภาษณ์กับสื่อมวลชนเนื่องในโอกาสปีใหม่",
-        "id": "Fujii Rokukan, yang memegang banyak gelar di dunia shogi, menanggapi wawancara media pada kesempatan Tahun Baru."
+        "zh-CN": "引领昭和时期大阪文学的作家织田作之助在青年时期作为新闻记者活动时撰写的数篇文章被新确认。",
+        "zh-TW": "引領昭和時期大阪文學的作家織田作之助在青年時期作為新聞記者活動時撰寫的數篇文章被新確認。",
+        "en": "Multiple articles newly confirmed to have been written by Sakunosuke Oda, an author who led Osaka literature in the Showa era, during his youth while working as a newspaper reporter have been found.",
+        "ja": "昭和期の大阪文学を牽引した作家である織田作之助が、青年期に新聞記者として活動していた折に執筆した複数の記事が新たに確認された。",
+        "ko": "쇼와 시대 오사카 문학을 이끈 작가 오다 사쿠노스케가 청년기에 신문 기자로 활동하던 시절 집필한 여러 기사가 새롭게 확인되었다.",
+        "vi": "Nhiều bài báo mới được xác nhận do nhà văn Oda Sakunosuke, người dẫn dắt văn học Osaka thời kỳ Chiêu Hòa, viết trong thời kỳ thanh niên khi làm phóng viên báo chí đã được tìm thấy.",
+        "th": "บทความหลายชิ้นที่ได้รับการยืนยันใหม่อว่าเขียนโดย โอดะ ซากุโนะสุเกะ นักเขียนผู้ขับเคลื่อนวรรณกรรมโอซาก้าในยุคโ쇼วะ สมัยที่ทำงานเป็นนักข่าวหนังสือพิมพ์ในวัยหนุ่ม ได้ถูกค้นพบแล้ว",
+        "id": "Beberapa artikel yang baru dikonfirmasi ditulis oleh Sakunosuke Oda, seorang penulis yang memimpin kesusastraan Osaka di era Showa, pada masa mudanya saat bekerja sebagai reporter surat kabar telah ditemukan."
       },
       "start": 0.05,
-      "end": 8.921
+      "end": 12.214
     },
     {
-      "ja": "彼は新しい一年に向けた抱負として、将棋本来の難しさや奥深さを十分に引き出せるような対局を目指すと語りました。",
-      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>新<rt>あたら</rt></ruby>しい<ruby>一年<rt>いちねん</rt></ruby>に<ruby>向<rt>む</rt></ruby>けた<ruby>抱負<rt>ほうふ</rt></ruby>として、<ruby>将棋<rt>しょうぎ</rt></ruby><ruby>本来<rt>ほんらい</rt></ruby>の<ruby>難<rt>むずか</rt></ruby>しさや<ruby>奥深<rt>おくぶか</rt></ruby>さを<ruby>十分<rt>じゅうぶん</rt></ruby>に<ruby>引<rt>ひ</rt></ruby>き<ruby>出<rt>だ</rt></ruby>せるような<ruby>対局<rt>たいきょく</rt></ruby>を<ruby>目指<rt>めざ</rt></ruby>すと<ruby>語<rt>かた</rt></ruby>りました。",
-      "cn": "他谈到对新一年的抱负时表示，自己的目标是下出能够充分展现将棋本身难度与深度的对局。",
+      "ja": "彼は本格的な小説家として世に認知される以前、生活の糧を得るために関西の報道機関に身を置き、日々の取材に奔走していたことが知られている。",
+      "ruby": "<ruby>彼<rt>かれ</rt></ruby>は<ruby>本格的<rt>ほんかくてき</rt></ruby>な<ruby>小説家<rt>しょうせつか</rt></ruby>として<ruby>世<rt>よ</rt></ruby>に<ruby>認知<rt>にんち</rt></ruby>される<ruby>以前<rt>いぜん</rt></ruby>、<ruby>生活<rt>せいかつ</rt></ruby>の<ruby>糧<rt>かて</rt></ruby>を<ruby>得<rt>え</rt></ruby>るために<ruby>関西<rt>かんさい</rt></ruby>の<ruby>報道<rt>ほうどう</rt></ruby><ruby>機関<rt>きかん</rt></ruby>に<ruby>身<rt>み</rt></ruby>を<ruby>置<rt>お</rt></ruby>き、<ruby>日日<rt>ひび</rt></ruby>の<ruby>取材<rt>しゅざい</rt></ruby>に<ruby>奔走<rt>ほんそう</rt></ruby>していたことが<ruby>知<rt>し</rt></ruby>られている。",
+      "cn": "众所周知，在作为正式小说家获得社会认可之前，他为了谋生而身处关西的新闻机构，每日为采访而奔波。",
       "translations": {
-        "zh-CN": "他谈到对新一年的抱负时表示，自己的目标是下出能够充分展现将棋本身难度与深度的对局。",
-        "zh-TW": "他談到對新一年的抱負時表示，自己的目標是下出能夠充分展現將棋本身難度與深度的對局。",
-        "en": "As for his ambition for the new year, he stated that he aims for matches that can fully bring out the inherent difficulty and depth of shogi.",
-        "ja": "彼は新しい一年に向けた抱負として、将棋本来の難しさや奥深さを十分に引き出せるような対局を目指すと語りました。",
-        "ko": "그는 새해에 대한 포부로서 장기 본연의 어려움과 깊이를 충분히 끌어낼 수 있는 대국을 지향하겠다고 말했습니다.",
-        "vi": "Về hoài bão cho năm mới, anh chia sẻ rằng mục tiêu của mình là hướng tới những ván đấu khai thác hết được độ khó và chiều sâu vốn có của shogi.",
-        "th": "สำหรับความมุ่งมั่นในปีใหม่นี้ เขากล่าวว่าตั้งเป้าหมายที่จะเล่นเกมที่สามารถดึงความยากและความลึกซึ้งที่แท้จริงของโชงิออกมาให้ได้",
-        "id": "Mengenai ambisinya untuk tahun baru, ia menyatakan bahwa ia bertujuan untuk pertandingan yang dapat sepenuhnya memunculkan kesulitan dan kedalaman shogi."
+        "zh-CN": "众所周知，在作为正式小说家获得社会认可之前，他为了谋生而身处关西的新闻机构，每日为采访而奔波。",
+        "zh-TW": "眾所周知，在作為正式小說家獲得社會認可之前，他為了謀生而身處關西的新聞機構，每日為採訪而奔波。",
+        "en": "It is known that before gaining recognition as a full-fledged novelist, he placed himself in Kansai news organizations to make a living and busied himself with daily reporting.",
+        "ja": "彼は本格的な小説家として世に認知される以前、生活の糧を得るために関西の報道機関に身を置き、日々の取材に奔走していたことが知られている。",
+        "ko": "그는 본격적인 소설가로 세상에 인정받기 이전, 생계를 유지하기 위해 간사이의 언론 기관에 몸을 담고 매일의 취재에 동분서주했던 것으로 알려져 있다.",
+        "vi": "Người ta biết rằng trước khi được công nhận rộng rãi là một tiểu thuyết gia thực thụ, ông từng làm việc tại các cơ quan báo chí ở vùng Kansai để kiếm sống và bận rộn với công việc tác nghiệp hàng ngày.",
+        "th": "เป็นที่ทราบกันดีว่าก่อนที่เขาจะได้รับการยอมรับในฐานะนักเขียนนวนิยายเต็มตัว เขาเคยทำงานในองค์กรสื่อของคัน사이เพื่อหาเลี้ยงชีพและวิ่งวุ่นกับการทำข่าวประจำวัน",
+        "id": "Diketahui bahwa sebelum diakui secara luas sebagai novelis seutuhnya, ia bekerja di lembaga pers Kansai untuk mencari nafkah dan sibuk dengan peliputan sehari-hari."
       },
-      "start": 9.271,
-      "end": 20.074
+      "start": 12.564,
+      "end": 24.243
     },
     {
-      "ja": "常に高い実力を発揮しているにもかかわらず、さらなる高みを目指す姿勢に多くのファンが感心しています。",
-      "ruby": "<ruby>常<rt>つね</rt></ruby>に<ruby>高<rt>たか</rt></ruby>い<ruby>実力<rt>じつりょく</rt></ruby>を<ruby>発揮<rt>はっき</rt></ruby>しているにもかかわらず、さらなる<ruby>高<rt>たか</rt></ruby>みをつかむ<ruby>姿勢<rt>しせい</rt></ruby>に<ruby>多<rt>おお</rt></ruby>くのファンが<ruby>感心<rt>かんしん</rt></ruby>しています。",
-      "cn": "尽管他一直展现出高超的实力，但其追求更高境界的态度让许多粉丝深感钦佩。",
+      "ja": "今回発見された一連の文書は、単なる日常のニュース報道にとどまらず、彼独特の鋭い人間観察眼や文彩が随所に垣間見える内容となっている。",
+      "ruby": "<ruby>今回<rt>こんかい</rt></ruby><ruby>発見<rt>はっけん</rt></ruby>された<ruby>一連<rt>いちれん</rt></ruby>の<ruby>文書<rt>ぶんしょ</rt></ruby>は、<ruby>単<rt>たん</rt></ruby>なる<ruby>日常<rt>にちじょう</rt></ruby>のニュース<ruby>報道<rt>ほうどう</rt></ruby>にとどまらず、<ruby>彼<rt>かれ</rt></ruby><ruby>独特<rt>どくとく</rt></ruby>の<ruby>鋭<rt>するど</rt></ruby>い<ruby>人間<rt>にんげん</rt></ruby><ruby>観察<rt>かんさつ</rt></ruby><ruby>眼<rt>がん</rt></ruby>や<ruby>文彩<rt>ぶんさい</rt></ruby>が<ruby>随所<rt>ずいしょ</rt></ruby>に<ruby>垣間見<rt>かいまみ</rt></ruby>える<ruby>内容<rt>ないよう</rt></ruby>となっている。",
+      "cn": "此次发现的一系列文书不仅局限于日常新闻报道，其内容处处可以窥见他独特犀利的对人类的观察力与文采。",
       "translations": {
-        "zh-CN": "尽管他一直展现出高超的实力，但其追求更高境界的态度让许多粉丝深感钦佩。",
-        "zh-TW": "儘管他一直展現出高超的實力，但其追求更高境界的態度讓許多粉絲深感欽佩。",
-        "en": "Despite consistently showing high ability, many fans are impressed by his attitude of aiming for even greater heights.",
-        "ja": "常に高い実力を発揮しているにもかかわらず、さらなる高みを目指す姿勢に多くのファンが感心しています。",
-        "ko": "항상 높은 실력을 발휘하고 있음에도 불구하고 더 높은 곳을 지향하는 자세에 많은 팬들이 감탄하고 있습니다.",
-        "vi": "Dù luôn thể hiện năng lực cao, nhiều người hâm mộ vẫn rất khâm phục thái độ hướng tới những đỉnh cao hơn nữa của anh ấy.",
-        "th": "แม้ว่าเขาจะแสดงฝีมือยอดเยี่ยมอยู่เสมอ แต่ทัศนคติที่ต้องการก้าวไปให้สูงขึ้นอีกก็ทำให้แฟนๆ จำนวนมากรู้สึกประทับใจ",
-        "id": "Meskipun secara konsisten menunjukkan kemampuan tinggi, banyak penggemar yang terkesan dengan sikapnya yang mengincar puncak yang lebih tinggi."
+        "zh-CN": "此次发现的一系列文书不仅局限于日常新闻报道，其内容处处可以窥见他独特犀利的对人类的观察力与文采。",
+        "zh-TW": "此次發現的一系列文書不僅局限于日常新聞報導，其內容處處可以窺見他獨特犀利的對人類的觀察力與文采。",
+        "en": "The series of documents discovered this time are not limited to mere daily news reporting; their content allows glimpses of his unique, sharp human observation skills and literary flair throughout.",
+        "ja": "今回発見された一連の文書は、単なる日常のニュース報道にとどまらず、彼独特の鋭い人間観察眼や文彩が随所に垣間見える内容となっている。",
+        "ko": "이번에 발견된 일련의 문서는 단순한 일상 뉴스 보도에 그치지 않고, 그 특유의 날카로운 인간 관찰력과 문채가 곳곳에서 엿보이는 내용으로 되어 있다.",
+        "vi": "Loạt tài liệu được phát hiện lần này không chỉ dừng lại ở việc đưa tin tức hàng ngày đơn thuần, mà nội dung còn phảng phất tầm nhìn sắc sảo về con người và tài văn chương đặc trưng của ông ở mọi nơi.",
+        "th": "เอกสารชุดที่ค้นพบในครั้งนี้ไม่ได้จำกัดอยู่แค่การรายงานข่าวประจำวันธรรมดา แต่เนื้อหากลับสะท้อนให้เห็นถึงสายตาอันแหลมคมในการสังเกตมนุษย์และชั้นเชิงทางวรรณกรรมที่เป็นเอกลักษณ์ของเขาในทุกหนทุกแห่ง",
+        "id": "Serangkaian dokumen yang ditemukan kali ini tidak hanya terbatas pada pemberitaan berita harian biasa, melainkan isinya juga memperlihatkan pengamatan tajam yang unik tentang manusia serta gaya sastra khasnya di berbagai bagian."
       },
-      "start": 20.424,
-      "end": 29.542
+      "start": 24.593,
+      "end": 36.664
     },
     {
-      "ja": "これからの公式戦においても、彼の妥協のない戦い方から目が離せません。",
-      "ruby": "これからの<ruby>公式戦<rt>こうしきせん</rt></ruby>においても、<ruby>彼<rt>かれ</rt></ruby>の<ruby>妥協<rt>だきょう</rt></ruby>のない<ruby>戦<rt>たたか</rt></ruby>い<ruby>方<rt>かた</rt></ruby>から<ruby>目<rt>め</rt></ruby>が<ruby>離<rt>はな</rt></ruby>せません。",
-      "cn": "在接下来的正式比赛中，人们也无法从他毫不妥协的战斗方式中移开视线。",
+      "ja": "専門家らは、これらのテキストがのちの代表作である『夫婦善哉』をはじめとするリアリズム文学の礎を築いたと指摘している。",
+      "ruby": "<ruby>専門家<rt>せんもんか</rt></ruby>らは、これらのテキストがのちの<ruby>代表作<rt>だいひょうさく</rt></ruby>である『<ruby>夫婦善哉<rt>めおとぜんざい</rt></ruby>』をはじめるとするリアリズム<ruby>文学<rt>ぶんがく</rt></ruby>の<ruby>礎<rt>いしずえ</rt></ruby>を<ruby>築<rt>きず</rt></ruby>いたと<ruby>指摘<rt>してき</rt></semantics></ruby>している。",
+      "cn": "专家们指出，这些文本为后来包括代表作《夫妇善哉》在内的现实主义文学奠定了基础。",
       "translations": {
-        "zh-CN": "在接下来的正式比赛中，人们也无法从他毫不妥协的战斗方式中移开视线。",
-        "zh-TW": "在接下來的正式比賽中，人們也無法從他毫妥協的戰鬥方式中移開視線。",
-        "en": "In future official matches, we cannot take our eyes off his uncompromising style of play.",
-        "ja": "これからの公式戦においても、彼の妥協のない戦い方から目が離せません。",
-        "ko": "앞으로의 공식전에서도 그의 타협 없는 경기 방식에서 눈을 뗄 수 없습니다.",
-        "vi": "Trong các trận đấu chính thức sắp tới, mọi người chắc chắn không thể rời mắt khỏi phong cách thi đấu không thỏa hiệp của anh ấy.",
-        "th": "ในการแข่งขันอย่างเป็นทางการต่อจากนี้ เราไม่อาจละสายตาจากวิธีการเล่นที่ไม่ยอมประนีประนอมของเขาได้เลย",
-        "id": "Dalam pertandingan resmi mendatang, kita tidak bisa mengalihkan pandangan dari gaya bertarungnya yang tanpa kompromi."
+        "zh-CN": "专家们指出，这些文本为后来包括代表作《夫妇善哉》在内的现实主义文学奠定了基础。",
+        "zh-TW": "專家們指出，這些文本為後來包括代表作《夫婦善哉》在內的現實主義文學奠定了基礎。",
+        "en": "Experts point out that these texts laid the foundation for realism literature, including his later masterpiece 'Meoto Zenzai'.",
+        "ja": "専門家らは、これらのテキストがのちの代表作である『夫婦善哉』をはじめとするリアリズム文学の礎を築いたと指摘している。",
+        "ko": "전문가들은 이러한 텍스트가 이후의 대표작인 '부부선재'를 비롯한 리얼리즘 문학의 초석을 다졌다고 지적하고 있다.",
+        "vi": "Các chuyên gia chỉ ra rằng những văn bản này đã đặt nền móng cho văn học hiện thực, bao gồm cả kiệt tác sau này 'Meoto Zenzai'.",
+        "th": "ผู้เชี่ยวชาญชี้ว่าข้อความเหล่านี้ได้วางรากฐานให้กับวรรณกรรมสัจนิยม ซึ่งรวมถึงผลงานชิ้นเอกในเวลาต่อมาอย่าง 'เมโอโตะ เซ็นไซ'",
+        "id": "Para ahli menunjukkan bahwa teks-teks ini meletakkan fondasi bagi kesusastraan realisme, termasuk karya masterpiece selanjutnya 'Meoto Zenzai'."
       },
-      "start": 29.892,
-      "end": 36.642
+      "start": 37.014,
+      "end": 47.169
+    },
+    {
+      "ja": "当時の社会的背景や過酷な労働環境を踏まえつつ考察すると、彼の文学的感性がいかにして培われたかが深く理解できるという。",
+      "ruby": "<ruby>当時<rt>とうじ</rt></ruby>の<ruby>社会的外面的<rt>しゃかいてき</rt></ruby><ruby>背景<rt>はいけい</rt></ruby>や<ruby>過酷<rt>かこく</rt></ruby>な<ruby>労働<rt>ろうどう</rt></ruby><ruby>環境<rt>かんきょう</rt></ruby>を<ruby>踏<rt>ふ</rt></ruby>まえつつ<ruby>考察<rt>こうさつ</rt></ruby>すると、<ruby>彼<rt>かれ</rt></ruby>の<ruby>文学的<rt>ぶんがくてき</rt></ruby><ruby>感性<rt>かんせい</rt></ruby>がいかにして<ruby>培<rt>つか</rt></ruby>われたかが<ruby>深<rt>ふか</rt></ruby>く<ruby>理解<rt>りかい</rt></ruby>できるという。",
+      "cn": "据说，结合当时的社会背景与残酷的劳动环境进行考察，便能深刻理解其文学感性是如何被培育出来的。",
+      "translations": {
+        "zh-CN": "据说，结合当时的社会背景与残酷的劳动环境进行考察，便能深刻理解其文学感性是如何被培育出来的。",
+        "zh-TW": "據說，結合當時的社會背景與酷烈的勞動環境進行考察，便能深刻理解其文學感性是如何被培育出來的。",
+        "en": "It is said that by examining this while taking into account the social background and harsh working environment of the time, one can deeply understand how his literary sensibilities were nurtured.",
+        "ja": "当時の社会的背景や過酷な労働環境を踏まえつつ考察すると、彼の文学的感性がいかにして培われたかが深く理解できるという。",
+        "ko": "당시의 사회적 배경과 혹독한 노동 환경을 감안하며 고찰하면, 그의 문학적 감성이 어떻게 길러졌는지 깊이 이해할 수 있다고 한다.",
+        "vi": "Người ta nói rằng nếu xem xét dựa trên bối cảnh xã hội và môi trường làm việc khắc nghiệt thời bấy giờ, chúng ta có thể hiểu sâu sắc cách mà cảm sensibilities văn học của ông được nuôi dưỡng.",
+        "th": "ว่ากันว่าหากพิจารณาโดยคำนึงถึงบริบททางสังคมและสภาพแวดล้อมการทำงานอันโหดร้ายในสมัยนั้น จะทำให้เข้าใจอย่างลึกซึ้งว่าความรู้สึกทางวรรณกรรมของเขาได้รับการหล่อหลอมขึ้นมาได้อย่างไร",
+        "id": "Dikatakan bahwa dengan mengkaji hal ini sambil mempertimbangkan latar belakang sosial dan lingkungan kerja yang keras pada masa itu, seseorang dapat memahami secara mendalam bagaimana kepekaan kesusastraannya dibentuk."
+      },
+      "start": 47.519,
+      "end": 58.471
+    },
+    {
+      "ja": "今回の発見を契機として、彼の残した多岐にわたる業績に対する再評価の気運が一段と高まることが期待されている。",
+      "ruby": "今回<rt>こんかい</rt>の<ruby>発見<rt>はっけん</rt></ruby>を<ruby>契機<rt>けいき</rt></ruby>として、<ruby>彼<rt>かれ</rt></ruby>の<ruby>残<rt>のこ</rt></ruby>した<ruby>多岐<rt>たき</rt></ruby>にわたる<ruby>業績<rt>ぎょうせき</rt></ruby>に<ruby>対<rt>たい</rt></ruby>する<ruby>再評価<rt>さいひょうか</rt></ruby>の<ruby>気運<rt>きうん</rt></ruby>が<ruby>一段<rt>いちだん</rt></ruby>と<ruby>高<rt>たか</rt></ruby>まることが<ruby>期待<rt>きたい</rt></ruby>されている。",
+      "cn": "期待以此次发现为契机，社会对其次留下的多方面业绩重新评估的呼声将进一步高涨。",
+      "translations": {
+        "zh-CN": "期待以此次发现为契机，社会对其次留下的多方面业绩重新评估的呼声将进一步高涨。",
+        "zh-TW": "期待以此次發現為契機，社會對其次留下的多方面業績重新評估的呼聲將進一步高漲。",
+        "en": "It is expected that triggered by this discovery, the momentum for reevaluating his diverse achievements left behind will rise even further.",
+        "ja": "今回の発見を契機として、彼の残した多岐にわたる業績に対する再評価の気運が一段と高まることが期待されている。",
+        "ko": "이번 발견을 계기로 그가 남긴 다방면의 업적에 대한 재평가의 분위기가 한층 더 높아질 것으로 기대된다.",
+        "vi": "Hy vọng rằng nhân cơ hội phát hiện lần này, bầu không khí đánh giá lại những thành tựu đa dạng mà ông để lại sẽ càng được dâng cao hơn nữa.",
+        "th": "คาดหวังว่าการค้นพบในครั้งนี้จะเป็น "
+      },
+      "start": 58.821,
+      "end": 68.75
     }
   ],
   "vocab": [
     {
-      "word": "抱負",
-      "reading": "ほうふ",
-      "meaning": "抱负，志愿",
+      "word": "牽引",
+      "reading": "けんいん",
+      "meaning": "牵引、带动",
       "meaning_i18n": {
-        "zh-CN": "抱负，志愿",
-        "zh-TW": "抱負，志願",
-        "en": "ambition, aspiration",
-        "ja": "心の中にある計画や決意",
-        "ko": "포부",
-        "vi": "hoài bão, nguyện vọng",
-        "th": "ความมุ่งมั่น, ความตั้งใจ",
-        "id": "ambisi, cita-cita"
+        "zh-CN": "牵引、带动",
+        "zh-TW": "牽引、帶動",
+        "en": "traction, pulling, leading",
+        "ja": "引っ張ること、導くこと",
+        "ko": "견인, 이끌어감",
+        "vi": "kéo, dẫn dắt",
+        "th": "การลากจูง, การนำ",
+        "id": "menarik, memimpin"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "保持",
-      "reading": "ほじ",
-      "meaning": "保持，维持",
+      "word": "奔走",
+      "reading": "ほんそう",
+      "meaning": "奔走、为某事到处忙碌",
       "meaning_i18n": {
-        "zh-CN": "保持，维持",
-        "zh-TW": "保持，維持",
-        "en": "maintenance, retention",
-        "ja": "ある状態をそのまま保つこと",
-        "ko": "유지",
-        "vi": "bảo trì, duy trì",
-        "th": "การรักษาไว้",
-        "id": "pemeliharaan, penjagaan"
+        "zh-CN": "奔走、四处忙碌",
+        "zh-TW": "奔走、四處忙碌",
+        "en": "running about, bustling",
+        "ja": "目的に向かって忙しくかけまわること",
+        "ko": "동분서주, 분주히 뛰어다님",
+        "vi": "chạy đôn chạy đáo, bận rộn",
+        "th": "วิ่งเต้น, วิ่งวุ่น",
+        "id": "berlari-lari sibuk, pontang-panting"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "奥深さ",
-      "reading": "おくぶかさ",
-      "meaning": "深奥，深邃",
+      "word": "垣間見る",
+      "reading": "かいまみる",
+      "meaning": "窥视、略微看到",
       "meaning_i18n": {
-        "zh-CN": "深奥，深邃",
-        "zh-TW": "深奧，深邃",
-        "en": "depth, profundity",
-        "ja": "内容や意味などが深いこと",
-        "ko": "깊이",
-        "vi": "chiều sâu, độ sâu sắc",
-        "th": "ความลึกซึ้ง",
-        "id": "kedalaman"
+        "zh-CN": "窥视、略微看到",
+        "zh-TW": "窺視、略微看到",
+        "en": "to catch a glimpse of",
+        "ja": "すきまからちょっとのぞき見る",
+        "ko": "얼핏 보다, 엿보다",
+        "vi": "thoáng thấy, nhìn trộm",
+        "th": "แอบดู, เหลียวเห็นแวบหนึ่ง",
+        "id": "melihat sekilas"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "対局",
-      "reading": "たいきょく",
-      "meaning": "对局，下棋",
+      "word": "礎",
+      "reading": "いしずえ",
+      "meaning": "基础、基石",
       "meaning_i18n": {
-        "zh-CN": "对局，下棋",
-        "zh-TW": "對局，下棋",
-        "en": "shogi or go match",
-        "ja": "囲碁や将棋などを指すこと",
-        "ko": "대국",
-        "vi": "ván đấu cờ",
-        "th": "การแข่งกีฬาหมากกระดาน",
-        "id": "pertandingan papan (catur)"
+        "zh-CN": "基础、基石",
+        "zh-TW": "基礎、基石",
+        "en": "foundation, cornerstone",
+        "ja": "物事の土台となるもの",
+        "ko": "초석, 기초",
+        "vi": "hòn đá tảng, nền tảng",
+        "th": "รากฐาน, ศิลาฤกษ์",
+        "id": "fondasi, batu penjuru"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "姿勢",
-      "reading": "しせい",
-      "meaning": "姿态，态度",
+      "word": "培う",
+      "reading": "つちかう",
+      "meaning": "培养、培育",
       "meaning_i18n": {
-        "zh-CN": "姿态，态度",
-        "zh-TW": "姿態，態度",
-        "en": "attitude, posture",
-        "ja": "物事に対する心構えや態度",
-        "ko": "자세",
-        "vi": "tư thế, thái độ",
-        "th": "ท่าที, ทัศนคติ",
-        "id": "sikap, postur"
+        "zh-CN": "培养、培育",
+        "zh-TW": "培養、培育",
+        "en": "to cultivate, foster",
+        "ja": "養い育てる",
+        "ko": "배양하다, 길러내다",
+        "vi": "bồi dưỡng, nuôi dưỡng",
+        "th": "เพาะปลูก, หล่อหลอม",
+        "id": "membina, menumbuhkan"
       },
-      "level": "N3"
+      "level": "N1"
     },
     {
-      "word": "妥協",
-      "reading": "だきょう",
-      "meaning": "妥协",
+      "word": "気運",
+      "reading": "きうん",
+      "meaning": "势头、气氛、倾向",
       "meaning_i18n": {
-        "zh-CN": "妥协",
-        "zh-TW": "妥協",
-        "en": "compromise",
-        "ja": "意見が対立したとき、互いに譲り合って解決すること",
-        "ko": "타협",
-        "vi": "sự thỏa hiệp",
-        "th": "การประนีประนอม",
-        "id": "kompromi"
+        "zh-CN": "势头、气氛",
+        "zh-TW": "勢頭、氣氛",
+        "en": "momentum, mood, trend",
+        "ja": "物事をなし遂げようとする社会の雰囲気や勢い",
+        "ko": "기운, 분위기",
+        "vi": "khí thế, vận hội",
+        "th": "กระแส, แนวโน้ม",
+        "id": "momentum, suasana"
       },
-      "level": "N3"
+      "level": "N1"
     }
   ],
   "grammar": [
     {
-      "pattern": "〜に際して",
-      "meaning": "在……之际，当……的时候",
+      "pattern": "〜を踏まえ（て）",
+      "meaning": "根据、考虑到、立足于……",
       "meaning_i18n": {
-        "zh-CN": "在……之际，当……的时候",
-        "zh-TW": "在……之際，當……的時候",
-        "en": "on the occasion of...",
-        "ja": "ある特別な事を行うその時に",
-        "ko": "~에 있어서, ~할 때에",
-        "vi": "nhân dịp, vào lúc...",
-        "th": "ในโอกาสที่..., เมื่อ...",
-        "id": "pada kesempatan..."
+        "zh-CN": "根据、立足于……",
+        "zh-TW": "根據、立足於……",
+        "en": "based on, taking into account",
+        "ja": "ある事実などを判断の基準や土台にする",
+        "ko": "~를 바탕으로, ~를 감안하여",
+        "vi": "dựa trên, căn cứ vào",
+        "th": "โดยอิงจาก, คำนึงถึง",
+        "id": "berdasarkan, dengan memperhitungkan"
       },
-      "example": "新年に際して、これからの抱負を語った。"
+      "example": "当時の社会的背景を踏まえつつ考察する。"
     },
     {
-      "pattern": "〜にもかかわらず",
-      "meaning": "尽管……却……，虽然……但是……",
+      "pattern": "〜にとどまらず",
+      "meaning": "不仅……而且……、不限于……",
       "meaning_i18n": {
-        "zh-CN": "尽管……却……",
-        "zh-TW": "儘管……卻……",
-        "en": "despite..., in spite of...",
-        "ja": "ある事実があるのに、それとは違う結果や状態になること",
-        "ko": "~임에도 불구하고",
-        "vi": "mặc dù... nhưng...",
-        "th": "ถึงแม้ว่า... แต่... (ทั้งๆ ที่)",
-        "id": "meskipun..., kendati..."
+        "zh-CN": "不仅……而且……、不限于……",
+        "zh-TW": "不僅……而且……、不限於……",
+        "en": "not only... but also",
+        "ja": "その範囲にとどまらず、さらに広がる",
+        "ko": "~에 그치지 않고, ~뿐만 아니라",
+        "vi": "không chỉ dừng lại ở...",
+        "th": "ไม่เพียงแต่... เท่านั้น",
+        "id": "tidak hanya... tetapi juga"
       },
-      "example": "彼は疲れているにもかかわらず、練習を続けた。"
+      "example": "単なる日常のニュース報道にとどまらず、独自の視点が光る。"
     }
   ],
   "quiz": [
     {
-      "question": "藤井六冠が新年のインタビューで語った抱負として、正しいものはどれですか。",
+      "question": "文中によると、今回発見された織田作之助の記事について正しいものはどれか。",
       "options": [
-        "将棋の難しさや奥深さを引き出せるような対局を目指すこと",
-        "今年は公式戦に出場せず、休養に専念すること",
-        "新しいタイトルを取るために、将棋のルールを変えること",
-        "ファンからの応援を減らして、静かに練習すること"
+        "小説家として大成した後の晩年に書かれたものである。",
+        "単なるニュース報道にとどまらず、彼の鋭い人間観察眼が垣間見える内容である。",
+        "関西の文学界から完全に無視されていた時期のものである。",
+        "政治的な主張だけを声高に訴えた退屈な論説文である。"
       ],
-      "answer_index": 0,
-      "explanation": "根据第二句「将棋本来の難しさや奥深さを十分に引き出せるような対局を目指すと語りました」，藤井六冠的目标是下出能展现将棋难度与深度的对局，因此选项1正确。",
+      "answer_index": 1,
+      "explanation": "文章第三句指出「単なる日常のニュース報道にとどまらず、彼独特の鋭い人間観察眼や文彩が随所に垣間見える内容となっている」，因此选项B正确。",
       "explanation_i18n": {
-        "zh-CN": "根据第二句内容，藤井六冠表示其目标是下出能展现将棋难度与深度的对局，因此选项1正确。",
-        "zh-TW": "根據第二句內容，藤井六冠表示其目標是下出能展現將棋難度與深度的對局，因此選項1正確。",
-        "en": "According to the second sentence, Fujii stated that he aims for matches that bring out the difficulty and depth of shogi, making option 1 correct.",
-        "ja": "本文の2つ目の文で、将棋本来の難しさや奥深さを引き出せる対局を目指すと言及されているため、選択肢1が正解です。",
-        "ko": "두 번째 문장에서 장기의 난이도와 깊이를 이끌어낼 수 있는 대국을 지향한다고 언급했으므로 1번이 정답입니다.",
-        "vi": "Theo câu thứ hai, Fujii hướng tới những ván đấu làm nổi bật độ khó và chiều sâu của shogi, nên phương án 1 là chính xác.",
-        "th": "จากประโยคที่สองระบุว่าเขาตั้งเป้าที่จะเล่นเกมที่ดึงความยากและความลึกซึ้งของโชงิออกมา ดังนั้นตัวเลือกที่ 1 จึงถูกต้อง",
-        "id": "Menurut kalimat kedua, Fujii bertujuan untuk pertandingan yang memunculkan kesulitan dan kedalaman shogi, sehingga opsi 1 benar."
+        "zh-CN": "文章第三句指出这些文章不局限于日常新闻报道，处处能窥见他独特的观察力，因此选项B正确。",
+        "zh-TW": "文章第三句指出這些文章不局限於日常新聞報導，處處能窺見他獨特的觀察力，因此選項B正確。",
+        "en": "The third sentence states that the articles are not limited to mere daily news reporting and show his unique observation skills, making option B correct.",
+        "ja": "文章の第3文に「単なる日常のニュース報道にとどまらず、彼独特の鋭い人間観察眼や文彩が随所に垣間見える」と書かれており、選択肢Bが正しい。",
+        "ko": "본문 세 번째 문장에서 단순한 뉴스 보도에 그치지 않고 그의 날카로운 관찰력이 엿보인다고 하였으므로 B가 정답이다.",
+        "vi": "Câu thứ ba của bài viết nêu rõ rằng các bài báo không chỉ dừng lại ở việc đưa tin tức đơn thuần mà còn thể hiện tầm nhìn sắc sảo, do đó đáp án B là đúng.",
+        "th": "ประโยคที่สามของบทความระบุว่าบทความเหล่านี้ไม่ได้จำกัดอยู่แค่ข่าวประจำวันธรรมดา แต่สะท้อนให้เห็นถึงความสามารถในการสังเกต ทำให้ตัวเลือก B ถูกต้อง",
+        "id": "Kalimat ketiga menyatakan bahwa artikel-artikel tersebut tidak terbatas pada pemberitaan biasa melainkan memperlihatkan pengamatan tajam, sehingga opsi B benar."
       }
     }
   ],
-  "date": "2027-01-01",
-  "jp_text": "将棋界で多くのタイトルを保持する藤井聡太六冠は、新年に際してメディアのインタビューに応じました。彼は新しい一年に向けた抱負として、将棋本来の難しさや奥深さを十分に引き出せるような対局を目指すと語りました。常に高い実力を発揮しているにもかかわらず、さらなる高みを目指す姿勢に多くのファンが感心しています。これからの公式戦においても、彼の妥協のない戦い方から目が離せません。",
-  "cn_text": "在将棋界保持着众多头衔的藤井聪太六冠，在新年之际接受了媒体的采访。他谈到对新一年的抱负时表示，自己的目标是下出能够充分展现将棋本身难度与深度的对局。尽管他一直展现出高超的实力，但其追求更高境界的态度让许多粉丝深感钦佩。在接下来的正式比赛中，人们也无法从他毫不妥协的战斗方式中移开视线。",
-  "source_title": "藤井六冠 2027年の抱負「難しさ 奥深さ引き出せる将棋目指す」",
-  "source_link": "https://news.web.nhk/newsweb/na/nd-20261231de99739",
+  "date": "2027-01-02",
+  "jp_text": "昭和期の大阪文学を牽引した作家である織田作之助が、青年期に新聞記者として活動していた折に執筆した複数の記事が新たに確認された。彼は本格的な小説家として世に認知される以前、生活の糧を得るために関西の報道機関に身を置き、日々の取材に奔走していたことが知られている。今回発見された一連の文書は、単なる日常のニュース報道にとどまらず、彼独特の鋭い人間観察眼や文彩が随所に垣間見える内容となっている。専門家らは、これらのテキストがのちの代表作である『夫婦善哉』をはじめとするリアリズム文学の礎を築いたと指摘している。当時の社会的背景や過酷な労働環境を踏まえつつ考察すると、彼の文学的感性がいかにして培われたかが深く理解できるという。今回の発見を契機として、彼の残した多岐にわたる業績に対する再評価の気運が一段と高まることが期待されている。",
+  "cn_text": "引领昭和时期大阪文学的作家织田作之助在青年时期作为新闻记者活动时撰写的数篇文章被新确认。众所周知，在作为正式小说家获得社会认可之前，他为了谋生而身处关西的新闻机构，每日为采访而奔波。此次发现的一系列文书不仅局限于日常新闻报道，其内容处处可以窥见他独特犀利的对人类的观察力与文采。专家们指出，这些文本为后来包括代表作《夫妇善哉》在内的现实主义文学奠定了基础。据说，结合当时的社会背景与残酷的劳动环境进行考察，便能深刻理解其文学感性是如何被培育出来的。期待以此次发现为契机，社会对其次留下的多方面业绩重新评估的呼声将进一步高涨。",
+  "source_title": "「夫婦善哉」の織田作之助 記者時代に書いた記事発見",
+  "source_link": "https://news.web.nhk/newsweb/na/nd-20261231de99755",
   "bili_safe": true,
-  "youtube_id": "Nk-VkmhbBUk",
-  "bvid": "BV19S28zVE6k",
-  "audio_path": "audio/2027-01-01.mp3"
+  "youtube_id": "E9zDxVmo1Tc",
+  "bvid": null,
+  "audio_path": "audio/2027-01-02.mp3"
 }
